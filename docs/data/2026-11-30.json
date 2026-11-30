@@ -1,0 +1,461 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T00:51:38+00:00",
+  "model": "deepseek-flash",
+  "total": 18,
+  "modules": {
+    "rival": 0,
+    "industry": 9,
+    "product": 6,
+    "newgame": 0,
+    "company": 3,
+    "deep": 0,
+    "ad": 0,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 2,
+      "reason": "天美《怪猎旅人》第三次登顶日本iOS畅销榜，二测数据曾未达内部上线标准，复盘含关键转折"
+    },
+    {
+      "id": 6,
+      "reason": "GTA 6发售一周：COD日活跌46%、堡垒之夜跌25%，IGN流量涨51%，行业影响首次量化"
+    },
+    {
+      "id": 18,
+      "reason": "Newzoo 10月榜：现代战争4把COD HQ推上PC收入第一，EA Sports FC 27主机连冠"
+    },
+    {
+      "id": 20,
+      "reason": "网易雷火首款自研FPS在线从11.4万跌至五六百，官方承认人员流失、难要资源"
+    },
+    {
+      "id": 12,
+      "reason": "GTA 6预售1700万份、16.5亿美元，4711人八年开发，3A买断制成本结构风险全解析"
+    }
+  ],
+  "items": [
+    {
+      "id": 6,
+      "title": "One week on, here's the impact GTA 6's launch had on the industry so far",
+      "url": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-27 16:38",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GTA 6发售一周的行业影响：Sensor Tower数据显示《使命召唤》与《堡垒之夜》主机及Steam日活分别下滑46%和25%，Steam整体未被明显抽干，GameDiscoverCo称同期小体量新品仍有《Just Volleyball》超20万份、《Melvor Idle 2》超10万份。",
+      "tags": [
+        "市场分析",
+        "榜单数据"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Rockstar",
+        "Take-Two"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 12,
+      "title": "GTA6 炸场幕后：英式嘲讽、剖开美国荒诞底色，4711人的8年长跑",
+      "url": "https://news.qq.com/rain/a/20261127A0GNGX00",
+      "source": "GameLook",
+      "pub_date": "2026-11-27 13:41",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameLook复盘GTA 6发售幕后：预下载日康卡斯特网络峰值流量涨31%、其中24%带宽用于该作；预售约1700万份、金额约16.5亿美元；Circana称美国61%活跃PS5账号当天登录，PS5首日人均游玩513分钟，索尼称PS5上3900万玩家体验、为PS三十年最大首发。文章同时记录MC玩家评分回落至5.4、开发团队从2441人增至4711人、两次跳票与两轮泄密，以及10亿美元级成本下3A买断制的结构性风险。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Rockstar",
+        "Take-Two"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 18,
+      "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
+      "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-27 09:24",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Newzoo 10月欧美六国收入榜：《使命召唤：现代战争4》发售一周内把Call of Duty HQ推上PC收入第一、主机第二；EA Sports FC 27连续第二月主机收入第一，NBA 2K27第四、Madden NFL 27第五。",
+      "tags": [
+        "榜单数据"
+      ],
+      "keywords": [
+        "Newzoo",
+        "使命召唤",
+        "EA Sports FC"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "从“裁缝铺”到“深空当铺”，海外华人独立游戏今年特别猛？",
+      "url": "https://news.qq.com/rain/a/20261127A0GNH700",
+      "source": "GameLook",
+      "pub_date": "2026-11-28 11:06",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameLook梳理海外华裔独立开发者现象：《针影裁梦》Steam好评率约98%，《深空当铺》销量超100万份、Steam同时在线峰值破15万。文章将之与《黑神话：悟空》《影之刃零》及今年Steam新品节中国团队表现并置，认为中国及华裔创作者正从3A到独立细分全面改写全球印象。",
+      "tags": [
+        "市场分析",
+        "出海"
+      ],
+      "keywords": [
+        "深空当铺",
+        "针影裁梦",
+        "Steam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "触乐本周行业大事：《GTA6》首周末销量预估超4490万份，《蓝色星原：旅谣》流水破亿，年末二游混战正式拉开序幕",
+      "url": "https://news.qq.com/rain/a/20261128A0D11O00",
+      "source": "触乐",
+      "pub_date": "2026-11-28 11:04",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐本周汇总：11月25日北京市出版版权协会主办的游戏年会在国家会议中心举行，设出海、合规维权、安全防护、政企服务四场配套活动；「AI+游戏出海」分享会披露2026上半年中国自研游戏海外收入123.72亿美元、同比增长30.22%，增速接近国内两倍，协会正联合朝阳区共建游戏出海综合服务平台。",
+      "tags": [
+        "政策监管",
+        "出海",
+        "展会活动"
+      ],
+      "keywords": [
+        "北京市出版版权协会",
+        "游戏出海"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
+      "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-27 14:43",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GamesIndustry.biz评论：GTA 6发售后一天内Xbox版文件外流，GitHub项目Leonida试图将主机代码重编译为Windows原生应用，Discord成员近18万、代码fork近3000个；Take-Two发出DMCA后GitHub下架全部3007个仓库，但多个替代项目仍在推进。",
+      "tags": [
+        "法律诉讼",
+        "技术AI"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Take-Two",
+        "盗版"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 14,
+      "title": "返乡游戏人的第二春，是在二线城市扎堆做小游戏",
+      "url": "https://news.qq.com/rain/a/20261127A0GMCY00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-11-27 13:38",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "游戏陀螺盘点二线城市小游戏版图：武汉多趣《占城大师》开创「占城Like」并进微信畅销Top10，长沙指色发行超千款小游戏、累计用户超5亿；重庆设小游戏产业基地规划三年产值21亿，芜湖靠三七互娱带动集群2025年营收165亿。文章指出二线城市人才密度与配套薄弱，多靠模板改良与垂类题材突围。",
+      "tags": [
+        "小游戏",
+        "市场分析"
+      ],
+      "keywords": [
+        "小游戏",
+        "三七互娱",
+        "占城大师"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "游戏大厂都在投入的AI漫剧，中小团队却用不起",
+      "url": "https://news.qq.com/rain/a/20261127A0EKSY00",
+      "source": "触乐",
+      "pub_date": "2026-11-27 11:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐调查游戏AI漫剧：2026年前五个月国内AI剧漫剧市场规模达220亿元（DataEye），腾讯火龙漫剧、网易羚羊、字节红果漫剧均已布局，《疯狂水世界》官方衍生短剧抖音播放超346.9万。但一部80集AI漫剧算力成本约8万元、投流最少5万起，且漫剧播放数据与买量转化数据无法直接换算，中小团队普遍表示用不起、暂不纳入发行规划。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "AI漫剧",
+        "腾讯",
+        "网易",
+        "益世界"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "以前，人们是怎么骂GTA的？",
+      "url": "https://news.qq.com/rain/a/20261127A0D32F00",
+      "source": "触乐",
+      "pub_date": "2026-11-27 09:24",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐回顾GTA系列二十余年争议史：从《GTA 3》在9·11后修改警车涂装、律师杰克·汤普森多年诉讼，到「热咖啡」事件致《圣安地列斯》被改评AO级、Take-Two承担2450万美元退货成本，再到2011年布朗诉ESA案确立游戏受第一修正案保护。文章对照《GTA 6》MC媒体99分与玩家5.7分的分裂，讨论媒体评分与玩家期待的长期张力。",
+      "tags": [
+        "法律诉讼",
+        "市场分析"
+      ],
+      "keywords": [
+        "GTA",
+        "Rockstar",
+        "Take-Two"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 2,
+      "title": "再登日本畅销总榜，对话天美黑马负责人：半年前差点把项目干没了",
+      "url": "https://news.qq.com/rain/a/20261128A0D8IQ00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-11-28 11:24",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "天美《怪物猎人：旅人》11月27日S0赛季下半版本更新后第三次登顶日本iOS游戏畅销榜、第二次登顶畅销总榜。制作人黄冬与J1助理总经理Ray Ning复盘：2025年初砍掉开放世界Pillar收束为大世界；二测数值极端化导致口碑数据双崩、未达天美内部上线标准，三测回调后先上海外验证；日本发行走ROI优先而非包场秋叶原。团队称日服只是开了好头，国服上线后仍需长期观察。",
+      "tags": [
+        "产品复盘",
+        "出海",
+        "版本更新"
+      ],
+      "keywords": [
+        "怪物猎人：旅人",
+        "天美",
+        "腾讯",
+        "卡普空"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 20,
+      "title": "在线从11万掉到530人，网易雷火首款自研FPS：现在很难要到资源",
+      "url": "https://news.qq.com/rain/a/20261127A09V2900",
+      "source": "游戏新知",
+      "pub_date": "2026-11-27 06:02",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "网易雷火首款自研FPS《界外狂潮》11月初上线最大体量新玩法「边界行者」，仍未扭转颓势：Steam峰值11.4万（SteamDB）跌至日常五六百人，好评率一度67%。官方公告承认工作室困难、人员流失、难要资源。复盘指向定位摇摆——宣发主打娱乐爽感，团队却坚持竞技性并砍移速，引发社区反弹。",
+      "tags": [
+        "产品复盘",
+        "版本更新"
+      ],
+      "keywords": [
+        "界外狂潮",
+        "网易",
+        "坏吉他工作室"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 1,
+      "title": "离开大厂创业，两年换三次方向，CEO直言做AI游戏真难",
+      "url": "https://news.qq.com/rain/a/20261129A0BL9Y00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-11-29 09:39",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "AI游戏《Miniwo》研发两年、三次换方向后上线海外移动端，创始人Jack复盘从多智能体小镇、AI恋综、沙盒剧场到模拟经营+AI叙事的迭代路径。小规模公测次留49.1%、7日留存19.9%、日均时长40-50分钟，一度进入美区Google Play模拟经营榜第17。Jack指出AI游戏算力边际成本高，买断与广告难变现，长期留存与商业化仍待验证。",
+      "tags": [
+        "技术AI",
+        "产品复盘"
+      ],
+      "keywords": [
+        "Miniwo",
+        "AI游戏"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "《影之刃零》梁其伟：我们创造并普及了一种范式",
+      "url": "https://news.qq.com/rain/a/20261128A0777D00",
+      "source": "游戏新知",
+      "pub_date": "2026-11-28 11:01",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《影之刃零》制作人梁其伟专访：游戏Metacritic 88分，发售72小时全球销量破400万，Steam超10万条好评。他阐述以「攻防一体」重构武侠动作范式、功夫朋克美学与民俗考据设计，并称75%以上玩家此前少接触动作游戏。AI方面明确正式包体零AI素材，认为艺术创作涉及定价权。",
+      "tags": [
+        "人物访谈",
+        "产品复盘",
+        "技术AI"
+      ],
+      "keywords": [
+        "影之刃零",
+        "灵游坊",
+        "梁其伟"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 11,
+      "title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
+      "url": "https://news.qq.com/rain/a/20261127A0GNHB00",
+      "source": "GameLook",
+      "pub_date": "2026-11-27 13:41",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "二游《开放空间》11月23日发布停运公告，因收入难覆盖研发与服务器开支，将于2027年2月8日关停，11月24日开启退款。该作由隆匠网络研发，2024年10月网易代理日服首发，两个月后网易终止合作、日服2025年2月停服；团队收回发行权回炉后2025年4月国服公测。创始人李伟告别直播落泪，折射中小二游团队在头部挤压下的生存困境。",
+      "tags": [
+        "关服停运"
+      ],
+      "keywords": [
+        "开放空间",
+        "隆匠网络",
+        "网易"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "飙车、枪战...叠纸的都市开放世界，冲上畅销榜Top 9",
+      "url": "https://news.qq.com/rain/a/20261127A0GMYX00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-11-27 13:39",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《无限暖暖》二周年3.0版本「昨日之城，明日之声」11月27日上线，一度冲上国区iOS游戏畅销榜第九。版本转向都市题材，新增西西亚城与茜尔梅斯两座城市、载具驾驶、店铺经营、联机桌游，以及「铳」「法杖」两种新武器和空中跳跃/冲刺能力，探索与战斗机制仍绑定服装能力设计。",
+      "tags": [
+        "版本更新"
+      ],
+      "keywords": [
+        "无限暖暖",
+        "叠纸"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
+      "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-27 14:39",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《牧场物语》开发商Marvelous启动「早期退休」计划，拟在消费事业部门裁减65个岗位，2026年12月14日至2027年1月8日接受自愿离职，员工预计2027年3月前离开，公司提供特别一次性退休金与再就业支持。",
+      "tags": [
+        "裁员"
+      ],
+      "keywords": [
+        "Marvelous",
+        "腾讯",
+        "牧场物语"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "游戏大厂猛攻AI，PUBG开发商首曝开源AI大语言模型“Raon-1 Mini”",
+      "url": "https://news.qq.com/rain/a/20261127A0GNHU00",
+      "source": "GameLook",
+      "pub_date": "2026-11-27 13:41",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Krafton于11月25日发布韩国首个大语言模型Raon-1 Mini预览版：约300亿总参数MoE架构、推理仅激活约40亿参数，Apache 2.0协议在Hugging Face开源可商用。官方称MultiChallenge 64.9分领先6款海外同规模模型，但对比对象含激活参数更小的模型，含金量存疑。Krafton已承诺投入约1000亿韩元建GPU集群、2026年起每年约300亿韩元支持AI落地。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "Krafton",
+        "Raon-1 Mini",
+        "PUBG"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "CDPR放出“豪言”！《巫师4》要当下一个GTA，索尼欣然押注",
+      "url": "https://news.qq.com/rain/a/20261127A0GNHN00",
+      "source": "GameLook",
+      "pub_date": "2026-11-27 13:41",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "CDPR在Q3财报电话会确认《巫师4》预计2028年发售，并于11月24日与索尼互动娱乐签署涵盖联合市场推广及PS生态/PS Plus布局的新合作协议。联席CEO称《巫师3》到《巫师4》的跨度类似《GTA 5》到《GTA 6》，但《巫师4》开发约513人，对比R星《GTA 6》约4600人规模悬殊；《GTA 6》对旗下老游戏活跃度带来约25%阶段性波动。",
+      "tags": [
+        "财报业绩",
+        "市场分析"
+      ],
+      "keywords": [
+        "CDPR",
+        "巫师4",
+        "索尼"
+      ],
+      "importance": 3
+    }
+  ],
+  "dropped": [
+    {
+      "id": 15,
+      "title": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
+      "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-27 12:55",
+      "reason": "地区性奖项与颁奖，与头部厂商及中国市场无关",
+      "by": "model"
+    },
+    {
+      "id": 17,
+      "title": "Mastered receives funding to support training for games studios in West of England",
+      "url": "https://www.gamesindustry.biz/mastered-receives-funding-to-support-training-for-games-studios-in-west-of-england",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-27 10:59",
+      "reason": "地区性培训资助项目，与头部厂商及中国市场无关",
+      "by": "model"
+    }
+  ],
+  "source_stats": {
+    "游戏葡萄": {
+      "fetched": 3,
+      "selected": 3,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 5,
+      "selected": 5,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 3,
+      "selected": 3,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 6,
+      "selected": 4,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 2
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
