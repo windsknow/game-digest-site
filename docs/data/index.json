@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-01T00:51:54+00:00",
+  "updated": "2026-12-01T17:30:20+00:00",
   "days": [
+    {
+      "date": "2026-12-02",
+      "total": 14,
+      "modules": {
+        "rival": 0,
+        "industry": 4,
+        "product": 3,
+        "newgame": 1,
+        "company": 5,
+        "deep": 0,
+        "ad": 1,
+        "other": 0
+      },
+      "headlines": [
+        "腾讯控股德国游戏公司YAGER申请破产",
+        "PS5游戏活跃用户排行榜:《漫威争锋》第10,《无畏契约》第17《原神》第21",
+        "公测前夜的《星布谷地》：米哈游为什么“反着”做了一款生活模拟游戏？",
+        "11月微信小游戏畅销榜Top100:《我叫MT》,三七《我在古代有座城》跻身TOP10",
+        "Niko Partners: Asia and MENA player spending forecast to grow 4.5% to $92.8bn in 2026"
+      ]
+    },
     {
       "date": "2026-12-01",
       "total": 19,
