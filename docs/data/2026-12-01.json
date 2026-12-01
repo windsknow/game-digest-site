@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T00:51:44+00:00",
+  "model": "deepseek-flash",
+  "total": 19,
+  "modules": {
+    "rival": 0,
+    "industry": 11,
+    "product": 3,
+    "newgame": 0,
+    "company": 3,
+    "deep": 1,
+    "ad": 1,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 2,
+      "reason": "Circana数据：《GTA 6》发售周占美国PS5游玩时长超40%，58%周活用户玩过，量级碾压同期所有产品。"
+    },
+    {
+      "id": 11,
+      "reason": "11月下发212款版号，网易、B站、盛趣、三七均有重点产品过审，另有14款变更运营单位。"
+    },
+    {
+      "id": 14,
+      "reason": "CDPR三季度营收降31%，但《巫师》IP收入增44%，《赛博朋克2077》Steam在线破18.7万创纪录。"
+    },
+    {
+      "id": 17,
+      "reason": "12月35款新游混战：腾讯《异人之下》预约破4800万、米哈游《星布谷地》定档12月4日。"
+    },
+    {
+      "id": 18,
+      "reason": "Sensor Tower：今年国内App Store下架超2400款游戏，62款重点停运产品中超半数运营未满两年。"
+    }
+  ],
+  "items": [
+    {
+      "id": 2,
+      "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+      "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-30 18:35",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Circana数据显示，《GTA 6》发售当周占美国PS5总游玩时长超40%、全球Xbox Series超40%，58%的美国PS5周活用户和53%的全球Xbox周活用户玩过它，人均时长21.1/23.5小时。Fortnite、COD、Roblox分列其后，GTA 5仍居第五。",
+      "tags": [
+        "榜单数据",
+        "市场分析"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Circana",
+        "Rockstar"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "11月212款版号：网易B站盛趣大作要来了",
+      "url": "https://news.qq.com/rain/a/20261130A0GJ1E00",
+      "source": "游戏新知",
+      "pub_date": "2026-11-30 14:50",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "11月下发212款版号，含205款国产和7款进口。重点产品包括网易《雾海之下》、B站《三国火凤燎原》《坎哩坎哩农场》、盛趣《彩虹岛：经典》、三七互娱《合合小世界》、吉比特《魔法石传说：起源》、灵犀互娱《饼干卡不住》等。另有14款游戏变更版号信息，沐瞳《潮汐守望者》运营单位变更为朝夕光年子公司，上海涵城《塞尔之光》变更为腾讯旗下公司。",
+      "tags": [
+        "政策监管"
+      ],
+      "keywords": [
+        "网易",
+        "B站",
+        "盛趣"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 17,
+      "title": "《异人之下》《星布谷地》《三国志：王道天下》领衔，12月35款新游混战",
+      "url": "https://news.qq.com/rain/a/20261130A0E6VI00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-11-30 10:50",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "12月至少35款手游/PC新品上线、18款测试。重点包括腾讯《异人之下》12月17日公测（预约破4800万）、《新三国：荣耀再起》12月10日，米哈游首款生活模拟《星布谷地》12月4日，乐元素《白银之城》12月14日（全球预约破2500万），B站《三国志：王道天下》12月24日。SLG是最拥挤品类，12月10/14/17/24日形成集中上线节点。",
+      "tags": [
+        "新品定档",
+        "市场分析"
+      ],
+      "keywords": [
+        "腾讯",
+        "米哈游",
+        "异人之下"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 18,
+      "title": "2026年超过2400款游戏下架，收入不是唯一的斩杀线",
+      "url": "https://news.qq.com/rain/a/20261130A0DO0300",
+      "source": "游戏新知",
+      "pub_date": "2026-11-30 10:05",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "据Sensor Tower，2026年截至11月国内App Store下架超2400款游戏，与去年全年2600多款基本持平；文章梳理至少62款值得关注的停运/停更产品，超半数运营未满两年。停运主因是收入下滑，但《哈利波特：魔法觉醒》因授权到期、部分产品因业务瘦身而停。行业出现“停更不停服”、陪伴服、复活赛等续命方式，但多数复活产品仍难逃再次停运。",
+      "tags": [
+        "关服停运",
+        "榜单数据"
+      ],
+      "keywords": [
+        "Sensor Tower",
+        "哈利波特魔法觉醒",
+        "腾讯"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
+      "url": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-30 17:26",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "《GTA 6》原声带以16.5万等效专辑单位登顶Billboard 200，成为首张夺冠的游戏原声带；其中专辑销量8.5万、流媒体7800万次点播，黑胶5.7万张创多艺人原声带单周纪录。此前游戏原声带最高仅第29名。",
+      "tags": [
+        "榜单数据",
+        "IP联动"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Billboard",
+        "Rockstar"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "“讲故事的游戏太难卖”！4人苦熬3年不到1000份销量，吐槽：“高好评毫无帮助”",
+      "url": "https://news.qq.com/rain/a/20261130A0GL1Y00",
+      "source": "GameLook",
+      "pub_date": "2026-11-30 14:56",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "法国四人团队Nova-box的叙事游戏《After the Wane》发售前积累1.5万Steam愿望单、10场官方活动、90多个媒体评分、首批48条评测100%好评，但销量不足1000份。团队复盘指出愿望单转化率低、媒体口碑不等于算法流量、5小时14美元的文艺向作品难撬动首日购买，折射叙事类独立游戏的商业困境。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "After the Wane",
+        "Nova-box",
+        "Steam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "游戏老兵开发13款COD后被裁，痛斥：“不推荐入行游戏圈、无稳定工作”",
+      "url": "https://news.qq.com/rain/a/20261130A0GL1U00",
+      "source": "GameLook",
+      "pub_date": "2026-11-30 14:56",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "在Treyarch工作21年、参与13款《使命召唤》的关卡设计师Gavin Goslin今年7月被裁后公开劝退入行。他引用GDC调查称过去两年34%从业者遭遇裁员、超半数仍失业、81%担忧未来，并指出3A成本膨胀与项目制用工是根源，而非单纯AI冲击。",
+      "tags": [
+        "裁员",
+        "人物访谈"
+      ],
+      "keywords": [
+        "动视",
+        "Treyarch",
+        "使命召唤"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "仅8%认可AI，中国游戏圈为何不见“反AI浪潮”？",
+      "url": "https://news.qq.com/rain/a/20261130A0GL1K00",
+      "source": "GameLook",
+      "pub_date": "2026-11-30 14:56",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameLook借冯骥8000字AI长文讨论游戏业AI困境：GDC调查仅8%的3A开发者认为生成式AI对行业有正面影响；AI提升产能却加剧注意力争夺、消解游戏交互壁垒，并冲击中低层岗位。文章指出国内缺乏自下而上的从业者发声机制，平台与厂商几乎一面倒鼓励AI，呼吁头部公司、平台形成共识并提前规划限制手段。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "冯骥",
+        "游戏科学",
+        "GDC"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 15,
+      "title": "《坦克世界》国际冠军赛的中国选手们：热爱代代相传",
+      "url": "https://news.qq.com/rain/a/20261130A0EDY900",
+      "source": "触乐",
+      "pub_date": "2026-11-30 11:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "2026年《坦克世界》国际冠军赛在重庆举行，欧洲DABELYOO夺冠，国服无限之旅半决赛失利、AlphaAsh与2072止步八强。文章通过李文韬、单兵、浩楠等选手故事，呈现国服职业与非职业战队的生存状态：无限之旅是唯一职业队，2072由上班族组成、靠热爱坚持，反映赛事体系从2011年超级杯到WCI的十余年演变。",
+      "tags": [
+        "电竞",
+        "人物访谈"
+      ],
+      "keywords": [
+        "坦克世界",
+        "WCI",
+        "无限之旅"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "DeepSeek一夜间让大量用户失恋，背后是游戏行业的富贵？",
+      "url": "https://news.qq.com/rain/a/20261130A0E9VT00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-11-30 10:57",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "DeepSeek 11月调整使用规则（限制长对话、单次输入约4万字、新增每日额度），导致大量用其玩文游、角色扮演的用户“赛博失恋”。文章分析AI陪伴产品的商业账：Character.AI 8月月活约1200万、收入530万美元但运营支出1330万美元；Tipsy Chat月经常性收入1700万美元已盈利。指出游戏公司在角色塑造与商业化上最有优势，但需解决算力成本、交互形态与低门槛产品化问题。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "DeepSeek",
+        "Character.AI",
+        "AI陪伴"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "UK games media brand GameCentral shuts down after 23 years",
+      "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-30 14:49",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "英国Metro旗下游戏媒体GameCentral运营23年后关停，团队David Jenkins、Michael Beckwith、Adam Starkey被裁。该栏目源自Teletext的Digitiser，2010年转入Metro，曾担任The Game Awards评委。",
+      "tags": [
+        "裁员"
+      ],
+      "keywords": [
+        "GameCentral",
+        "Metro"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 7,
+      "title": "LPL捧杯11天后，《英雄联盟电竞经理》宣告停服：走过了4年半的一生",
+      "url": "https://news.qq.com/rain/a/20261130A0GL1P00",
+      "source": "GameLook",
+      "pub_date": "2026-11-30 14:56",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《英雄联盟电竞经理》在BLG夺得S16冠军11天后公告停运，运营约四年半。游戏2022年公测首月流水破5亿、登iOS畅销榜第三，但因抽卡战力主导、策略性弱导致口碑下滑，2025年后跌出畅销榜前200。补偿仅覆盖账户内仍有点券的用户，引发不满；这也是腾讯今年关停的第11款产品。",
+      "tags": [
+        "关服停运",
+        "电竞"
+      ],
+      "keywords": [
+        "英雄联盟电竞经理",
+        "腾讯",
+        "LPL"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
+      "url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-30 13:10",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "育碧宣布《雷曼：传奇》重制版《Rayman Legends Retold》12月3日发售，由蒙彼利埃与米兰工作室超100人团队开发，结合UbiArt Framework保留原版手感、Snowdrop引擎负责3D表现。",
+      "tags": [
+        "新品定档",
+        "版本更新"
+      ],
+      "keywords": [
+        "雷曼",
+        "育碧"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "在《GTA 6》里，你甚至可以观鸟",
+      "url": "https://news.qq.com/rain/a/20261130A0AO7200",
+      "source": "触乐",
+      "pub_date": "2026-11-30 06:39",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "触乐编译观鸟爱好者文章，记录在《GTA 6》中集齐60种鸟类的体验：游戏进度菜单列出至少60种鸟类，观鸟用双筒望远镜“研究”即可收录，栖息地分布忠实还原南佛罗里达生态，但也存在美洲鹤等濒危物种过于常见等不准确之处。文章认为观鸟是《GTA 6》的额外惊喜，制造混乱仍是核心卖点。",
+      "tags": [
+        "产品复盘"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Rockstar"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 14,
+      "title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
+      "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-30 13:09",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "CDPR第三季度销售额同比下降31%至2.08亿波兰兹罗提、净利润降43%至1.09亿，但《巫师》IP游戏收入增长44%。《赛博朋克2077》Steam同时在线超18.7万创纪录，《巫师3》重制版首发周末峰值13.8万、首日190万日活。",
+      "tags": [
+        "财报业绩"
+      ],
+      "keywords": [
+        "CDPR",
+        "巫师",
+        "赛博朋克2077"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 1,
+      "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
+      "url": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-30 20:53",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Build a Rocket Boy 进入破产管理后，以约2亿美元起诉YouTuber CyberBoi，指其参与对《MindsEye》的负面评论活动。公司负债6170万英镑，其中欠网易3640万英镑；管理人拟用诉讼回款偿债。CyberBoi称法院被误导、部分指控已撤回，判决预计明年1月底前作出。",
+      "tags": [
+        "法律诉讼",
+        "裁员"
+      ],
+      "keywords": [
+        "Build a Rocket Boy",
+        "网易",
+        "MindsEye"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "Spec Ops The Line dev Yager files for bankruptcy",
+      "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-11-30 16:43",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "德国工作室Yager Development（《特殊行动：一线生机》开发商、腾讯2021年起控股）向德国当局提交初步破产申请。该工作室曾开发《死亡岛2》后被撤换，自研《The Cycle: Frontier》2023年停运，近期为Funcom联合开发《沙丘：觉醒》。",
+      "tags": [
+        "裁员",
+        "关服停运"
+      ],
+      "keywords": [
+        "Yager",
+        "腾讯",
+        "Funcom"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "三消大佬怎么打，《Royal Match》夺冠后如何改变《糖果传奇》？",
+      "url": "https://news.qq.com/rain/a/20261130A0GL1N00",
+      "source": "GameLook",
+      "pub_date": "2026-11-30 14:56",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "Naavik分析《Royal Match》取代《糖果传奇》成为三消收入冠军后，如何倒逼后者改造产品：一是核心玩法休闲化，2026年6月起上线特殊元素“点击与滑动”激活，绕开匹配后激活规则，玩家评价两极；二是实时运营现代化，《Royal Match》月均150多场活动、美国玩家月均75次/600分钟，而《糖果传奇》约45次/300分钟，美区App Store推荐活动少约80%；三是Gold Bars从纯付费货币演化为可通过游玩赚取的混合货币。文章指出三消下载量接近2014年以来最低、总时长较2021年腰斩，但收入与RPD上升，在位者需在疏远老玩家与让出份额间走钢丝。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "Royal Match",
+        "糖果传奇",
+        "King"
+      ],
+      "importance": 4,
+      "detail": {
+        "points": [
+          {
+            "title": "核心玩法休闲化追赶",
+            "text": "《Royal Match》以点按、滑动即可激活特殊元素的零摩擦操作，绕开《糖果传奇》沿用多年的“匹配后激活”规则，而这一机制更早由 Playrix“梦幻”系列普及。King 于 2026 年 6 月开始为《糖果传奇》逐步上线“点击与滑动”功能，官方社区评价两极分化：部分玩家抱怨误触激活与策略性下降，另一部分则偏好新机制。在超过 23,000 个在线关卡和庞大长线玩家基础上，此类核心改动难以调校，稍有不慎就会破坏难度曲线；《糖果苏打传奇》已于去年全球上线该改动，《糖果传奇》可能在未来一年内跟进。King 的意图不在短期收入尖峰，而是押注核心体验现代化以支撑未来十年的留存与收入。"
+          },
+          {
+            "title": "Live-Ops 强度差距明显",
+            "text": "《Royal Match》每月运行 150 多场实时运营活动，其美国玩家月均约 75 次游戏、约 600 分钟；《糖果传奇》美国玩家月均约 45 次、约 300 分钟，游玩时长约为前者一半。以 Sensor Tower 美区 App Store 推荐活动同口径对比，2026 年 1 月至 10 月《糖果传奇》平均每月仅 1.0 条，比《Royal Match》的 4.9 条少约 80%。《糖果传奇》自 2021 年起加速：2021 年第二季度做到按月更新季节性内容，2022 年第二季度系列季节性内容频率与深度进一步提升，如今已从大地图闯关演化为含季节性图册、限时活动、高利害竞赛和小游戏的生态。但不可跳过的弹窗、缓慢过场动画吃掉限时道具时间、奖励被摊薄等问题引发玩家不满。"
+          },
+          {
+            "title": "付费货币转向混合模式",
+            "text": "《糖果传奇》的 Gold Bars 历史上是严格付费商品，仅能通过内购获得。受《Royal Match》普及的混合货币模式影响（更早由 Playrix 的 Scapes 系列引入），King 在 2021 至 2023 年间拓宽 Gold Bars 经济，增加与关卡推进、重复游玩挂钩的奖励路径。这并非从零引入：2019 年 Episode Race 已向第一名发放 Gold Bars，此后 2021 年 Chocolate Box 与 Gold Rush、2022 年 Candy Royale 与 Pot of Gold、2023 年奖池更大的 Candy Royale 变体、2024 年 Gold Club 与 Top That!、2025 年 Candy Pin 与 Prize Palooza、2026 年 Deep Dive Dash 陆续加入。其目标是让 Gold Bars 成为日常游玩例行的一部分，形成“赚取—花费”循环，社区对此接受度明显高于玩法改动。"
+          },
+          {
+            "title": "品类大盘倒逼存量变现",
+            "text": "文章强调不应把《糖果传奇》的调整简单视为“抄 RM”。整个三消品类月度总下载量已接近 2014 年以来最低水平，总游玩时长相比 2021 年腰斩有余，而收入与 RPD 尽管近期回落仍大幅上升。UA 成本上升、产品同质化加剧，使增长更依赖留存存量用户并变现。Playrix 的《梦幻家园》《梦幻花园》等长线在位者近年同样叠加更密集的实时运营日历、更慷慨的推进循环与现代化奖励经济。当代解谜玩家已习惯更顺滑的新手引导、更宽容的失败状态、持续不断的实时运营反馈循环与零摩擦触达核心功能，这解释了在位者为何愿意做高风险的核心玩法与经济骨架改造。"
+          },
+          {
+            "title": "规模是缓冲也是枷锁",
+            "text": "改造 10 年以上老游戏，等于在“疏远老玩家”与“让出市场份额”之间走钢丝：收入很大一部分来自已吃透传统机制的长线玩家与高付费玩家。King 的奢侈条件是规模——坐拥数千万活跃用户，可先在选定玩家群体中测试，按玩家游玩年龄分层，长期追踪留存与变现影响，成熟后再扩大推送。但过度谨慎也有代价：每多花一个季度验证，就给《Royal Match》多留一个季度抢占心智、带走玩家和收入，其中一部分再也回不来。根本挑战在于迭代要足够谨慎以护住核心受众，又要足够快以在玩家期待演化时保持存在感。"
+          }
+        ],
+        "takeaway": "对国内厂商的启示：三消竞争已从拉新转向存量留存与变现效率，混合货币、高频 Live-Ops、零摩擦操作正成为新基准线。老产品现代化应优先选择社区阻力小的经济系统改造，核心玩法改动需借助大用户规模分层灰度、按游玩年龄追踪留存与付费，并设定验证时限，避免在谨慎中把窗口期让给上升期竞品。"
+      }
+    },
+    {
+      "id": 10,
+      "title": "十八岁的DNF，正是“想象力”最旺盛的时候？",
+      "url": "https://news.qq.com/rain/a/20261130A0GL1G00",
+      "source": "GameLook",
+      "pub_date": "2026-11-30 14:56",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "DNFU嘉年华首次集结五款DNF产品，IP总负责人尹明镇谈IP宇宙进入“搭骨架”阶段及国服专属内容规划。",
+      "tags": [
+        "展会活动",
+        "IP联动"
+      ],
+      "keywords": [
+        "DNF",
+        "Nexon",
+        "腾讯"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 7,
+      "selected": 7,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 6,
+      "selected": 5,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
