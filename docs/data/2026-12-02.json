@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T17:30:17+00:00",
+  "model": "deepseek-flash",
+  "total": 14,
+  "modules": {
+    "rival": 0,
+    "industry": 4,
+    "product": 3,
+    "newgame": 1,
+    "company": 5,
+    "deep": 0,
+    "ad": 1,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 1,
+      "reason": "腾讯持股过半的德国老牌工作室YAGER申请破产，27年历史、80名员工，凸显腾讯第二方工作室体系风险。"
+    },
+    {
+      "id": 3,
+      "reason": "PS5周活榜曝光：《GTA6》4383万断层第一，网易《漫威争锋》137.9万成唯一进Top10国产游戏。"
+    },
+    {
+      "id": 5,
+      "reason": "米哈游首款生活模拟《星布谷地》12月4日公测，纯外观付费、AI NPC、球面星球，是米哈游拓品类关键一役。"
+    },
+    {
+      "id": 6,
+      "reason": "11月微信小游戏榜：三七6款重回发行商第一，《我叫MT：崛起》空降第4，RPG退潮、塔防扩容。"
+    },
+    {
+      "id": 8,
+      "reason": "Niko预测2026年亚洲与MENA玩家支出928亿美元增4.5%，中国2029年超600亿美元，出海大盘持续扩张。"
+    }
+  ],
+  "items": [
+    {
+      "id": 3,
+      "title": "PS5游戏活跃用户排行榜:《漫威争锋》第10,《无畏契约》第17《原神》第21",
+      "url": "https://news.qq.com/rain/a/20261201A0GC9B00",
+      "source": "GameLook",
+      "pub_date": "2026-12-01 15:38",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "独立开发者通过抓取索尼PS5“欢迎中心”底层接口，汇总美英澳日港五区数据搭建PS5周活榜，收录147款原生游戏。《GTA6》以4383万周活断层第一，超过第3至第10名总和，并带动《GTA5》PS5版383万居第6。网易《漫威争锋》137.9万排第10，为唯一进入全球Top10的国产游戏，美服占62.4%；米哈游《原神》《绝区零》《崩铁》分列21/38/54位，合计超130万周活，日服占比高。腾讯系《无畏契约》第17、《星际战甲》第73。",
+      "tags": [
+        "榜单数据",
+        "出海"
+      ],
+      "keywords": [
+        "网易",
+        "漫威争锋",
+        "米哈游",
+        "GTA6"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 6,
+      "title": "11月微信小游戏畅销榜Top100:《我叫MT》,三七《我在古代有座城》跻身TOP10",
+      "url": "https://news.qq.com/rain/a/20261201A0GC8T00",
+      "source": "GameLook",
+      "pub_date": "2026-12-01 15:38",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "11月微信小游戏畅销榜Top100换血率25%（10月28%），冠亚军《三国：冰河时代》《向僵尸开炮》连续两月不变。两款新品空降前十：《我叫MT：崛起》第4、《我在古代有座城》第8。三七互娱以6款重回发行商数量第一，大梦龙途5款、在线途游3款守冠军，腾讯4款升至第三。RPG从39款降至31款但头部增至2席，塔防从13款增至17款，SLG 8款。长尾仍重，75家发行商中62家仅1款入榜。",
+      "tags": [
+        "榜单数据",
+        "小游戏"
+      ],
+      "keywords": [
+        "三七互娱",
+        "大梦龙途",
+        "微信小游戏",
+        "我叫MT崛起"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 8,
+      "title": "Niko Partners: Asia and MENA player spending forecast to grow 4.5% to $92.8bn in 2026",
+      "url": "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-01 15:12",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Niko Partners预测2026年亚洲与中东MENA游戏市场玩家支出达928亿美元、同比增4.5%，玩家数增3.4%至17.6亿，占全球软件与服务收入近半；付费玩家超3.45亿。2030年规模上调至超1050亿美元。印度为增长最快市场，五年新增近1.5亿玩家；",
+      "tags": [
+        "市场分析",
+        "出海"
+      ],
+      "keywords": [
+        "Niko Partners",
+        "亚洲",
+        "MENA",
+        "GTA6"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 14,
+      "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+      "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-01 09:20",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Valve宣布取消2027年2月Steam Next Fest，原因是游戏及相关内容大幅增加，导致提交与审核流程积压，新合作伙伴入驻延迟，部分独立开发者因此推迟发售。Valve称正增聘人手、开发新工具并探索改进提交流程；已报名开发者将自动取消注册，2月至6月间发售的游戏无法参加6月场次。",
+      "tags": [
+        "政策监管",
+        "硬件平台"
+      ],
+      "keywords": [
+        "Valve",
+        "Steam Next Fest"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "《影之刃零》首月复盘，梁其伟交了份怎样的答卷？",
+      "url": "https://news.qq.com/rain/a/20261201A0GC9600",
+      "source": "GameLook",
+      "pub_date": "2026-12-01 15:38",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《影之刃零》上线满月，制作人梁其伟发长文复盘：首月销量远超预期（此前72小时全平台破400万份），Steam评论超25万条、好评率从79%升至95%，PS5评分4.77；Steam峰值从71万升至83万，满月后日活仍超10万；全平台通关率近50%，Steam成就显示44.2%击败最终Boss。游戏获TGA 2026五项提名并进入玩家之声30强，团队确认新玩法在研、系列故事将继续。",
+      "tags": [
+        "产品复盘",
+        "榜单数据"
+      ],
+      "keywords": [
+        "影之刃零",
+        "灵游坊",
+        "梁其伟"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 9,
+      "title": "对话《饥困荒野》发行制作人：13年后，为什么我们还需要一款不一样的《饥荒》",
+      "url": "https://news.qq.com/rain/a/20261201A0EHX400",
+      "source": "触乐",
+      "pub_date": "2026-12-01 12:39",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "腾讯发行、科雷授权、盛趣研发的《饥困荒野》11月24日上线，连续8天居iOS免费榜榜首。发行制作人黑豆受访称，手游在保留端游沙盒机制基础上降低新手门槛、新增永久家园与可DIY角色特质，并因IP用户反感数值而取消抽卡、改为纯外观付费；未来以42天节奏更新，1月将推非对称玩法“伪装剧场”，目标是做成《饥荒》世界观下的“大游乐场”。",
+      "tags": [
+        "产品复盘",
+        "版本更新"
+      ],
+      "keywords": [
+        "饥困荒野",
+        "腾讯",
+        "盛趣游戏",
+        "饥荒"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 11,
+      "title": "《星球大战：银河赛车手》：“火爆狂飙”与“极品飞车”的老将归来",
+      "url": "https://news.qq.com/rain/a/20261201A0DJXM00",
+      "source": "触乐",
+      "pub_date": "2026-12-01 11:09",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《星球大战：银河赛车手》10月6日发售，由Criterion前骨干2023年成立的Fuse工作室开发，是“星战”赛车游戏24年来首款新作。游戏收录4种反重力赛车，保留撞车系统，生涯模式引入Roguelite随机任务，采用封闭赛道。技术上面向虚幻引擎5优化，四台主机均稳定60帧，PS5 Pro原生1728p。Fuse仅75人、外包超千人，开发周期3年9个月。",
+      "tags": [
+        "产品复盘",
+        "硬件平台"
+      ],
+      "keywords": [
+        "星球大战银河赛车手",
+        "Fuse",
+        "Criterion"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "公测前夜的《星布谷地》：米哈游为什么“反着”做了一款生活模拟游戏？",
+      "url": "https://news.qq.com/rain/a/20261201A0GC8X00",
+      "source": "GameLook",
+      "pub_date": "2026-12-01 15:38",
+      "also_seen_in": [
+        "触乐",
+        "游戏葡萄"
+      ],
+      "module": "newgame",
+      "summary": "米哈游首款生活模拟游戏《星布谷地》12月1日开启预下载、12月4日全球公测，PC/iOS/安卓三端互通，计划2027年登陆Switch 2。制作人CiCi等主创介绍：游戏刻意弱化数值与每日打卡，时间与现实24小时同步；以球面小星球为核心视觉，重构渲染管线解决眩晕与光影；社交克制，不开放世界频道、仅动作表情与写信；AI NPC“娜洛”基于自研大模型具备记忆与人格；商业化仅外观付费，上线提供超1000件免费服装家具。",
+      "tags": [
+        "新品定档",
+        "技术AI"
+      ],
+      "keywords": [
+        "米哈游",
+        "星布谷地",
+        "CiCi"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 1,
+      "title": "腾讯控股德国游戏公司YAGER申请破产",
+      "url": "https://news.qq.com/rain/a/20261201A0GC9N00",
+      "source": "GameLook",
+      "pub_date": "2026-12-01 15:38",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "腾讯持股的德国老牌工作室YAGER于11月26日向法院申请临时破产，法院已下令启动程序。YAGER 1999年成立，曾开发《特殊行动：一线生机》，2020年获腾讯注资、2021年腾讯取得过半股份，近年主要辅助Funcom开发《沙丘：觉醒》。其《The Cycle: Frontier》因外挂与玩家流失于2023年停服，员工从150人缩至80人。腾讯与YAGER均未回应原因。",
+      "tags": [
+        "关服停运",
+        "并购"
+      ],
+      "keywords": [
+        "腾讯",
+        "YAGER",
+        "特殊行动一线生机",
+        "沙丘觉醒"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "狂卖3000万份的《幻兽帕鲁》手游国服敲定！儒意景秀获代理权",
+      "url": "https://news.qq.com/rain/a/20261201A0GC9G00",
+      "source": "GameLook",
+      "pub_date": "2026-12-01 15:38",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "中国儒意旗下儒意景秀获得KRAFTON旗下PUBG STUDIOS研发的《Palworld Mobile》中国大陆代理发行权。该手游为独立重构产品，简化捕捉与战斗、加入广场配种与PVP等社交内容，目前仅日韩开启首测招募，档期与付费模式未公布。儒意景秀此前已拿下《幻兽帕鲁》TCG大陆独家授权，并运营过《红警OL》《世界启元》等产品。",
+      "tags": [
+        "IP联动",
+        "出海"
+      ],
+      "keywords": [
+        "儒意景秀",
+        "幻兽帕鲁",
+        "KRAFTON",
+        "PUBG STUDIOS"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring",
+      "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-01 12:25",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "据法国工会STJV，网易旗下Quantic Dream自今年初启动的重组已波及《星球大战：Eclipse》与《Spellcasters Chronicles》团队约100名员工。该工作室5月宣布MOBA《Spellcasters Chronicles》上线三个月即关服，随后开始重组并称优先内部转岗。",
+      "tags": [
+        "裁员"
+      ],
+      "keywords": [
+        "Quantic Dream",
+        "网易",
+        "星球大战Eclipse"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "Fenris Creations reduces headcount in Reykjavik, similar plans proposed for London studio",
+      "url": "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-01 10:48",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《EVE Online》开发商Fenris Creations宣布裁员，雷克雅未克工作室缩编，伦敦工作室提出类似方案（仍在协商），上海工作室不受影响。公司称因行业商业环境变化，需“可持续经营”。其《EVE Online》《EVE Frontier》《EVE Vanguard》计划不变。",
+      "tags": [
+        "裁员"
+      ],
+      "keywords": [
+        "Fenris Creations",
+        "EVE Online",
+        "Pearl Abyss"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
+      "url": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-01 10:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "法国独立工作室Runes Studio获200万欧元融资，投资方包括ForsVC、Bpifrance、Pix Capital等。30人团队将用这笔钱对自研项目持股，目标到2031年每年发行一款游戏。",
+      "tags": [
+        "融资"
+      ],
+      "keywords": [
+        "Runes Studio",
+        "Amplitude",
+        "Dotemu"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "看完新赛季直播，我终于懂了“再过一百年我还要玩王者荣耀”",
+      "url": "https://news.qq.com/rain/a/20261201A0GAVM00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-01 15:34",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《王者荣耀》S46新赛季前瞻直播：新英雄伏鹤、赵怀真玩法升级、创意峡谷与共鸣之战回归。",
+      "tags": [
+        "版本更新",
+        "电竞"
+      ],
+      "keywords": [
+        "王者荣耀",
+        "腾讯"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GameLook": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 5,
+      "selected": 5,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 3,
+      "selected": 2,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    }
+  }
+}
