@@ -1,6 +1,27 @@
 {
-  "updated": "2026-11-30T00:51:40+00:00",
+  "updated": "2026-12-01T00:51:54+00:00",
   "days": [
+    {
+      "date": "2026-12-01",
+      "total": 19,
+      "modules": {
+        "rival": 0,
+        "industry": 11,
+        "product": 3,
+        "newgame": 0,
+        "company": 3,
+        "deep": 1,
+        "ad": 1,
+        "other": 0
+      },
+      "headlines": [
+        "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+        "11月212款版号：网易B站盛趣大作要来了",
+        "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
+        "《异人之下》《星布谷地》《三国志：王道天下》领衔，12月35款新游混战",
+        "2026年超过2400款游戏下架，收入不是唯一的斩杀线"
+      ]
+    },
     {
       "date": "2026-11-30",
       "total": 18,
