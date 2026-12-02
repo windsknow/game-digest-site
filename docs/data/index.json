@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-01T17:30:20+00:00",
+  "updated": "2026-12-02T22:50:42+00:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "total": 19,
+      "modules": {
+        "rival": 0,
+        "industry": 5,
+        "product": 4,
+        "newgame": 0,
+        "company": 7,
+        "deep": 0,
+        "ad": 3,
+        "other": 0
+      },
+      "headlines": [
+        "游戏太多，Steam取消2027年2月新品节，开发者怒斥：“砍了所有人的腿”",
+        "Xbox reportedly finds buyer for Arkane Studios following consultation period",
+        "蛮啾《蓝色星原》开服破亿！PC收入占比超65%！二游进入PC主导周期",
+        "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
+        "米哈游拉开12月血战序幕：再登畅销榜Top 1，角色抽一送二"
+      ]
+    },
     {
       "date": "2026-12-02",
       "total": 14,
