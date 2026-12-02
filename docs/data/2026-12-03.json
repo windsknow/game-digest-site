@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T22:50:40+00:00",
+  "model": "deepseek-flash",
+  "total": 19,
+  "modules": {
+    "rival": 0,
+    "industry": 5,
+    "product": 4,
+    "newgame": 0,
+    "company": 7,
+    "deep": 0,
+    "ad": 3,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 4,
+      "reason": "Valve取消2027年2月Steam新品节，10月新品节近8000款游戏、近半涉AI，审核积压引发行业震动"
+    },
+    {
+      "id": 18,
+      "reason": "Xbox为Arkane找到接近成交的匿名买家，育碧谈判告吹，Blade超预算成出售动因"
+    },
+    {
+      "id": 9,
+      "reason": "《蓝色星原》首日流水破亿、PC占比超65%，印证二游进入PC主导周期"
+    },
+    {
+      "id": 1,
+      "reason": "Xbox取消提交概念审批省14个工作日、零售机可变开发机，全面降低开发门槛"
+    },
+    {
+      "id": 19,
+      "reason": "《绝区零》3.4版本重回iOS畅销榜首，三合一角色+星铁联动堆料拉满"
+    }
+  ],
+  "items": [
+    {
+      "id": 4,
+      "title": "游戏太多，Steam取消2027年2月新品节，开发者怒斥：“砍了所有人的腿”",
+      "url": "https://news.qq.com/rain/a/20261202A0GWUF00",
+      "source": "GameLook",
+      "pub_date": "2026-12-02 15:30",
+      "also_seen_in": [
+        "GamesIndustry.biz"
+      ],
+      "module": "industry",
+      "summary": "Valve宣布取消原定2027年2月的Steam新品节，下一次要到6月，理由是提交游戏数量激增导致审核严重积压、需重新设计新品节的运作与陈列方式并改进新合作伙伴注册流程。10月新品节涌入近8000款游戏、环比增超60%，同月Steam新发售游戏中近半被指使用AI生成。开发者反应激烈，No More Robots的Mike Rose称这是「砍了所有人的腿」，并批评Valve回避AI垃圾问题；也有发行商认为暂停合理。GameLook认为一刀切虽缓解审核压力，但也切掉了部分原创团队的曝光窗口。",
+      "tags": [
+        "政策监管",
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "Valve",
+        "Steam",
+        "新品节"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 5,
+      "title": "TGA玩家之声首轮提名公布：《影之刃零》入围，《原神》《鸣潮》在列！",
+      "url": "https://news.qq.com/rain/a/20261202A0GWU900",
+      "source": "GameLook",
+      "pub_date": "2026-12-02 15:30",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "2026年TGA玩家之声首轮30强公布，国产游戏占三席：《影之刃零》《原神》《鸣潮》。30进10首轮投票12月2日截止，第二轮12月4日开启并清零重投。文章梳理三款产品的基本盘：《影之刃零》10月29日上线72小时全平台销量破400万份、Steam峰值83.4万、好评率升至95%；《原神》月活4000万-5000万、累计流水超70亿美元；《鸣潮》上届卫冕、海外月活峰值230万。同榜还有领跑八项提名的《GTA6》等强敌。",
+      "tags": [
+        "榜单数据",
+        "出海"
+      ],
+      "keywords": [
+        "影之刃零",
+        "原神",
+        "鸣潮",
+        "TGA"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "买量不如卖量？腾讯海外休闲工作室Miniclip推出广告平台，多家休闲大佬跟进",
+      "url": "https://news.qq.com/rain/a/20261202A0GWU400",
+      "source": "GameLook",
+      "pub_date": "2026-12-02 15:30",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "买量成本上升背景下，多家休闲手游厂商自建广告平台：腾讯海外休闲工作室Miniclip于10月推出兼具获客与变现的AdSurge，开发历时三年、借收购Easybrain获得规模，算法基于自有全球流量数据独立开发，目前在Miniclip广告变现中占比个位数但贡献双位数利润；Voodoo推出Helix（已获AppLovin MAX与Unity LevelPlay认证，350款游戏接入）；Hungry Studio推出Hungry Exchange，其Block Blast 2025年12月DAU 7000万、MAU 3亿。",
+      "tags": [
+        "市场分析",
+        "出海"
+      ],
+      "keywords": [
+        "Miniclip",
+        "腾讯",
+        "Voodoo",
+        "Hungry Studio"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "Supercell CEO访谈：“AI时代不需要200万款新游戏，而是10款精品”",
+      "url": "https://news.qq.com/rain/a/20261202A0GWU000",
+      "source": "GameLook",
+      "pub_date": "2026-12-02 15:30",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Supercell CEO Ilkka Paananen在Slush大会谈AI与游戏开发：人类创造力与「品味」仍是核心，AI能让小团队更快创新，但「世界不需要200万款新游戏，只需要10款精品」，AI复制现有游戏最多只能达到原版约80%的体验。他认为打造爆款需要运气、优秀团队和敢冒险，并以科学实验心态看待失败，公司放弃项目时会开香槟庆祝所学。",
+      "tags": [
+        "人物访谈",
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Supercell",
+        "Paananen",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 21,
+      "title": "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine",
+      "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-02 08:50",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameMaker宣布采纳Godot引擎项目的AI贡献准则，以「保护引擎的持续稳定与可维护性」。四条主要规则包括：禁止人际沟通中使用AI生成文本、禁止AI代理替开发者提交PR、限制AI生成代码与面向用户的图像音频素材。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "GameMaker",
+        "Godot"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "蛮啾《蓝色星原》开服破亿！PC收入占比超65%！二游进入PC主导周期",
+      "url": "https://news.qq.com/rain/a/20261202A0GWTP00",
+      "source": "GameLook",
+      "pub_date": "2026-12-02 15:30",
+      "also_seen_in": [
+        "触乐"
+      ],
+      "module": "product",
+      "summary": "蛮啾《蓝色星原：旅谣》11月26日公测，制作人陈鹤内部信披露首日流水破亿、PC端占比超65%、安卓约三成、iOS不足一成，iOS畅销榜最好第26名。文章以此复盘二游向PC主导的转向：《无限暖暖》国内PC超50%、《明日方舟：终末地》国内PC近60%、《异环》国内PC约65%，跨端发行成新一代二游标配。游戏先在亚洲上线，英文版预计2027年夏登陆PC/移动，PS端后续推进；文中也提到移动端优化等争议。",
+      "tags": [
+        "出海",
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "蓝色星原",
+        "蛮啾",
+        "二游"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 19,
+      "title": "米哈游拉开12月血战序幕：再登畅销榜Top 1，角色抽一送二",
+      "url": "https://news.qq.com/rain/a/20261202A0DM2P00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-02 10:26",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《绝区零》3.4版本上线后时隔4个月再登iOS游戏畅销榜第1、总榜第2，《云·绝区零》游戏榜第3。版本推出二游首个三建模合一角色「挽昼」（抽一送二，动作模组超300个、由五位战斗策划共同设计），并与《崩坏：星穹铁道》知更鸟、卡芙卡首次大型联动；搜打撤玩法「贝果计划」迎来新地图黑水基地与新赛季内容。文章同时提到游戏入选央视CPOPwave十大出海案例、获Google Play 2026最佳持续运营奖，FES吸引超4万玩家。",
+      "tags": [
+        "版本更新",
+        "IP联动",
+        "电竞"
+      ],
+      "keywords": [
+        "绝区零",
+        "米哈游",
+        "挽昼"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 10,
+      "title": "AI捏出来的怪兽，能进游戏当BOSS了吗？",
+      "url": "https://news.qq.com/rain/a/20261202A0GWTH00",
+      "source": "GameLook",
+      "pub_date": "2026-12-02 15:30",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "影眸Hyper3D上线Hyper3D Low-Poly与Hyper3D Rigging两项功能，瞄准游戏3D资产管线中最耗时的重拓扑与绑骨环节。Low-Poly支持200-10000面调节、千万面级高模秒级重拓扑、API最快15秒出带贴图低模，并做到法线烘焙级高低模一致性；Rigging覆盖人形、四足、鸟类、龙、怪兽等预设骨骼，支持自然语言增删骨骼与手指级绑定，内置250余种动画并可导出FBX/GLB/USDZ。底层研究SATO、ACT均发表于SIGGRAPH 2026与ACM TOG，Hyper3D Rodin已接入《蛋仔派对》移动端Runtime及Unity中国团结引擎。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "影眸Hyper3D",
+        "Unity中国",
+        "蛋仔派对"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 23,
+      "title": "6天狂卖20万份、被马斯克转发，这款游戏够创意！",
+      "url": "https://news.qq.com/rain/a/20261202A075GQ00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-02 03:02",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "韩国开发者Optima Arch一人用一年时间、借助Gemini/Codex/Claude与两款AI绘画工具做出肉鸽自走棋《转运军团》，11月13日上线后一周销量破20万份、收入超133万美元，介绍推文被马斯克转发；Gamalytic显示目前售出34.9万份，约66.3%来自中国用户，国区好评率76%。文章分析其把自走棋与肉鸽融合、用局外养成控制随机性显现策略性，也指出随机性过强、数值平衡与BUG等问题，并对比《FrogeTax》《破壳行动》等AI独立游戏成绩。",
+      "tags": [
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "转运军团",
+        "Optima Arch",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 1,
+      "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
+      "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-02 19:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "微软公布Xbox平台面向开发者的一揽子更新：取消游戏提交的概念审批环节，可节省最多14个工作日；零售主机可激活为开发机；PlayFab跨平台服务免费开放；Playtest支持最多1万人测试未发布版本；并上线AMD FSR 4.1.2/Lite升频、编译速度提升4-5倍的着色器工具等。",
+      "tags": [
+        "硬件平台",
+        "技术AI"
+      ],
+      "keywords": [
+        "微软",
+        "Xbox",
+        "PlayFab"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 18,
+      "title": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
+      "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-02 11:09",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "据The Verge，Xbox在7月启动的法国协商程序后已为Arkane Studios找到接近成交的匿名买家，交易可让Arkane完成《Marvel's Blade》并作为XGP首日作品发售；此前传出的育碧收购谈判「不太可能推进」，微软也考虑过管理层收购。报道称Blade超预算，是微软出售工作室的部分原因。",
+      "tags": [
+        "并购",
+        "裁员"
+      ],
+      "keywords": [
+        "Arkane",
+        "微软",
+        "Xbox",
+        "Blade"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "Drop Duchy publisher The Arcade Crew folds into parent Dotemu to \"benefit from the large audience Dotemu has grown\"",
+      "url": "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-02 16:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "法国发行商Dotemu将旗下独立厂牌The Arcade Crew并入主体，员工全部转入且无裁员。CEO Imbert称Dotemu近年增长带来的受众规模远超Arcade Crew，合并是为让合作工作室触达更大用户群；",
+      "tags": [
+        "并购"
+      ],
+      "keywords": [
+        "Dotemu",
+        "The Arcade Crew"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "短剧冲击游戏？腾讯网易疯狂干短剧：绿泡泡MAU高达1.6亿",
+      "url": "https://news.qq.com/rain/a/20261202A0GWTU00",
+      "source": "GameLook",
+      "pub_date": "2026-12-02 15:30",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "短剧高速增长冲击游戏用户时长：QuestMobile数据显示9月红果短剧MAU破4.3亿、日均使用超2.5小时。丁磊在网易Q3电话会承认短剧短期影响游戏，网易已上架互动短剧平台「天马APP」，走内容付费+UGC编辑器路线；腾讯在微信内做「绿泡泡短剧」，MAU达1.6亿，采用免费+广告IAA模式，依托微信14亿MAU与社交裂变。文章认为两家路径不同，短剧与游戏正互相融合。",
+      "tags": [
+        "市场分析",
+        "小游戏"
+      ],
+      "keywords": [
+        "腾讯",
+        "网易",
+        "短剧",
+        "绿泡泡"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "\"The people that work in the industry are far more valuable than a CEO\" – Former Id Software staff explain why their new studio Hidden Horses is employee-owned",
+      "url": "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-02 15:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "约20名被微软裁掉的Id Software员工成立新工作室Hidden Horses，采用员工所有制。受访者称微软裁员136人（96名内部+40名远程），超过工作室半数，而此前员工已投票组建工会试图争取裁员保护。团队认为行业过度押注大项目和长线服务型游戏，存在更聚焦作品的市场空间，首款游戏将通过众筹启动。",
+      "tags": [
+        "裁员",
+        "人事变动"
+      ],
+      "keywords": [
+        "Hidden Horses",
+        "Id Software",
+        "微软"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 15,
+      "title": "Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate",
+      "url": "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-02 14:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Dan Houser的Absurd Ventures与韩国Smilegate再度合作，开发基于Absurdaverse喜剧IP的开放世界AAA游戏，Houser任创意总监兼主笔，与前Rockstar同事Michael Unsworth、Lazlow Jones合作，主要由Absurd Marin工作室开发（负责人为Ascendant Studios创始人Bret Robbins）。Smilegate 2024年已战略投资Absurd Ventures并拿下其科幻宇宙A Better Paradise的AAA发行权。",
+      "tags": [],
+      "keywords": [
+        "Absurd Ventures",
+        "Smilegate",
+        "Dan Houser"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 24,
+      "title": "前灵犀互娱的爆款制作人创业，做了款大富翁+修仙游戏",
+      "url": "https://news.qq.com/rain/a/20261202A075GD00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-02 03:02",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "前灵犀互娱南瓜工作室负责人颜科西去年离职创业，团队约9人，做轻量化修仙肉鸽《步步仙机》（大富翁走格子+修仙+肉鸽+洞府），今年8月小规模测试、计划明年1月公测，走少而精、自研自发路线，AI进入全部生产环节。颜科西入行20余年，历经网易、简悦、灵犀，主导的《风之大陆》累计收入超46亿元、月峰值破亿，目前月收入仍约600万元。",
+      "tags": [
+        "人事变动",
+        "技术AI"
+      ],
+      "keywords": [
+        "颜科西",
+        "灵犀互娱",
+        "步步仙机"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 17,
+      "title": "250 亿美元买量大战之外：86 亿小时直播里，新游出海的下一个发现渠道",
+      "url": "https://news.qq.com/rain/a/20261202A0E5UU00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-02 11:11",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "Twitch联合亚马逊广告推介游戏出海直播营销方案，称月访客超1.05亿、广告可见率92%。",
+      "tags": [
+        "出海"
+      ],
+      "keywords": [
+        "Twitch",
+        "亚马逊广告"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 20,
+      "title": "CFM十一周年：“新生”不只是口号",
+      "url": "https://news.qq.com/rain/a/20261202A0CYDW00",
+      "source": "触乐",
+      "pub_date": "2026-12-02 09:39",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "CFM十一周年庆在杭州举办并上线「火线新生」版本，公布地图重制、引擎优化与赛事更新。",
+      "tags": [
+        "版本更新",
+        "展会活动"
+      ],
+      "keywords": [
+        "穿越火线",
+        "CFM"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 22,
+      "title": "史蒂夫·布西密加盟《坦克世界》假日行动，为节日带来复古悬疑感",
+      "url": "https://news.qq.com/rain/a/20261202A09KMF00",
+      "source": "触乐",
+      "pub_date": "2026-12-02 06:09",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "史蒂夫·布西密出任《坦克世界》2026假日行动大使，饰演调查记者「老冷」并录制语音。",
+      "tags": [
+        "IP联动",
+        "展会活动"
+      ],
+      "keywords": [
+        "坦克世界",
+        "史蒂夫·布西密"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [
+    {
+      "id": 14,
+      "title": "Publishers should create charity bundles to raise money for laid-off game developers | Opinion",
+      "url": "https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-02 14:00",
+      "reason": "劳资纠纷与裁员后从业者困境的个人随笔",
+      "by": "model"
+    }
+  ],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 11,
+      "selected": 6,
+      "ad": 0,
+      "merged": 4,
+      "dropped": 1
+    },
+    "GameLook": {
+      "fetched": 7,
+      "selected": 7,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 3,
+      "selected": 0,
+      "ad": 2,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
