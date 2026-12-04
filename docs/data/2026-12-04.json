@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:51:24+00:00",
+  "model": "deepseek-flash",
+  "total": 16,
+  "modules": {
+    "rival": 0,
+    "industry": 4,
+    "product": 3,
+    "newgame": 1,
+    "company": 4,
+    "deep": 2,
+    "ad": 2,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 12,
+      "reason": "Sensor Tower 数据显示《GTA 6》发售 11 天令 PS 其他游戏玩家数跌 38%，自身日均 2760 万，格局级冲击"
+    },
+    {
+      "id": 6,
+      "reason": "《怪物猎人：旅人》海外首月流水 1.3 亿元，日本贡献 64%，成腾讯下半年出海最大惊喜"
+    },
+    {
+      "id": 5,
+      "reason": "网易子公司 Quantic Dream 裁员波及《星球大战：日蚀》，此前已裁 115 人，项目前景存疑"
+    },
+    {
+      "id": 8,
+      "reason": "库洛首曝多人共斗新作《不完全燃烧》，四职业协作打巨型 BOSS，切入二游新赛道"
+    }
+  ],
+  "items": [
+    {
+      "id": 12,
+      "title": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+      "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-03 13:05",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Sensor Tower 估算《GTA 6》发售 11 天内，PlayStation 平台其他游戏日均玩家数下降 38%、Xbox 下降 25%，《使命召唤》分别跌 56% 和 48%，《赛博朋克2077》跌 63% 和 50%。",
+      "tags": [
+        "榜单数据",
+        "市场分析"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Sensor Tower",
+        "使命召唤",
+        "Rockstar"
+      ],
+      "importance": 5
+    },
+    {
+      "id": 6,
+      "title": "天美《怪物猎人：旅人》首月海外狂揽1.3亿元！日本独扛超六成收入",
+      "url": "https://news.qq.com/rain/a/20261203A0GART00",
+      "source": "GameLook",
+      "pub_date": "2026-12-03 15:07",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "据 PocketGamer 数据，腾讯天美《怪物猎人：旅人》10 月 29 日海外移动端上线首月流水 2000 万美元（约 1.3 亿元），其中 App Store 贡献 1520 万美元；AppMagic 估算日本首月流水近 1290 万美元、占比 64%，美国 7%、中国台湾 5%。游戏三次登顶日本 iOS 畅销榜，获 TGA 最佳移动游戏提名。国服计划 2027 年或更晚，PC 版将登陆 WeGame。",
+      "tags": [
+        "出海",
+        "榜单数据"
+      ],
+      "keywords": [
+        "怪物猎人旅人",
+        "腾讯",
+        "天美"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "Steam取消新品节，itch.io揭竿而起“我来办”！玩家：不封AI垃圾有啥用？",
+      "url": "https://news.qq.com/rain/a/20261203A0GAS700",
+      "source": "GameLook",
+      "pub_date": "2026-12-03 15:07",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Valve 12 月 1 日宣布取消 2027 年 2 月 Steam 新品节以争取时间改进 6 月场次，引发开发者不满；itch.io 次日即宣布自办新游戏与 Demo 节，截至发稿已有 744 个项目报名，允许未完成作品提交并保护未公开页面。文章指出 itch.io 此举也有自救意味：8-10 月其每日新建项目从 3000 涨至 6000，11 月已删除数 TB AI 垃圾内容，玩家批评其 AI 审核过松。",
+      "tags": [
+        "展会活动",
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Steam",
+        "itch.io",
+        "Valve"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "马斯克直播“用自家AI代练暗黑”：AI做游戏成灾后，AI开始玩游戏？",
+      "url": "https://news.qq.com/rain/a/20261203A0GAS200",
+      "source": "GameLook",
+      "pub_date": "2026-12-03 15:07",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "马斯克 12 月 1 日直播用 Groktimus AI 在《暗黑破坏神IV》第 16 赛季与三名真人组队，观看达 160 万次；该 AI 与特斯拉 FSD 同源，仅靠屏幕像素流输出键鼠操作，不读内存不调 API。文章指出这类 AI 在现有反作弊体系下几乎无法检测，腾讯安全总监称传统方案受全新挑战；米哈游《崩坏》团队 11 月也发布类似通用模型 Gamer。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "马斯克",
+        "暗黑破坏神IV",
+        "米哈游",
+        "反作弊"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "移动端成次要渠道？《异环》采访透露：PC+PS5 玩家占比高达 70%",
+      "url": "https://news.qq.com/rain/a/20261203A0GARO00",
+      "source": "GameLook",
+      "pub_date": "2026-12-03 15:07",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "幻塔工作室在 Push Square 专访中首次披露，《异环》PS5 与 PC 合计约占全球活跃玩家 70%，移动端并非主力。团队称 TGA 最佳移动游戏提名意义重大，并介绍 1.5 版本外卖配送玩法、经营管理内容的拓展思路，以及首个周年庆将带玩家离开海特洛、进入遵循不同规则的新区域，围绕「异象与人类关系」展开更个人化的叙事。",
+      "tags": [
+        "人物访谈",
+        "市场分析"
+      ],
+      "keywords": [
+        "异环",
+        "完美世界",
+        "幻塔工作室"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "在《王者荣耀世界》S2里，“事业粉”看到了什么？",
+      "url": "https://news.qq.com/rain/a/20261203A0DU1000",
+      "source": "触乐",
+      "pub_date": "2026-12-03 11:09",
+      "also_seen_in": [
+        "游戏陀螺"
+      ],
+      "module": "product",
+      "summary": "《王者荣耀世界》S2 赛季「剑心不灭」12 月 3 日上线，以李白为核心推出新主线（姑射山、心剑空间四季 BOSS 战）与第一人称扮演段落；战斗改为「主共鸣+共流」取消双共鸣切换，降低操作门槛；新增首个 12 人团本「共冕之战·剑心三问」、装等继承与定向重铸、王者之路成长引导，并优化移动端发热卡顿。文章认为这是一次从基础体验到核心内容的集中打磨。",
+      "tags": [
+        "版本更新"
+      ],
+      "keywords": [
+        "王者荣耀世界",
+        "李白"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "在“云顶之弈”的“棱彩音乐盛典”里MIX一首你的专属热曲",
+      "url": "https://news.qq.com/rain/a/20261203A0864U00",
+      "source": "触乐",
+      "pub_date": "2026-12-03 03:19",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《云顶之弈》第 19 赛季「棱彩音乐盛典」12 月 3 日上线，五杀乐队、K/DA、真实伤害、心之钢、离子火花等乐团回归，混音支持四五种音乐风格叠加。机制上真实伤害可切 A/B 面、大触打击乐提供调音台、离子火花引入应援、K/DA 按总星级升级，弈子解锁机制升级以减少意外解锁。触乐在西安曲江电竞中心线下试玩后认为赛季记忆点与可玩性俱佳。",
+      "tags": [
+        "版本更新",
+        "IP联动"
+      ],
+      "keywords": [
+        "云顶之弈",
+        "英雄联盟",
+        "拳头游戏"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "押注四人共斗！库洛终于端出旗舰新游，《不完全燃烧》首曝",
+      "url": "https://news.qq.com/rain/a/20261203A0GARK00",
+      "source": "GameLook",
+      "pub_date": "2026-12-03 15:07",
+      "also_seen_in": [
+        "触乐",
+        "游戏新知"
+      ],
+      "module": "newgame",
+      "summary": "库洛游戏 12 月 3 日首曝自研新作《不完全燃烧》（Burn Nor Blaze）实机与概念 PV，同步开启预约及技术性测试招募。这是库洛首款多人联机共斗 ACT，四名「燃烧者」分压制（坦克）、歼灭（近战/远程输出）、协力（治疗+召唤）三类职能，主打四人协力挑战巨型 BOSS。文章分析其切入共斗赛道是为在单人动作二游边际效益递减下寻找增量，但需解决网络同步、镜头调度与长线循环难题。",
+      "tags": [
+        "新品曝光"
+      ],
+      "keywords": [
+        "不完全燃烧",
+        "库洛游戏"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 5,
+      "title": "网易子公司《底特律变人》开发商裁员100人！星战IP新游戏能否平稳落地？",
+      "url": "https://news.qq.com/rain/a/20261203A0GARZ00",
+      "source": "GameLook",
+      "pub_date": "2026-12-03 15:07",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "网易全资子公司 Quantic Dream 被曝裁员，涉及《星球大战：日蚀》项目组，首席视觉特效总监已确认离职。此前公司因免费 MOBA《Spellcasters Chronicles》EA 三个月即中止（Steam 好评率 59%、峰值不足千人）宣布重组裁员 115 人，约占四分之一。《日蚀》开发近五年、今年上半年传出进度半停滞，落地前景蒙上阴影。",
+      "tags": [
+        "裁员",
+        "产品复盘"
+      ],
+      "keywords": [
+        "网易",
+        "Quantic Dream",
+        "星球大战日蚀"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 1,
+      "title": "Media publisher Future says its gaming brands are \"in transition\" as it posts £202m loss",
+      "url": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-03 16:11",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Future PLC 全年亏损 2.022 亿英镑，营收降 4% 至 7.104 亿英镑，调整后 EBITDA 降 19%；旗下 PC Gamer、GamesRadar+ 等游戏品牌被列为「转型中」，网站流量较 2022 年 3 月近乎腰斩，电商收入降 18%、程序化广告降 26%。",
+      "tags": [
+        "财报业绩",
+        "裁员"
+      ],
+      "keywords": [
+        "Future",
+        "PC Gamer",
+        "GamesRadar+"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\"",
+      "url": "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-03 14:58",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Playdead 联合创始人 Dino Patti 披露与 Arnt Jensen 的 IP 诉讼庭审情况：纠纷核心是他 2025 年 3 月发布的一张《Limbo》配图 LinkedIn 帖，Jensen 索赔 7.3 万美元，Patti 称已在一周内删除。",
+      "tags": [
+        "法律诉讼",
+        "人物访谈"
+      ],
+      "keywords": [
+        "Playdead",
+        "Dino Patti",
+        "Limbo"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 17,
+      "title": "Twitch CEO Dan Clancy steps down, wants \"time to explore\" other ventures",
+      "url": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-03 08:46",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Twitch CEO Dan Clancy 宣布卸任，将在继任者确定前留任并协助过渡，称希望有时间探索科技与社会连接等议题。他 2019 年加入任总裁，2023 年接替联合创始人 Emmett Shear 出任 CEO。上月 Twitch 广告合作负责人 Shawn O'Meara 也已离职。",
+      "tags": [
+        "人事变动"
+      ],
+      "keywords": [
+        "Twitch",
+        "Dan Clancy"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 2,
+      "title": "The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward",
+      "url": "https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-03 15:51",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "文章探讨独立工作室「集体制」这一第三条路：既不像独立经营那样脆弱，也不像被大厂收购那样面临裁员与关停风险（研究称 2000 年以来三分之一被收购工作室遭关闭）。以 Kepler Interactive 为范本，详述 Isle of Strays（瑞典，换股模式，已扩至 10 家工作室）、Nova Assembly（塞浦路斯，控股公司持各工作室 51% 股份，5 家工作室）与 Indie Asylum（蒙特利尔非营利，近 300 名开发者，四步孵化流程，天使投资最高 50 万加元）三种结构，分析其风险共担、资源共享与信任机制，以及单一工作室失败或成功失衡时的潜在矛盾。",
+      "tags": [
+        "市场分析",
+        "融资"
+      ],
+      "keywords": [
+        "Kepler Interactive",
+        "Isle of Strays",
+        "Nova Assembly",
+        "Indie Asylum"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "被收购并非安全出路",
+            "text": "文章开篇指出独立工作室的生存困境：存续高度依赖下一款游戏成败，融资无保障；而卖给大公司虽能换来财务安全，却可能带来裁员、产品方向被强制改变甚至关闭。论据是一项近期分析：自2000年以来，被收购的工作室中有三分之一已被关闭。这为“第三条路”——工作室联合体（studio collectives）——提供了合理性基础：既保留独立性，又共享财务安全、知识、营销与发行资源。"
+          },
+          {
+            "title": "Kepler 是联合体范本",
+            "text": "Kepler Interactive 由 Kowloon Nights 联合创始人 Alexis Garavaryan 于2021年发起，旗下工作室产出 Clair Obscur: Expedition 33、Rematch、Pacific Drive 等作品。其核心机制是：加入的工作室对公司运营拥有平等话语权，并平等分享收益。Garavaryan 在2021年对 GamesIndustry.biz 表示，Kepler 填补了一个空白——开发者需要稳定性、财务舒适度和大组织能提供的支持，同时保留创作独立并仍持有公司很大一部分股份。此后 Third Signal（由 Destroy All Humans 开发商 Black Forest Games 设立）等联合体相继出现。"
+          },
+          {
+            "title": "Isle of Strays 靠换股绑定",
+            "text": "瑞典投资公司兼独立联合体 Isle of Strays 由 Adam Stjärnljus、Robin Kollberg、Carl-Johan Nyrén 于2025年共同创立，起步3家工作室（含 Planet of Lana 开发商 Wishfully），现已扩至10家。其结构基于换股：Isle of Strays 持有各工作室少量股份，工作室创始人则持有 Isle of Strays 股份，实质上所有工作室互相持股。Stjärnljus 称这是“更正式地建立强大联合体的方式”，财务绑定让彼此“以不同方式为对方加油”，一家爆款会惠及所有工作室；同时共享法务、人力、社区经理等资源，并提供联合发行选项。Wishfully 的 Klas Martin Eriksson 称其让人摆脱“饥荒心态”。"
+          },
+          {
+            "title": "Nova Assembly 控股加互助基金",
+            "text": "Nova Assembly 今年在塞浦路斯成立，作为 Unfrozen、Sad Cat Studios、VEA Games、Game Garden、Weappy 五家独立工作室的控股公司。CEO Denis Fedorov 称控股公司持有各工作室51%股份，工作室所有者则获得 Nova Assembly 股份，兼顾安全与独立。各工作室保留大部分收入，一部分上缴控股公司，董事会决定用途，其中一定比例进入支持基金，供成员遇财务困难时动用，但具体规则“不设死规定”，逐案协商。联合创始人 Ilya Yanovich 强调核心是“让开发者生活更好”，而非打造企业巨兽；未来计划建立 HR、法务、营销、视频制作、移植等中央职能及发行部门，并称成员间已有人力互助案例（如程序员支援 The Eternal Life of Goldman）。"
+          },
+          {
+            "title": "Indie Asylum 走孵化路线",
+            "text": "蒙特利尔的 Indie Asylum 是另一种模式：非营利组织，2018年起步，近300名开发者同处一个屋檐下，共享 QA、动捕棚、录音棚等资源，并降低员工福利成本。资金一半来自会员费，一半来自蒙特利尔市、魁北克省政府和加拿大媒体基金。加入需经四步：约15周、学费略低于1000加元的训练营；最长9个月的孵化（提供最高约1万加元用于市场验证）；向最多40名游戏业天使投资人路演（通常投资最高约50万加元，并可对接加拿大媒体基金最高150万加元）；以及由 CFO 和高级制作人深度参与的加速期。Nataf 称“进入游戏行业的门槛是活过第一款游戏”，因此要求工作室在第一款游戏发售前就启动第二款。成员还须遵守规则，不鼓励激进变现的免费游戏；另有发行分支 Gambit Digital 提供指导。"
+          },
+          {
+            "title": "信任是联合体的隐性成本",
+            "text": "三种模式路径不同，但共同点是让小工作室获得更多资源，同时保留创作独立，本质上是把独立社区已有的知识共享扩展到融资与发行层面。文章也点出风险：这种商业关系需要成员间的高度信任，一旦财务关系恶化或某成员行为损害整体利益，信任就会受考验。不过作者判断，信任独立同行比信任收购方更容易——收购方及其股东的利益未必与工作室一致。这构成联合体相对传统并购的核心竞争力叙事。"
+          }
+        ],
+        "takeaway": "对国内厂商的启示：在版号与融资收紧、项目失败即出局的环境下，联合体提供了一种介于“单打独斗”和“被大厂收购”之间的组织形态。可关注换股互持、收入池与支持基金、共享中台（法务、社区、QA、发行）三类机制；对发行商而言，这类联合体可能成为低成本获取优质独立产品的渠道，值得提前建立合作与投资触点，但需评估其治理松散、决策逐案协商带来的不确定性。"
+      }
+    },
+    {
+      "id": 14,
+      "title": "Does AI cloning mean the end of simple games? | Opinion",
+      "url": "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-03 11:00",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "IP 顾问撰文指出 AI 克隆正从营销层面改变独立游戏生态：Demo 与预告片即可被复刻，且克隆品可能抢先上线。作者主张游戏必须「比预告片更深」——用更复杂的玩法进程与故事世界（角色、世界观、情感转折）构筑经济护城河，让模仿者无法凭首小时内容复制后续十小时体验；预告片只应抛出悬念而非全貌。结论是「整个吸引力能被 30 秒预告讲完」的游戏盈利时代或将终结，营销与研发需更早交织。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "AI克隆",
+        "独立游戏"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "AI克隆威胁独立游戏生存",
+            "text": "AI工具使游戏在发布前就被克隆成为可能，近期案例包括《Drunken Goddess Reflux》的Steam Next Fest演示被取消、《Probably Stolen》的曝光窗口被缩短至三个月内、《Needle In A Haystack Simulator》被大量仿制品淹没，以及《Return of the Obra Dinn》创作者Lucas Pope表示因担心被复制而不愿谈论开发中的作品。这些现象表明，克隆不仅影响营销，更威胁到独立游戏能否通过创意谋生。"
+          },
+          {
+            "title": "传统开发与营销分离模式失效",
+            "text": "传统上，游戏开发与营销是分离的：先完成游戏，再决定如何营销。但AI克隆能在游戏发布前基于预告片和演示复制出仿制品，迫使开发者必须提前考虑展示内容。开发者不能再与市场隔绝，因为仿制品可能抢先发布，这要求从开发早期就构建更深度的内容，确保游戏比展示的更多。"
+          },
+          {
+            "title": "游戏需比预告片更深",
+            "text": "以水下打捞游戏为例，如果仅展示核心循环（购买装备、潜水、发现物品、出售），克隆者能轻易复制。因此，游戏机制和进程必须比单支预告片或Steam页面更深入，让玩家期待完整体验，而克隆者难以从展示内容中复制。这需要更复杂的进程设计，但未必增加大量新功能，简单核心机制也可支撑复杂进程。"
+          },
+          {
+            "title": "故事世界构建竞争护城河",
+            "text": "游戏概念的另一半是故事世界：角色、世界观、基调、情感转折点等，这些将游玩体验转化为情感旅程。无论2D平台游戏、叙事游戏还是开放世界沙盒，都需要构建这些元素。结合深度进程和故事世界，就能形成经济护城河，使克隆者难以从预告片或演示中复制完整体验。"
+          },
+          {
+            "title": "旅程即护城河：深度与变化",
+            "text": "护城河意味着游戏进程要有足够深度和多样性，使克隆者玩过第一小时也无法获得后续十小时的蓝图。例如水下打捞游戏可逐步开放新系统（更复杂的沉船、更深深度、修复文物、经营打捞业务），并赋予打捞物品历史，让玩家逐渐卷入沉船故事和人物关系，甚至构建谜团。这些不需要庞大游戏规模，而是利用元素在数小时游玩中展开，这些内容不会出现在预告片中。"
+          },
+          {
+            "title": "预告片应展示悬念而非全部",
+            "text": "营销应像推销谋杀悬疑小说：让玩家知道类型，并给出情感钩子（如嫌疑人是侦探的孩子），但不透露结局。水下打捞游戏预告片可展示打捞乐趣，结尾暗示发现神秘物品和无线电警告，引发好奇。克隆者能复制展示内容，但难以复制后续旅程。开发者应尽早实验可承诺的市场内容，若找不到可 teasing 的点，需回去改进游戏而非预告片。"
+          },
+          {
+            "title": "简单游戏时代或终结",
+            "text": "依靠30秒预告片就能理解全部吸引力的游戏可能难以赚钱。如果计划靠此类游戏谋生，需重新思考。即使游戏接近完成，仍可增加进程深度、赋予故事世界历史、构建发现和情感转折。营销与开发需更交织，营销应挑战工作室创造可有效营销而不透露全部内容的产品。"
+          }
+        ],
+        "takeaway": "国内中小团队应重新评估产品设计：避免核心循环过于简单透明，在开发早期融入深度进程和故事世界，构建难以复制的体验护城河；营销上采用悬念式预告，保留关键情感转折，并让营销与开发紧密协作，以应对AI克隆的竞争。"
+      }
+    },
+    {
+      "id": 9,
+      "title": "天美全球单日登录破7.5亿：稀缺的不是爆款，而是扛住周期的厚土",
+      "url": "https://news.qq.com/rain/a/20261203A0GARH00",
+      "source": "GameLook",
+      "pub_date": "2026-12-03 15:07",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "天美 18 周年宣布全球单日登录峰值破 7.5 亿次，回顾产品矩阵、电竞与文化公益布局。",
+      "tags": [
+        "市场分析"
+      ],
+      "keywords": [
+        "天美",
+        "王者荣耀",
+        "三角洲行动"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 11,
+      "title": "连曝两款新作、预约超5000万，腾讯游戏这家工作室料太猛了",
+      "url": "https://news.qq.com/rain/a/20261203A0FGXC00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-03 13:48",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "魔方 16 周年庆公布《异人之下》12 月 17 日上线、预约超 5000 万，并放出《狩》等新品与联动福利。",
+      "tags": [
+        "新品定档",
+        "展会活动"
+      ],
+      "keywords": [
+        "腾讯魔方",
+        "异人之下",
+        "狩"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [
+    {
+      "id": 16,
+      "title": "British Esports Federation and Loughborough University form parliamentary group to support UK esports",
+      "url": "https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-03 10:26",
+      "reason": "英国电竞议会小组，与国内市场及头部厂商无关",
+      "by": "model"
+    }
+  ],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 7,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 1
+    },
+    "GameLook": {
+      "fetched": 7,
+      "selected": 6,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 3,
+      "selected": 2,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    }
+  }
+}
