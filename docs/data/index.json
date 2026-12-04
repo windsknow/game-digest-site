@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-02T22:50:42+00:00",
+  "updated": "2026-12-04T00:51:34+00:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "total": 16,
+      "modules": {
+        "rival": 0,
+        "industry": 4,
+        "product": 3,
+        "newgame": 1,
+        "company": 4,
+        "deep": 2,
+        "ad": 2,
+        "other": 0
+      },
+      "headlines": [
+        "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
+        "天美《怪物猎人：旅人》首月海外狂揽1.3亿元！日本独扛超六成收入",
+        "网易子公司《底特律变人》开发商裁员100人！星战IP新游戏能否平稳落地？",
+        "押注四人共斗！库洛终于端出旗舰新游，《不完全燃烧》首曝"
+      ]
+    },
     {
       "date": "2026-12-03",
       "total": 19,
