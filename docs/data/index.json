@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-04T00:51:34+00:00",
+  "updated": "2026-12-07T00:52:00+00:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "total": 24,
+      "modules": {
+        "rival": 0,
+        "industry": 9,
+        "product": 2,
+        "newgame": 2,
+        "company": 5,
+        "deep": 2,
+        "ad": 4,
+        "other": 0
+      },
+      "headlines": [
+        "11月版号下发，网易《雾海之下》过审，2026年度中国电竞产业年会召开，Valve宣布取消2月Steam新品节",
+        "休闲大厂Playtika再次裁员超400人：四年六次裁员、年内裁900人",
+        "Activision acquires Methodical Games to lead development on next Halo title",
+        "半日涌入数百万用户，米哈游的生活模拟游戏做成了",
+        "年末最大赢家！《明日方舟：终末地》领跑2026年颁奖季，苹果谷歌索尼颁大奖"
+      ]
+    },
     {
       "date": "2026-12-04",
       "total": 16,
