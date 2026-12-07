@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T00:51:52+00:00",
+  "model": "deepseek-flash",
+  "total": 24,
+  "modules": {
+    "rival": 0,
+    "industry": 9,
+    "product": 2,
+    "newgame": 2,
+    "company": 5,
+    "deep": 2,
+    "ad": 4,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 4,
+      "reason": "11月版号212款、全年1978款；电竞产业收入300.61亿增2.49%；Valve取消2月Steam新品节，多项行业信号集中。"
+    },
+    {
+      "id": 9,
+      "reason": "Playtika年内二度裁员15%超400人，四年规模缩水三分之一，Q3营收停滞、靠收购产品撑场，休闲赛道收缩信号。"
+    },
+    {
+      "id": 15,
+      "reason": "动视收购Methodical Games主导下一款《光环》，Xbox移交IP后再落一子，头部FPS格局生变。"
+    },
+    {
+      "id": 24,
+      "reason": "米哈游首款非二游《星布谷地》公测，半日UID破300万、连续4天霸榜iOS免费榜，大DAU扩圈首战告捷。"
+    },
+    {
+      "id": 11,
+      "reason": "《终末地》通吃苹果、谷歌、PlayStation年度大奖，TGA移动游戏五席中国占四，国产跨端全球评价体系站稳。"
+    }
+  ],
+  "items": [
+    {
+      "id": 4,
+      "title": "11月版号下发，网易《雾海之下》过审，2026年度中国电竞产业年会召开，Valve宣布取消2月Steam新品节",
+      "url": "https://news.qq.com/rain/a/20261205A0C0JO00",
+      "source": "触乐",
+      "pub_date": "2026-12-05 11:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "11月版号下发共212款（国产205、进口7），网易雷火撤离新作《雾海之下》（预约破500万）、B站《三国火凤燎原》等过审，全年累计1978款。2026中国电竞产业年会发布报告：产业收入300.61亿元同比增2.49%，用户4.96亿增速放缓，直播收入占80.49%。《旅行青蛙·中国之旅》取消停运；《异环》PC与PS5玩家占全球活跃70%；《白荆回廊》日服2027年1月13日停运；《物华弥新》研发发行分裂双版本运营；Valve取消2027年2月Steam新品节，归因提交量暴涨与审核积压。",
+      "tags": [
+        "政策监管",
+        "榜单数据",
+        "电竞"
+      ],
+      "keywords": [
+        "版号",
+        "网易",
+        "异环",
+        "Steam新品节"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "年末最大赢家！《明日方舟：终末地》领跑2026年颁奖季，苹果谷歌索尼颁大奖",
+      "url": "https://news.qq.com/rain/a/20261204A0ERD900",
+      "source": "GameLook",
+      "pub_date": "2026-12-04 15:10",
+      "also_seen_in": [
+        "游戏葡萄"
+      ],
+      "module": "industry",
+      "summary": "2026年末颁奖季《明日方舟：终末地》拿下苹果年度iPad游戏及中国大陆年度游戏、Google Play除日韩外全球年度最佳游戏、PlayStation合作伙伴奖与玩家选择奖，成为多端通吃头号赢家。Google Play榜单中《异环》获多市场年度最佳跨设备游戏、《绝区零》获年度最佳持续影响力游戏。PlayStation大奖由《ARC Raiders》等包揽，米哈游与库洛今年缺席获奖名单。TGA最佳移动游戏五席中国厂商占四席。",
+      "tags": [
+        "榜单数据",
+        "出海"
+      ],
+      "keywords": [
+        "明日方舟：终末地",
+        "鹰角",
+        "异环",
+        "TGA"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "一周狂卖20万份，零游戏行业经验的退伍军人利用AI做出《Slotbound》",
+      "url": "https://news.qq.com/rain/a/20261205A0CQ6300",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-05 12:55",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "韩国单人开发者金敏用AI编程工具历时一年做出老虎机+自走棋+肉鸽策略防守游戏《Slotbound》，Steam发售一周销量破20万份、销售额约133万美元，开发成本仅AI订阅费约300元加素材与上架费。代码几乎全部由AI编写，游戏已公示使用生成式AI，展示了生成式AI把游戏开发门槛降到何种程度。",
+      "tags": [
+        "技术AI",
+        "出海"
+      ],
+      "keywords": [
+        "Slotbound",
+        "金敏",
+        "Optima Arc",
+        "Steam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
+      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-04 15:12",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "英国DCMS研究显示45%儿童曾为开箱花真钱、三分之一家长不了解该机制，认定现有保护措施未完全有效，联合UKIE发布四点计划：强化年龄验证、提升风险认知、信息透明、新增监测报告要求。PEGI自10月起将含开箱的数字-only游戏评级提至16。",
+      "tags": [
+        "政策监管"
+      ],
+      "keywords": [
+        "英国DCMS",
+        "开箱",
+        "UKIE",
+        "PEGI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "开拓芯负责人：Steam中国月活超5000万，中国玩家偏好独立游戏性价比",
+      "url": "https://news.qq.com/rain/a/20261204A0ERDB00",
+      "source": "GameLook",
+      "pub_date": "2026-12-04 15:10",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "鹰角开拓芯战略投资总监郭晋炎在Indie Developers Conference 2026演讲披露，Steam中国月活超5000万、春节等假期接近1亿，中国将长期是PC游戏核心市场。2025年Steam新游超2万款其中55%收入不足1000美元。中国玩家极重独立游戏性价比，给出18-28元、38-68元、88-98元、100元以上四档定价参考，并建议统一中文译名、慎开EA、按长假规划发售、重视Steam评论区反馈与主播合作。",
+      "tags": [
+        "出海",
+        "市场分析"
+      ],
+      "keywords": [
+        "Steam",
+        "开拓芯",
+        "鹰角",
+        "独立游戏"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "谷歌公布AI游戏开发神器Pillowfort：不抽卡，边玩边改游戏、无限迭代！",
+      "url": "https://news.qq.com/rain/a/20261204A0ERD600",
+      "source": "GameLook",
+      "pub_date": "2026-12-04 15:10",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "谷歌Google Labs推出基于Gemini 4的实验性网页游戏创作工具Pillowfort，首批面向美印日墨尼日利亚巴基斯坦菲律宾七国。主打“边玩边改”视觉批注：暂停画面圈选对象、手绘草图、钉文字批注再让模型定点修改，支持多人协作、Godot引擎与ZIP工程导出，承诺上传素材不用于训练。定位介于一句话生成器与传统引擎之间的白盒原型车间，但分发与商业化链路尚空白。",
+      "tags": [
+        "技术AI",
+        "硬件平台"
+      ],
+      "keywords": [
+        "谷歌",
+        "Pillowfort",
+        "Gemini 4",
+        "Google Labs"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 23,
+      "title": "2026年中国电竞产业收入超300亿元",
+      "url": "https://news.qq.com/rain/a/20261204A0C90600",
+      "source": "触乐",
+      "pub_date": "2026-12-04 10:04",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "中国音数协电竞工委主任唐贾军发布《2026年中国电子竞技产业报告》：产业收入300.61亿元同比增2.49%，用户4.96亿同比增0.26%进入存量阶段，直播收入占80.49%。射击类产品占比28.7%居首，移动端占57.4%。省级以上非表演类赛事162项增20项，上海办赛占比22.2%居首。俱乐部165家、143家活跃，出海赛事峰值观赛568.03万创新高。",
+      "tags": [
+        "电竞",
+        "榜单数据"
+      ],
+      "keywords": [
+        "中国电竞产业报告",
+        "唐贾军",
+        "中国音数协"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 18,
+      "title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
+      "url": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-04 11:14",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Godot引擎合作方W4 Games将于2027年把商业主机移植技术（源码、工具、基础设施）所有权捐给Godot基金会，后者将以MIT协议免费提供导出模板源码，仅限任天堂、索尼、微软授权开发者使用。W4 2024年起以年费800美元起订阅提供该中间件，今年获腾讯领投1800万美元B轮。",
+      "tags": [
+        "技术AI",
+        "硬件平台"
+      ],
+      "keywords": [
+        "Godot",
+        "W4 Games",
+        "腾讯"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 22,
+      "title": "中国音数协臧永清：立足高质量发展新阶段，开创中国电竞产业发展新局面",
+      "url": "https://news.qq.com/rain/a/20261204A0CATW00",
+      "source": "触乐",
+      "pub_date": "2026-12-04 10:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "中国音数协理事长臧永清在2026年度中国电竞产业年会致辞，提出四点意见：以传统文化构建电竞内容体系、深化“电竞+”业态融合、以AI云计算培育新质生产力、从产品出海转向品牌与生态出海。提及《王者荣耀》《永劫无间》《黑神话：悟空》的文化实践及LPL一周一城、KPL票根经济等案例。",
+      "tags": [
+        "电竞",
+        "政策监管"
+      ],
+      "keywords": [
+        "中国音数协",
+        "臧永清",
+        "电竞产业年会"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 24,
+      "title": "半日涌入数百万用户，米哈游的生活模拟游戏做成了",
+      "url": "https://news.qq.com/rain/a/20261204A0C13I00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-04 09:38",
+      "also_seen_in": [
+        "触乐",
+        "游戏陀螺",
+        "游戏葡萄"
+      ],
+      "module": "product",
+      "summary": "米哈游生活模拟游戏《星布谷地》12月4日全球公测，预下载起连续4天霸榜iOS游戏免费榜，下午四点UID已排到300万+。游戏以玩家专属小星球、与现实同步的慢节奏、可选社交为核心，公测新增沐雪季、小栖地蓝图、烹饪增益、花卉培育与气象钟，商业化不做友邻抽卡只卖外观。同步开展五城线下庆典、新华网助农短片与品牌联动。",
+      "tags": [
+        "新品定档",
+        "IP联动"
+      ],
+      "keywords": [
+        "星布谷地",
+        "米哈游",
+        "沐雪季"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 26,
+      "title": "《旅行青蛙·中国之旅》官宣取消停运",
+      "url": "https://news.qq.com/rain/a/20261204A0A0WS00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-04 06:56",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《旅行青蛙·中国之旅》12月4日公告称已与版权方达成新合作方案，原定2026年12月8日的停运取消，游戏继续运营。全平台下载、注册与充值恢复，账号数据完整保留，已提交退款的玩家将逐一确认是否撤回。",
+      "tags": [
+        "关服停运"
+      ],
+      "keywords": [
+        "旅行青蛙·中国之旅",
+        "灵犀互娱"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 1,
+      "title": "前作首月流水超7亿，他们在字节游戏转头做了款PC单机",
+      "url": "https://news.qq.com/rain/a/20261206A0B2LN00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-06 09:06",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "字节游戏绿洲工作室公布《零境·入侵》新角色斯黛拉并开启新一轮封测，该作为3D横版动作肉鸽买断制单机，由《晶核》团队开发（《晶核》首月流水超7亿），计划2027年春季发售。制作人蟹岛、主策划猫哥接受专访，称团队仅几十人、规模类似独游团队，希望外界不要因《晶核》的服务型游戏标签而质疑本作的纯粹性。",
+      "tags": [
+        "新品曝光",
+        "人物访谈"
+      ],
+      "keywords": [
+        "字节游戏",
+        "零境·入侵",
+        "晶核",
+        "绿洲工作室"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 27,
+      "title": "触乐专访《崩落之国》制作人：当一家大厂决定把游戏做小",
+      "url": "https://news.qq.com/rain/a/20261204A093L500",
+      "source": "触乐",
+      "pub_date": "2026-12-04 05:34",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "触乐专访Cygames新品牌CygamesEdge首作《崩落之国》制作人滨田修一郎。该作由不到10人核心团队与ZEREO共同开发约一年半，主打“向下坠落”玩法、水彩绘本风与三小时轻量主线，刻意调出强惯性操作以制造紧张感。制作人谈大厂做中小体量产品的契机、做减法与留白叙事，并透露已有多条开发线推进。",
+      "tags": [
+        "新品曝光",
+        "人物访谈"
+      ],
+      "keywords": [
+        "崩落之国",
+        "Cygames",
+        "CygamesEdge",
+        "滨田修一郎"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "休闲大厂Playtika再次裁员超400人：四年六次裁员、年内裁900人",
+      "url": "https://news.qq.com/rain/a/20261204A0ERDG00",
+      "source": "GameLook",
+      "pub_date": "2026-12-04 15:10",
+      "also_seen_in": [
+        "GamesIndustry.biz"
+      ],
+      "module": "company",
+      "summary": "Playtika宣布裁员15%超400人，为年内第二次、四年内第六次裁员，年内累计约900人，公司规模从约4000人缩至约2500人。CEO称因AI工具与Agent成熟及自研组合收入承压。Q3营收6.738亿美元同比持平、环比降7.8%，《Bingo Blitz》同比跌18.2%，靠2024年收购的《Disney Solitaire》同比增88.4%撑场；调整后EBITDA创纪录2.521亿美元主要靠砍营销费用。",
+      "tags": [
+        "裁员",
+        "财报业绩"
+      ],
+      "keywords": [
+        "Playtika",
+        "Disney Solitaire",
+        "Robert Antokol"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 15,
+      "title": "Activision acquires Methodical Games to lead development on next Halo title",
+      "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-04 14:15",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "动视收购2022年成立、位于罗利市的Methodical Games，金额未披露，由其主导开发下一款《光环》。此前Xbox将《光环》IP移交动视并裁员268人。Methodical创始团队来自Epic、Respawn、Infinity Ward，曾获Lightspeed领投1500万美元融资开发多人动作冒险游戏，项目是否转向《光环》尚不明确。",
+      "tags": [
+        "并购"
+      ],
+      "keywords": [
+        "动视",
+        "Methodical Games",
+        "光环",
+        "Xbox"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 6,
+      "title": "《物华弥新》运营中突然闹「分裂」，研发发行谁才是李鬼？",
+      "url": "https://news.qq.com/rain/a/20261205A07EAH00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-05 03:47",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《物华弥新》10月31日研发方词牌社（龙渊网络控股）单方面宣布收回运营权、切断B服，B站指责其单方违约并提及龙渊债务纠纷，已提起诉讼仲裁。龙渊今年10月被执行约7478万元、法定代表人被限高。12月1日B服恢复为无法更新的陪伴服并发放80抽以上福利，词服继续更新3.5版本，游戏进入研发发行双版本并行运营状态。",
+      "tags": [
+        "法律诉讼"
+      ],
+      "keywords": [
+        "物华弥新",
+        "B站",
+        "龙渊网络",
+        "词牌社"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "彭博社独家专访《流放之路2》工作室：小团队的长期主义",
+      "url": "https://news.qq.com/rain/a/20261204A0ERCV00",
+      "source": "GameLook",
+      "pub_date": "2026-12-04 15:10",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "彭博社专访《流放之路2》工作室GGG：265名员工，游戏12月12日全球发行，目标Steam同时在线达100万（抢先体验峰值两倍）。抢先体验15个月录得5.3亿新西兰元收入、1.92亿新西兰元利润，初代2024年收入1.05亿新西兰元。玩家平均时长超200小时，约40%参与连续赛季、目标转免后提至60%。总监Rogers称腾讯尊重工作室自由，腾讯曾助其建技术防线应对DDoS。",
+      "tags": [
+        "人物访谈",
+        "出海"
+      ],
+      "keywords": [
+        "流放之路2",
+        "GGG",
+        "腾讯",
+        "Jonathan Rogers"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 20,
+      "title": "《我的花园世界》研发商买下一家北京公司，喜获18个版号+500款软著",
+      "url": "https://news.qq.com/rain/a/20261204A0CIXR00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-04 10:35",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《我的花园世界》研发商厦门麟贝互娱关联公司厦门络想全资收购北京乐杰轮科技，后者持有18个游戏版号（含《我的花园世界》2024年11月获批版号）及500余项软著。收购将产品、软著、版号、运营主体收归同一体系。该游戏2025年8月上线App、9月上微信小游戏，2026春节档登顶微信与抖音小游戏畅销榜、DAU破千万，海外版7月全球单月收入破1600万美元。",
+      "tags": [
+        "并购",
+        "小游戏"
+      ],
+      "keywords": [
+        "我的花园世界",
+        "麟贝互娱",
+        "乐杰轮",
+        "摩多"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
+      "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-04 17:05",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "前EA首席创意官Bing Gordon与南加大游戏项目负责人Danny Bilson对谈：游戏教育产出远超行业吸纳能力（新人12个月内就业率仅4%），Bilson认为未来几年单A/双A小团队与强创意是毕业生的机会；Gordon指出游戏设计技能在Duolingo、健康等泛游戏化领域供不应求，学生已在学习管理AI Agent团队。两人认为游戏业正走向好莱坞式的“人人都是个体创业者”模式，而非旧制片厂体系。",
+      "tags": [
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "Bing Gordon",
+        "Danny Bilson",
+        "EA",
+        "USC"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "游戏教育需面向多元岗位",
+            "text": "Bilson 将学生就业视为头号关切，指出新毕业生在12个月内找到游戏工作的概率仅4%。他认为未来几年单A/双A领域将提供创作空间，小团队、新工具和强创意能“穿透”市场。Gordon 补充，游戏设计技能的需求已超越传统游戏，Duolingo 等公司需要更多游戏设计师，健康公司也有需求，且 Bilson 的学生通过大量项目获得“十年经验”，并具备管理10-20人团队（包括AI代理）的能力。"
+          },
+          {
+            "title": "好莱坞模式重塑游戏制作",
+            "text": "Bilson 回忆从电影转游戏时，对EA“项目间养人”的模式感到震惊，称其为“工厂而非工作室”。他认为好莱坞模式（按项目组队、解散）可避免工作室同时进行后期与前期的风险，并给予员工更多自主权。例如，一名USC毕业生在暴雪工作两年后因不满成为“齿轮”而离职攻读MBA。Gordon 指出，Netflix 推动了电影业的理性化，而 Roblox 和 TikTok 可能正推动游戏业的类似变革。"
+          },
+          {
+            "title": "AI工具加速创意迭代",
+            "text": "Gordon 认为生成式AI的首要作用是让创意过程在更短时间内提供更多选择。他以 Brian Reynolds 为例：在Zynga时，Reynolds 抱怨AAA游戏设计后需等两年美术制作资产；而现代工具下，创意可在一天或一周内呈现于屏幕。Gordon 预测AI将带来更高质量、更多实验和替代方案，并提及《魔兽世界》用20年清理“死区”，而AI可加速此类优化。但他也承认当前LLM在创意写作上“相当糟糕”。"
+          },
+          {
+            "title": "AI内容需明确标识与合规",
+            "text": "Bilson 强调需区分AI生成与人类创作内容。他与腾讯合作约十年，今年7月在腾讯工作室待了一个月，看到所有AI生成内容都被放入单独文件并标注为AI。他指出，在大型AAA游戏中，腾讯对此很在意并单独记录。这涉及AI内容能否受版权保护等法律问题。Bilson 个人不用AI创作内容，但用于研究和加速执行。Gordon 则断言“在快速工具时代，胜利属于更好的提示者”。"
+          }
+        ],
+        "takeaway": "国内游戏公司应关注：1）与高校合作培养复合型人才，注重AI工具使用和团队管理能力；2）探索项目制组织模式，提高灵活性和效率；3）积极应用AI工具加速原型迭代和内容优化，但需建立AI内容标识和合规流程；4）关注腾讯等大厂的AI内容管理实践，防范法律风险。"
+      }
+    },
+    {
+      "id": 19,
+      "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
+      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-04 11:10",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "评论认为Valve取消2月Steam新品节却回避AI生成游戏泛滥这一根因，等于砍掉数千正规开发者依赖的营销节点。AI把“做游戏”的门槛降到只剩上架费和模型费用，算法推荐已无法解决可发现性危机，Itch.io迅速推出要求AI披露与人工审核的新品节，行业呼声指向人工策展。若Valve应对失当，其规模优势可能反成劣势，给竞争者留出空间。",
+      "tags": [
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "Steam",
+        "Valve",
+        "Itch.io",
+        "AI"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "Next Fest取消暴露Steam困境",
+            "text": "Valve取消2月Steam Next Fest，官方解释是游戏数量和新开发者激增导致审核延迟，但避而不谈AI垃圾游戏泛滥的根本原因。开发者反应不一：有人同情，认为Valve在认真应对；但No More Robots的Mike Rose批评Valve砍掉了数千合法开发者依赖的营销节点。此举是应对还是投降尚难判断，但竞争对手已开始行动。"
+          },
+          {
+            "title": "Itch.io率先推出人工策展活动",
+            "text": "Next Fest取消后几天，Itch.io宣布举办自己的新游戏和Demo节，要求提交内容符合质量指南、披露AI使用，并明确禁止“低质量、垃圾页面和批量提交”。平台将人工审核资格，强调由真人判断。这与Valve形成鲜明对比，直接抓住了Valve回避的人工策展问题。"
+          },
+          {
+            "title": "行业共识指向人工策展",
+            "text": "多位业内人士呼吁人工策展：PlayStack的Harvey Elliott认为数量增长使策展更重要；前《刺客信条》总监Alexandre Amancio呼吁编辑策展过滤垃圾；Yogscast的Simon Byron指出策展活动玩家参与度远高于数千未过滤Demo；Size Five的Dan Marshall希望Steam回归更策展化的商店。但商店运营商历来因成本高和算法迷信而回避人工策展。"
+          },
+          {
+            "title": "AI摧毁低质游戏识别壁垒",
+            "text": "过去制作游戏需要时间、技能和开发工具熟练度，这构成天然门槛；现在只需提交费和LLM积分就能每周发布多个克隆低质游戏。AI还摧毁了识别低质游戏的启发式方法：粗糙截图、糟糕关键艺术、拼凑预告片等迹象不再可靠，AI可生成看似专业的列表、截图甚至预告片，问题在规模和复杂性上双重膨胀。"
+          },
+          {
+            "title": "Valve倾向算法而非人工",
+            "text": "Valve虽响应了AI内容标注需求，但无意回归人工策展。其最近宣布的Steam折扣与活动板块改革承诺更“动态和个性化”的系统，每天展示更多游戏。Valve历来将策展外包给算法、Steam鉴赏家、用户评测和群体智慧，而非建立内部人工系统。但AI垃圾由模仿算法奖励内容的模型生成，算法对策注定失败。"
+          },
+          {
+            "title": "苹果经验：审核不等于策展",
+            "text": "App Store依赖人工审核，但“氛围编程”应用导致单季度提交量增84%，审核积压数周（苹果目标48小时）。苹果称所有应用标准一致并改进流程。人工审核大规模可行但难挡洪水，且审核只决定能否上架，不决定是否值得关注。App Store另有编辑团队，但商店仍充斥低质克隆。Steam需思考策展而非仅审核。"
+          },
+          {
+            "title": "Steam地位脆弱， niche商店有机可乘",
+            "text": "Steam无硬件锁定，用户因服务和价值留下，但需不断重新赢得。Rokky调查显示69% Steam用户站外购买游戏，56%因价格更低，但多数仍是Steam密钥——玩家离开的是商店而非平台。若Steam商店充斥垃圾，发现角色和收入可能被夺。Steam必须服务所有人，难以针对性策展；小型专注商店（恐怖、视觉小说等）可凭明确品味建立信任。数字商店技术已商品化，难点在品味，而Valve二十年试图自动化掉品味。"
+          }
+        ],
+        "takeaway": "对国内游戏公司而言，Steam的困境警示：依赖算法分发在AI时代可能失效，人工策展与社区信任正成为稀缺竞争力。若计划出海或上架Steam，需更重视产品差异化与真实品质，并关注Itch.io等新兴渠道的策展机会；同时，可借鉴niche商店思路，在细分品类建立品牌认知，而非仅追逐流量。"
+      }
+    },
+    {
+      "id": 2,
+      "title": "独家发行《仙剑奇侠传四：重制》实体版，咪咕游戏如何让经典国风IP“历久弥新”？",
+      "url": "https://news.qq.com/rain/a/20261205A0CQ6700",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-05 12:55",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "咪咕游戏独家发行《仙剑奇侠传四：重制》实体版，附平台激活独家武器外观与跨端云游戏权益。",
+      "tags": [
+        "IP联动"
+      ],
+      "keywords": [
+        "仙剑奇侠传四：重制",
+        "咪咕游戏"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 5,
+      "title": "刚被高层表扬稳健，网易大作就宣布了件有点莽的大事",
+      "url": "https://news.qq.com/rain/a/20261205A0BHSB00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-05 10:01",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《燕云十六声》二周年发布会公布姑苏新地图、风云模式、身形影响武学、光追与《底特律：变人》等联动及杨紫琼合作。",
+      "tags": [
+        "版本更新",
+        "IP联动"
+      ],
+      "keywords": [
+        "燕云十六声",
+        "网易"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 14,
+      "title": "都说精灵大世界开服即巅峰？上线八个月后《洛克王国：世界》怎么样了",
+      "url": "https://news.qq.com/rain/a/20261204A0ERCS00",
+      "source": "GameLook",
+      "pub_date": "2026-12-04 15:10",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《洛克王国：世界》S6版本公布新地图新精灵、四人牵手与自走棋玩法，并预告2027年S7-S9规划及多项IP联动。",
+      "tags": [
+        "版本更新",
+        "IP联动"
+      ],
+      "keywords": [
+        "洛克王国：世界",
+        "魔方工作室"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 25,
+      "title": "聚产业之力，竞时代之彩——2026年度中国电竞产业年会圆满举办",
+      "url": "https://news.qq.com/rain/a/20261204A0BTB300",
+      "source": "触乐",
+      "pub_date": "2026-12-04 09:19",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "2026中国电竞产业年会企业演讲汇总，腾讯、网易、完美世界等分享赛事与出海成绩。",
+      "tags": [
+        "电竞",
+        "展会活动"
+      ],
+      "keywords": [
+        "电竞产业年会",
+        "腾讯",
+        "网易",
+        "完美世界"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "游戏葡萄": {
+      "fetched": 5,
+      "selected": 2,
+      "ad": 1,
+      "merged": 2,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 4,
+      "selected": 2,
+      "ad": 1,
+      "merged": 1,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 6,
+      "selected": 4,
+      "ad": 1,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 6,
+      "selected": 5,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 6,
+      "selected": 5,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
