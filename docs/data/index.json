@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-07T00:52:00+00:00",
+  "updated": "2026-12-08T00:51:44+00:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "total": 20,
+      "modules": {
+        "rival": 0,
+        "industry": 7,
+        "product": 3,
+        "newgame": 2,
+        "company": 4,
+        "deep": 1,
+        "ad": 3,
+        "other": 0
+      },
+      "headlines": [
+        "动视收购 Methodical Games，下一部《光环》交给这支“零作品”工作室",
+        "PUBG之父工作室破产！4年巨亏2.35亿、资产将拍卖抵债",
+        "索赔2038万！冰川网络遭Unity起诉，引擎授权合规再敲行业警钟",
+        "腾讯、GCL前后脚入股同一支国产神话游戏团队",
+        "More than 200 game studios have closed in the past four years, with 89% in North America and Europe"
+      ]
+    },
     {
       "date": "2026-12-07",
       "total": 24,
