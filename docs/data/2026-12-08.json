@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:51:33+00:00",
+  "model": "deepseek-flash",
+  "total": 20,
+  "modules": {
+    "rival": 0,
+    "industry": 7,
+    "product": 3,
+    "newgame": 2,
+    "company": 4,
+    "deep": 1,
+    "ad": 3,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 13,
+      "reason": "动视收购零成品工作室Methodical主导下一部《光环》，系列年内二次易手，牵动微软与动视格局。"
+    },
+    {
+      "id": 5,
+      "reason": "PUBG之父工作室破产，四年亏2.35亿元、营收不足70万，明星创业者神话破灭。"
+    },
+    {
+      "id": 4,
+      "reason": "Unity中国诉冰川网络索赔2038万元，引擎授权合规风险波及全行业出海厂商。"
+    },
+    {
+      "id": 14,
+      "reason": "腾讯、GCL一个月内先后入股《古神：风里希》团队，形成投资+发行双重布局。"
+    },
+    {
+      "id": 10,
+      "reason": "四年逾200家工作室关闭、89%在欧美，Satvat将2026年裁员预测上调至14666人。"
+    }
+  ],
+  "items": [
+    {
+      "id": 7,
+      "title": "分析：点点用SLG套路做休闲，解谜手游收入占比增至22%",
+      "url": "https://news.qq.com/rain/a/20261207A0EZ3Y00",
+      "source": "GameLook",
+      "pub_date": "2026-12-07 15:29",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameLook编译外媒dof分析：点点互动凭《Whiteout Survival》《Kingshot》两款4X SLG升至全球第二大手游发行商（2023年仅第24位），同时休闲游戏已占其收入22%，主要来自二合游戏《Tasty Travels》，11月流水近2亿元、2026年10月月收入达3220万美元。其打法是「赛马机制」：同品类低成本多款并测、资源集中给跑出者。2026年点点互动发行18款新品创纪录，其中二合6款、分类解谜软启动7款，AppMagic收录的2026年661款二合游戏中仅11款收入超百万美元，3款出自点点。管理层判断休闲游戏增长慢但极少断崖下滑，10-15年周期收益将远超4X SLG。",
+      "tags": [
+        "市场分析",
+        "出海",
+        "榜单数据"
+      ],
+      "keywords": [
+        "点点互动",
+        "Tasty Travels",
+        "Whiteout Survival"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 10,
+      "title": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
+      "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-07 15:04",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Amir Satvat基于其ASGC社区数据统计，过去四年全球逾200家游戏工作室关闭，其中89%位于北美和欧洲（美国33%、加拿大12%），亚洲仅20家占10%；而2017-2021年五年间仅58家关闭。关闭工作室平均存续11年、平均58人，合计损失超2200年公司历史。",
+      "tags": [
+        "裁员",
+        "市场分析"
+      ],
+      "keywords": [
+        "Amir Satvat",
+        "工作室关闭"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "UK Government launches enquiry into the state of the games industry",
+      "url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-07 17:52",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "英国议会数字、文化、媒体和体育（DCMS）委员会启动对游戏产业现状的调查并公开征集证据，截止2027年2月19日。调查将评估政府对中小及独立工作室的支持、国际竞争力、融资与技能人才短缺，以及玩家保护（含 loot box 监管）。",
+      "tags": [
+        "政策监管"
+      ],
+      "keywords": [
+        "英国",
+        "DCMS"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "“万物皆可自走棋”，七年后游戏圈变成现实？",
+      "url": "https://news.qq.com/rain/a/20261207A0EZ3S00",
+      "source": "GameLook",
+      "pub_date": "2026-12-07 15:29",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameLook复盘自走棋品类七年沉浮：2019年《刀塔自走棋》引爆后半年近50款产品测试又迅速退潮，如今随《金铲铲之战》新赛季+PC端测试登顶iOS畅销榜、腾讯《王者万象棋》公测进畅销榜TOP5并两月内写入财报，网易《风华决战》《妖妖棋》、米哈游《崩坏：因缘精灵》（预约超千万、2027春公测）相继布局，多款长线产品内置自走棋玩法转常驻。文章判断本轮复苏本质是自走棋从独立品类降级为IP补充与老产品留存抓手，大厂押注的是自家用户而非新品类；同时提示同质化与大厂内部左右互搏风险，认为只有理解IP、做玩法差异化的产品能留下。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "金铲铲之战",
+        "王者万象棋",
+        "崩坏：因缘精灵"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "短剧爆火，“手游短剧化”是下一个游戏圈金矿？",
+      "url": "https://news.qq.com/rain/a/20261207A0EZ3N00",
+      "source": "GameLook",
+      "pub_date": "2026-12-07 15:29",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameLook分析短剧对游戏行业的冲击与融合机会：红果短剧9月MAU破4.3亿、单用户日均使用时长约2.5小时，丁磊在财报会承认短剧短期影响游戏；12月1日广电总局召开微短剧专项治理推进会。字节两头发力：抖音短剧版权中心开放互动影游合作征集（最高20万保底、50%分成），江南工作室AI原生游戏《不问凡尘》Steam峰值7206人、好评率90%，团队正招聘SLG+短剧结合的欧美男频新项目。日本ZigZaGame《寄生躁》以「连载漫画RPG」形态7月月流水破3000万元、环比翻倍。文章提示内容供应（上游故事短缺）与长线循环两大挑战。",
+      "tags": [
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "字节跳动",
+        "红果短剧",
+        "不问凡尘"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 15,
+      "title": "流水4600万却在发售日众筹：两人开发AI派对游戏，跑通商业闭环了吗？",
+      "url": "https://news.qq.com/rain/a/20261207A0CZC900",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-07 12:10",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "游戏陀螺复盘两人团队Jatater开发的AI派对游戏《Scam With Your Friends》：10月15日Steam EA定价9.99美元，愿望单60万，11月28日下载破100万，Gamalytic估算销量约80.7万份、流水约660万美元（4600万元），峰值同时在线28983人。发售当天团队发起众筹，因Steam回款约需45天、云端AI调用费需自垫（模拟1000人在线45天约4.67万美元）。技术上将语音识别与合成放本地、仅思考环节调云端模型（经OpenRouter接DeepSeek等）。文章指出买断制AI游戏的悖论：玩家玩得越久AI成本越高，重度玩家100小时可产生近250元推理费而游戏仅售约70元，长期商业闭环仍待验证。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Scam With Your Frien",
+        "Jatater"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 18,
+      "title": "点点互动上线今年第6款Merge-2，沐瞳测试AI美女SLG | 新游月报",
+      "url": "https://news.qq.com/rain/a/20261207A0BFQZ00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-07 10:02",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "游戏新知新游月报梳理国内厂商出海新品：点点互动上线今年第6款Merge-2《Yum Town: Merge & Cook》，首次从题材拓展转向烹饪玩法拓展（对标柠檬微趣《Flambé》），其《Tasty Travels》据Sensor Tower截至10月底累计海外收入超4.5亿元；三七互娱测试3D Match新品《Menu Match 3D》，切入烹饪题材订单制消除；沐瞳在欧洲、巴西测试AI美女SLG《Rise of Starlight》，大量使用AI动画但SLG设计简陋；儒意景秀以新发行主体VCDGame测试《Last Ward: Isolate》，转向对标《Last Asylum》的idle经营玩法（后者9月收入破2600万美元）；另有《GoobieBonk》《Blocks & Squads》等混合休闲创",
+      "tags": [
+        "出海",
+        "市场分析",
+        "新品曝光"
+      ],
+      "keywords": [
+        "点点互动",
+        "三七互娱",
+        "沐瞳",
+        "儒意景秀"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history",
+      "url": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-07 12:26",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "Epic称《堡垒之夜》周末Out of Time活动并发用户超1900万，其中Drake数字演唱会创「任何数字演唱会全球纪录」，为游戏史上最大活动，超过2024年Remix: The Finale的1430万，也超过Travis Scott、Ariana Grande、Eminem及Roblox上Bruno Mars的1280万。演出使用MetaHuman技术并录制定制人声。活动结尾预览重制大逃杀模式Fortnite Infinite：获胜者成为「infinite」保留装备进入新地图Barrier Bay的下一局。",
+      "tags": [
+        "电竞",
+        "技术AI"
+      ],
+      "keywords": [
+        "Epic",
+        "堡垒之夜",
+        "Drake"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "《旅行青蛙：中国之旅》回归背后：灵犀互娱的一次长线选择",
+      "url": "https://news.qq.com/rain/a/20261207A0CYF600",
+      "source": "触乐",
+      "pub_date": "2026-12-07 12:09",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "触乐报道《旅行青蛙·中国之旅》停运反转：原定12月8日18时停服，12月4日官方宣布与版权方达成新合作方案、继续运营，账号数据完整保留，下载入口与充值恢复。灵犀互娱称9月公告后与版权方沟通未中断，赶在执行前5天谈下续约，海外玩家将无法继续获得新内容。官方为已申请退款玩家开设确认通道至2027年1月31日，可自主选择撤回退款或维持。文章回顾该作2018年由灵犀本土化运营、中国区日活峰值763万，2020年客户端上线后版本更新与博物馆联动几乎未断档，并借此讨论灵犀以产品力驱动的长线运营理念。",
+      "tags": [
+        "关服停运"
+      ],
+      "keywords": [
+        "旅行青蛙",
+        "灵犀互娱"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France",
+      "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-07 09:28",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "Rockstar将《GTA6》的开发档案——文档、草图、音乐及开发阶段材料——捐赠给法国国家图书馆，含法国组合Justice创作的配乐，2027年初起向研究者开放，供研究其八年开发过程。BnF馆长称这是首次有Rockstar量级的保密型工作室向遗产机构移交设计痕迹与工作版本。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "Rockstar",
+        "GTA6"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 17,
+      "title": "上海团队一款UE5末日生存游戏首曝，已获心动投资及发行",
+      "url": "https://news.qq.com/rain/a/20261207A0BFR600",
+      "source": "游戏新知",
+      "pub_date": "2026-12-07 10:02",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "上海野昇科技（WILDERTEK）研发、心动发行的UE5开放世界生存游戏《回声谷》12月4日发布首曝PV，B站播放约238万。公司2025年2月成立，今年10月获心动投资（持股5%）。游戏为后末日题材，玩家扮演避难所居民重返地表重建家园；「屏蔽塔」将地图分为安全区（基地建设、种植畜牧、自动化生产、基因编辑造物种、货运配送订单）与危险区（枪械战斗或潜行）。玩家评论其危险区玩法像「《ARC Raiders》单机版或《辐射4》轻量版」。目前仍处早期开发，PV仅一分钟、实机帧数不高，差异化是后续课题。",
+      "tags": [
+        "新品曝光",
+        "融资"
+      ],
+      "keywords": [
+        "回声谷",
+        "WILDERTEK",
+        "心动"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 22,
+      "title": "库洛新游《不完全燃烧》制作组发文",
+      "url": "https://news.qq.com/rain/a/20261207A085L900",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-07 05:58",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "库洛游戏公开旗下第三款自研游戏《不完全燃烧（Burn Nor Blaze）》首曝CG与实机PV，宣布12月25日开启首次技术性测试。制作组在公众号发信称，初创成员多来自公司老项目，此前不少「笨点子」难以落地，本作目标是做一款从框架到内容都革新的高品质多人动作二游，坚持「有品位的内容+有深度的玩法」两条腿走路。",
+      "tags": [
+        "新品曝光"
+      ],
+      "keywords": [
+        "库洛游戏",
+        "不完全燃烧"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "动视收购 Methodical Games，下一部《光环》交给这支“零作品”工作室",
+      "url": "https://news.qq.com/rain/a/20261207A0CZCG00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-07 12:10",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "动视宣布收购北卡罗来纳州Methodical Games（金额未披露），后者将成为动视旗下专注《光环》系列的专属团队，主导下一部正统新作。这是《光环》今年第二次易手：9月微软重组将IP及新作开发权移交动视，Halo Studios大幅缩编仅维护已上线作品，该轮裁员涉268个岗位。Methodical 2022年成立、尚无成品，三位创始人均出自Epic，分别有《泰坦陨落》《堡垒之夜》《使命召唤》背景，2022年获1500万美元种子轮。新作处于极早期，业内预期最早2030年前后问世。",
+      "tags": [
+        "并购",
+        "人事变动"
+      ],
+      "keywords": [
+        "动视",
+        "Methodical Games",
+        "光环",
+        "微软"
+      ],
+      "importance": 5
+    },
+    {
+      "id": 4,
+      "title": "索赔2038万！冰川网络遭Unity起诉，引擎授权合规再敲行业警钟",
+      "url": "https://news.qq.com/rain/a/20261207A0EZ4F00",
+      "source": "GameLook",
+      "pub_date": "2026-12-07 15:29",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "冰川网络及旗下四家控股子公司被Unity中国关联公司优三缔科技诉至深圳中院，索赔2000万元经济损失加38万元维权费用，合计2038万元，已立案未开庭。优三缔主张两阶段侵权：授权期内超范围超量使用Unity引擎，授权终止后仍持续使用，构成软件著作权侵害；第六被告邦邦网络被指提供帮助。诉求包括停止用Unity开发更新游戏、全球下架相关游戏或删除组件。冰川网络表示不予认可、将积极应诉，称暂无法评估对利润影响。",
+      "tags": [
+        "法律诉讼"
+      ],
+      "keywords": [
+        "冰川网络",
+        "Unity",
+        "优三缔"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 5,
+      "title": "PUBG之父工作室破产！4年巨亏2.35亿、资产将拍卖抵债",
+      "url": "https://news.qq.com/rain/a/20261207A0EZ4B00",
+      "source": "GameLook",
+      "pub_date": "2026-12-07 15:29",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "荷兰法院文件显示，PUBG之父Brendan Greene创办的PlayerUnknown Productions已于8月18日被裁定破产，系公司自行申请。四年累计亏损约2.35亿元人民币、总营收不足70万元，2025年单年亏损约7600万元，每花341欧元才收回1欧元。裁定前17名员工已签离职协议、约20名外包人员结束合作，研发实际停摆；核心项目Melba/Artemis开源平台仅完成约30%。Krafton持股10%未变，Proxima Beta 32%转给债主。",
+      "tags": [
+        "裁员",
+        "市场分析"
+      ],
+      "keywords": [
+        "PlayerUnknown Produc",
+        "Brendan Greene",
+        "Krafton"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 14,
+      "title": "腾讯、GCL前后脚入股同一支国产神话游戏团队",
+      "url": "https://news.qq.com/rain/a/20261207A0CZCC00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-07 12:10",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《古神：风里希》开发商苏州古神智能一个月内接连引入两家产业资本：腾讯系世纪汇祥11月2日入股10%，GCL旗下神方宇宙12月3日入股20%，注册资本由500万增至625万元。腾讯2021年已通过世纪汇祥投资创始人刘洋的天魂网络，此次为对同一制作人团队再投；GCL旗下4Divinity则拿下该作全球发行权，形成投资+发行双重布局。游戏为UE5中国神话动作RPG，团队约60人，与索尼合作优化PS平台，预计2028年上线，同步登陆PC/PS5/Xbox。",
+      "tags": [
+        "融资",
+        "出海"
+      ],
+      "keywords": [
+        "腾讯",
+        "GCL",
+        "古神智能",
+        "古神：风里希"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
+      "url": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-07 17:20",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "GamesIndustry.biz对EA老兵Bing Gordon与Danny Bilson的专访第二部分。Gordon认为《GTA6》是「同类中最后一批」靠多年延期打磨至完美的作品，多数游戏延期一年反而更差，只有暴雪这类团队能越延越好，这需要品味与持久能量的结合；他看好AI将开放世界与涌现式NPC系统的开发周期缩短约90%。Bilson谈《黑道圣徒》以「更疯更糙」的喜剧定位与GTA错位竞争，幽默不依赖制作规格。两人还回顾Sid Meier因「人与恐龙不同时代」而放弃的恐龙游戏。关于系列长寿，Gordon主张持续引入敢冒险的年轻人才，并以SNL换血为例；他认为游戏设计思维可外溢到主题公园、线下娱乐等领域，行业当前的大厂工厂模式只是阶段性产物。",
+      "tags": [
+        "人物访谈",
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "Bing Gordon",
+        "Danny Bilson",
+        "GTA6"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "延期通常让游戏更糟",
+            "text": "Bing Gordon指出，在EA和THQ时代，延期一年的游戏通常变得更糟，而暴雪是例外，有能力让游戏变得更好。他认为，大多数游戏在面临延期时都会变差，需要高水平的判断力和工艺来克服第一次延期后的疲惫，还需要有强烈逆反心理的人来推动组织继续前进。GTA 6是罕见案例，经过多年打磨达到完美，可能是同类中最后一个。"
+          },
+          {
+            "title": "AI将降低开放世界成本",
+            "text": "Gordon认为开放世界游戏制作昂贵，因为创建了大量玩家看不到的资产。他乐观地认为AI将使开放世界创建更便宜，并增加交互性，例如移除不能打开的门等游戏套路。GTA 6的交互性可能是以往游戏的两倍，但仍受时间和资产创建的限制。对于NPC系统等涌现式系统，AI可以将开发日历时间缩短90%，最终实现无限详细的开放世界。"
+          },
+          {
+            "title": "Saints Row靠疯狂立足",
+            "text": "Danny Bilson曾负责THQ的《黑道圣徒》系列，该系列在THQ 2013年破产前表现良好。Bilson表示，他尽量不干涉设计团队，让他们创造疯狂内容，如假阳具球棒。他认为，即使面对GTA的十亿美元预算和逼真度，《黑道圣徒》仍能凭借喜剧特色立足，因为“一部200万美元的喜剧可以在1亿美元的电影旁边赚到2亿美元，幽默不在于制作价值”。"
+          },
+          {
+            "title": "系列衰亡因团队自满",
+            "text": "Gordon认为系列游戏死亡通常是因为创意团队“耗尽精力”和“变得自满”。保持系列活力的秘诀是引入新人才，一次 hiring 两个“喷火的年轻人”，让他们做出吓人的东西。他举了《周六夜现场》的例子，Lorne Michaels擅长不断引入新演员，老演员总认为新演员是最差的，但后来他们成为经典。Rockstar的Sam Houser也乐于冒险，总是致力于改进前作。"
+          },
+          {
+            "title": "游戏设计思维普适价值",
+            "text": "Gordon在新书《Everybody Wins》中提出，游戏设计思维和经验在任何领域都有价值，每家公司都应有游戏玩家在董事会或管理团队中。当前商业模式是长期客户保留，而游戏即服务比其他行业更好地解决了这个问题。尽管行业当前困难，但Gordon从长远看，认为故事、角色和沉浸感始终重要，交付方式在变，但游戏设计从无到有创造意义的能力是永恒的。"
+          },
+          {
+            "title": "意义与惊喜是设计核心",
+            "text": "Bilson认为有意义的游戏设计归结为两个核心原则：人们为什么会关心（情感、心和故事）以及它是否令人惊讶。惊喜必须体现在每个节拍中，但两者紧密相连：如果你不关心，就不会感到惊讶，甚至不会投入。Gordon认为，社会对个人意义的追求呈上升趋势，游戏设计是创造意义的绝佳机制。他们对游戏设计的未来和具备相关技能的人持乐观态度，指出Steam上新游戏泛滥是更多就业机会，游戏设计技能可应用于主题公园和活动等广泛领域。"
+          }
+        ],
+        "takeaway": "国内厂商应重新审视延期策略：若无暴雪式的高判断力与工艺，延期往往导致品质下滑，需建立严格的里程碑评审。开放世界开发可提前布局AI工具链，降低资产成本并提升交互密度。系列IP维护需定期引入新血，避免团队自满；《黑道圣徒》证明中等预算的差异化喜剧风格仍可与3A大作共存。游戏设计思维可向主题娱乐等线下场景延伸，拓宽人才与产品边界。"
+      }
+    },
+    {
+      "id": 6,
+      "title": "游戏变地砖！玩家热议上海徐汇“游戏星光大道”，米哈游叠纸鹰角莉莉丝齐登场",
+      "url": "https://news.qq.com/rain/a/20261207A0EZ4000",
+      "source": "GameLook",
+      "pub_date": "2026-12-07 15:29",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "上海徐汇漕河泾地铁站附近出现刻有《原神》《明日方舟》等手游台词的地砖「手游星光大道」，呼应元界街区建设。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "米哈游",
+        "鹰角网络",
+        "漕河泾"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 11,
+      "title": "天美单日7.5亿的数字，藏着游戏行业最大的误解",
+      "url": "https://news.qq.com/rain/a/20261207A0DJFZ00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-07 13:08",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "天美18周年公布全球单日登录峰值超7.5亿次，借《王者荣耀》《三角洲行动》等案例阐述「用户本位」理念。",
+      "tags": [
+        "产品复盘"
+      ],
+      "keywords": [
+        "腾讯天美",
+        "王者荣耀",
+        "三角洲行动"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 21,
+      "title": "叠纸「暖暖」获吉尼斯纪录，靠39033件服饰",
+      "url": "https://news.qq.com/rain/a/20261207A09Y2W00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-07 08:14",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "「暖暖」IP十四周年直播宣布，暖暖凭39033件服饰获吉尼斯「同系列手游中拥有最多服饰数量的虚拟角色」认证。",
+      "tags": [
+        "IP联动"
+      ],
+      "keywords": [
+        "叠纸",
+        "暖暖"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [
+    {
+      "id": 20,
+      "title": "UK Employment Rights Act 2025: Unfair dismissal reform is almost here – and it will change how games companies hire, manage, and part ways with staff",
+      "url": "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-07 09:00",
+      "reason": "劳资/工会",
+      "by": "rule"
+    },
+    {
+      "id": 1,
+      "title": "zz",
+      "url": "https://news.qq.com/rain/a/20261208A035M000",
+      "source": "触乐",
+      "pub_date": "2026-12-07 19:39",
+      "reason": "正文为空，无有效信息。",
+      "by": "model"
+    }
+  ],
+  "source_stats": {
+    "触乐": {
+      "fetched": 2,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 1
+    },
+    "GamesIndustry.biz": {
+      "fetched": 6,
+      "selected": 5,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 1
+    },
+    "GameLook": {
+      "fetched": 6,
+      "selected": 5,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 3,
+      "selected": 1,
+      "ad": 2,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 3,
+      "selected": 3,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
