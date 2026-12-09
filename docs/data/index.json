@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-08T00:51:44+00:00",
+  "updated": "2026-12-09T00:51:36+00:00",
   "days": [
+    {
+      "date": "2026-12-09",
+      "total": 20,
+      "modules": {
+        "rival": 0,
+        "industry": 8,
+        "product": 4,
+        "newgame": 2,
+        "company": 3,
+        "deep": 0,
+        "ad": 3,
+        "other": 0
+      },
+      "headlines": [
+        "月入7亿，三消手游大佬Playrix要砍到900人！四年裁8成、原因是AI太能打？",
+        "游戏圈惨剧：4年200家工作室倒闭，37%被收购之后关停！",
+        "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+        "腾讯连做5个AI创作平台，游戏行业从「抢玩家」变成「抢作者」了？",
+        "11月全球手游收入环比下降；天美怪猎新游登收入增长Top 3"
+      ]
+    },
     {
       "date": "2026-12-08",
       "total": 20,
