@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T00:51:34+00:00",
+  "model": "deepseek-flash",
+  "total": 20,
+  "modules": {
+    "rival": 0,
+    "industry": 8,
+    "product": 4,
+    "newgame": 2,
+    "company": 3,
+    "deep": 0,
+    "ad": 3,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 5,
+      "reason": "Playrix四年拟从4500人砍到900人，月流水仍近7亿元，AI接管运营买量，手游巨头组织形态风向标。"
+    },
+    {
+      "id": 3,
+      "reason": "报告称四年203家工作室关闭、为前五年3倍多，37%关闭前已被收购，行业经验流失超2200年。"
+    },
+    {
+      "id": 19,
+      "reason": "前暴雪CCO的Bonfire Studios资金耗尽关停，首作上线一月即定12月31日停服并全额退款。"
+    },
+    {
+      "id": 18,
+      "reason": "腾讯已连做5个AI游戏创作平台，抖音小红书B站同步入场，行业竞争从抢玩家转向抢作者。"
+    },
+    {
+      "id": 11,
+      "reason": "11月全球手游支出60亿美元环比降3.8%，腾讯《怪物猎人：旅人》首完整月登收入增长榜第三。"
+    }
+  ],
+  "items": [
+    {
+      "id": 3,
+      "title": "游戏圈惨剧：4年200家工作室倒闭，37%被收购之后关停！",
+      "url": "https://news.qq.com/rain/a/20261208A0FV2M00",
+      "source": "GameLook",
+      "pub_date": "2026-12-08 14:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "前腾讯海外高管、1Up Ventures合伙人Amir Satvat发布报告：2022-2026年游戏业已有203家工作室关闭，是2017-2021年54家的3倍多；被关工作室平均存续11年、平均58人，37%在关闭前已被收购，89%位于北美或欧洲，累计流失超2200年机构经验。报告强调新工作室无法弥补集体经验与创作成熟度的损失。",
+      "tags": [
+        "市场分析",
+        "裁员"
+      ],
+      "keywords": [
+        "Amir Satvat",
+        "工作室关闭",
+        "1Up Ventures"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "11月全球手游收入环比下降；天美怪猎新游登收入增长Top 3",
+      "url": "https://news.qq.com/rain/a/20261208A0ENTO00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-08 12:53",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Sensor Tower发布2026年11月全球手游数据：App Store与Google Play支出60亿美元环比降3.8%，下载34.7亿次环比降4.5%；美国收入占比28.8%、中国iOS 14.3%、日本12.6%。收入榜ROBLOX居首，Gossip Harbor、MONOPOLY GO!、Royal Match、王者荣耀列前五；增长榜Pokémon GO第一，崩坏星穹铁道（4.7版本）第二，腾讯Level Infinite与Garena发行的《怪物猎人：旅人》上市后首个完整月列第三，胜利女神：妮姬第四。下载榜Free Fire第一，PUBG MOBILE列增长榜首位。",
+      "tags": [
+        "榜单数据",
+        "出海"
+      ],
+      "keywords": [
+        "Sensor Tower",
+        "怪物猎人：旅人",
+        "王者荣耀",
+        "崩坏星穹铁道"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 18,
+      "title": "腾讯连做5个AI创作平台，游戏行业从「抢玩家」变成「抢作者」了？",
+      "url": "https://news.qq.com/rain/a/20261208A0CMXZ00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-08 09:58",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "AI普及催生AI游戏创作平台新业态：Steam 10月新品节游戏超8200款为去年同期2.83倍，11月新游5000多款中2800余款涉及AI；TapTap上半年新游超5000款同比增843.8%。腾讯已布局游点灵、爱造、造化工坊、空弧TDream、QQ Anytale等至少5个平台，网易星匣、心动TapTap制造、恺英极造SOON等跟进；抖音互动空间、快手Yoola、小红书小工具、B站Toy等内容平台也切入创作生态。文章指出做出来容易、被看到难，曝光与变现仍是共同挑战，AI互动影游平台竞争同步开启。",
+      "tags": [
+        "技术AI",
+        "市场分析",
+        "小游戏"
+      ],
+      "keywords": [
+        "腾讯",
+        "游点灵",
+        "TapTap制造",
+        "抖音"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 4,
+      "title": "AI 把 Steam 塞爆之后，V 社开始查作业：最低配置写不全，别想过审",
+      "url": "https://news.qq.com/rain/a/20261208A0FV2I00",
+      "source": "GameLook",
+      "pub_date": "2026-12-08 14:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Valve近期将Steam商店页的最低/推荐配置信息改为强制填写项，仅针对新提交作品，已上架老游戏暂不追溯。此前Valve已要求开发者通过Steam运行游戏至少5分钟并核对检查清单，并取消了明年2月的新品节。文章认为这是应对AI工具降低开发门槛后提交量暴增、审核积压的组合拳，用配置门槛筛掉跑不动的AI拼凑品；但也可能误伤设备有限的小团队。",
+      "tags": [
+        "政策监管",
+        "技术AI",
+        "硬件平台"
+      ],
+      "keywords": [
+        "Valve",
+        "Steam",
+        "新品节"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "游戏成AI+图形学落地样本？图形学顶会揭示最新应用案例",
+      "url": "https://news.qq.com/rain/a/20261208A0FV2300",
+      "source": "GameLook",
+      "pub_date": "2026-12-08 14:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "第19届SIGGRAPH Asia上游戏与实时交互成为主角，6000余名参会者、70余家展商；Khronos聚焦神经渲染与glTF 2.1适配4D高斯泼溅，NVIDIA推进DLSS 5，华为办生成式AI与世界模型专题。腾讯游戏公共技术线展示Motus AI（绑定蒙皮从天级压到小时级、多模态动作模型，已接入90余个内外部项目并在和平精英、王者荣耀、三角洲行动等落地）、MagicLomix（原生3DGS渲染引擎，消费级显卡百帧级、支持数千万高斯球与混合渲染）及ARC Lab视觉世界模型进展，并牵头近20位专家闭门研讨下一代实时渲染。",
+      "tags": [
+        "技术AI",
+        "展会活动",
+        "市场分析"
+      ],
+      "keywords": [
+        "腾讯游戏",
+        "SIGGRAPH Asia",
+        "Motus AI",
+        "MagicLomix"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
+      "url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-08 12:55",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "英国社交媒体禁令将于2027年5月26日生效，16岁以下用户将被禁止使用Twitch、Discord、YouTube及X、TikTok、Instagram等平台，但游戏服务、教育健康平台、音乐流媒体和通讯应用不受影响。Ofcom将获2000万英镑投入执法，违规最高罚1800万英镑或全球营收10%；",
+      "tags": [
+        "政策监管"
+      ],
+      "keywords": [
+        "英国",
+        "Ofcom",
+        "UKIE"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 1,
+      "title": "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
+      "url": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-08 17:22",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "BAFTA公布2027年游戏奖长名单，60款游戏入围17个奖项，评选范围为2025年11月15日至2026年11月19日发售的252款作品（GTA 6赶在截止日入围）。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "BAFTA",
+        "GTA 6",
+        "HORSES"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 2,
+      "title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
+      "url": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-08 15:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "IGN Entertainment宣布明年2月推出独立游戏展示活动，作为已办六年的IGN Fan Fest新增的一天，在IGN、Eurogamer、Rock Paper Shotgun同步直播与报道，参展免费、由三家编辑团队选品，报名截至1月8日。",
+      "tags": [
+        "展会活动",
+        "市场分析"
+      ],
+      "keywords": [
+        "IGN",
+        "Steam Next Fest",
+        "独立游戏"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 6,
+      "title": "公测后首波大改！蛮啾《蓝色星原》发长信：减负、优化与免费时装全安排",
+      "url": "https://news.qq.com/rain/a/20261208A0FV2B00",
+      "source": "GameLook",
+      "pub_date": "2026-12-08 14:54",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "蛮啾《蓝色星原：旅谣》11月26日公测，低买量下首日流水破亿，PC端占超65%、安卓约三成、iOS不足一成。12月7日晚项目组发信回应公测问题：1.1版本重点优化流畅度、稳定性、包体与启动流程，降低主线等级门槛、优化任务追踪与多人匹配，奇波小屋上限从20扩至80间，开放好友家园拜访与俯视角建造；12月14日起登录送「西芙莉雅·幽庭浮舟」装扮等福利。社区在25级后剧情口碑回暖，但优化与前期节奏争议仍在，英文版与PS端为后续关键。",
+      "tags": [
+        "版本更新",
+        "出海"
+      ],
+      "keywords": [
+        "蓝色星原：旅谣",
+        "蛮啾网络"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "9B小模型24小时打通《赛博朋克2077》，游戏代肝要失业了？",
+      "url": "https://news.qq.com/rain/a/20261208A0E15R00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-08 11:57",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "Lumine Research开源通用游戏智能体Lumine 2（底座Qwen3.5-9B），以5Hz读720p截图、30Hz输出OS级键鼠操作，不读内存不挂接口，23.7小时通关《赛博朋克2077》主线（人类平均27.3小时），另称23小时打完《漫威蜘蛛侠2》主线、14.3小时推完《原神》蒙德主线、21小时把《魔兽世界》新号练到31级。其硬伤是完全打不了PvP（RTX 5090上延迟300-475ms），长程记忆与上下文学习是最大瓶颈。文章认为其短期落地在单机QA自动化与刷图类代练。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "Lumine 2",
+        "游戏智能体",
+        "赛博朋克2077"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "一人AI研运、4天卖出约7万份，这款“挖矿”游戏火了",
+      "url": "https://news.qq.com/rain/a/20261208A0E15C00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-08 11:57",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "一人开发的独立游戏《Lost Bitcoin》12月4日发售、国区首发22.4元，截至12月8日Steam最高同时在线16221人、好评率约82%，Twitch峰值2.75万，VG Insights与Gamalytic估算拥有量6.74万/7.36万。玩法为垃圾场挖比特币U盘，含120余项技能升级、自动化生产线与4人联机；开发者Velto Games称几乎全部内容借助生成式AI制作，低价与7个捆绑包、16种语言、直播版权友好是其自主发行策略。文章认为该思路值得国内小游戏团队借鉴。",
+      "tags": [
+        "市场分析",
+        "技术AI",
+        "出海"
+      ],
+      "keywords": [
+        "Lost Bitcoin",
+        "Velto Games",
+        "掘地求财"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "首测前先道歉？库洛《不完全燃烧》自曝短板，用坦诚换信任",
+      "url": "https://news.qq.com/rain/a/20261208A0FV2600",
+      "source": "GameLook",
+      "pub_date": "2026-12-08 14:54",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "库洛游戏多人动作二游《不完全燃烧》12月7日发布制作人长信，在首测前主动自曝短板：追击技能迭代七版、因把「燃烧」等同于火焰导致大量美术剧情配音返工、世界观与核心剧情尚未完全落地，并为首测内容粗糙致歉、恳请玩家指出不足。文章视其为二游赛道少见的坦诚公关，团队称将坚持「有品味的内容+有深度的玩法」路线。",
+      "tags": [
+        "新品曝光",
+        "人物访谈"
+      ],
+      "keywords": [
+        "不完全燃烧",
+        "库洛游戏"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 15,
+      "title": "《无限大》宣传PV：一个不同于《GTA 6》的世界会是什么感觉？",
+      "url": "https://news.qq.com/rain/a/20261208A0DNCH00",
+      "source": "触乐",
+      "pub_date": "2026-12-08 11:24",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "网易《无限大》公布新PV，上线节点预定2027年1月15日。相较此前PV的玩法大杂烩，本次展示更收束：2-3座城市、主角加入后被关闭的「混厄对策局」、边破案边当网红偶像重建组织的故事线，以及借车、十八铜人等本土化细节与多角色切换。触乐认为其优势在于二次元叙事与贴近中国当代生活的现实幻想题材，片尾使用皇后乐队《Don't Stop Me Now》（已购版权）。",
+      "tags": [
+        "新品曝光",
+        "市场分析"
+      ],
+      "keywords": [
+        "无限大",
+        "网易"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 20,
+      "title": "专访P社资深制作人Dan Lind：大战略版“美国末日”要来了？",
+      "url": "https://news.qq.com/rain/a/20261208A0APJM00",
+      "source": "触乐",
+      "pub_date": "2026-12-08 07:34",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "触乐专访Paradox资深制作人Dan Lind，谈其负责的末日大战略新作《后世更序》（Afterworld）：构想始于2012年，结合《群星》程序生成与历史游戏的地图探索感，舞台限定北美一块大陆但细节更密。玩家从一小群幸存者起步经营社会，族群（Bands）的习俗与信仰会同时影响机制与政治立场，早期选择可产生数十年后的蝴蝶效应；Ideas Tree按发现分层解锁，避免关键路线依赖随机；Destinies系统提供征服世界、乘航天飞机逃离等多元终局；古代军阀体系支持内部晋升与政变夺权。Dan称本作更强调叙事支持、界面设计与玩家自主权，并反思《钢铁雄心4》和平会议设计。",
+      "tags": [
+        "新品曝光",
+        "人物访谈"
+      ],
+      "keywords": [
+        "后世更序",
+        "Paradox",
+        "Dan Lind"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "月入7亿，三消手游大佬Playrix要砍到900人！四年裁8成、原因是AI太能打？",
+      "url": "https://news.qq.com/rain/a/20261208A0FV2E00",
+      "source": "GameLook",
+      "pub_date": "2026-12-08 14:54",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "据MobileGamer援引消息人士，Playrix计划将员工从2022年初的4500人压到700-900人，四年砍掉约八成。2022年俄乌冲突后约1000人离开，今年7月乌克兰四家子公司工作室关闭涉约650人，10月再裁一轮；买量团队约40人中裁掉15人，因AppLovin合作过于有效。公司正自研部署覆盖实时运营、活动运营与用户获取的AI工具，裁员或加速。AppMagic估算其月度IAP约9600万美元（近7亿元），7月以1.366亿美元月收入列全球手游发行商第三，2023年营收28亿美元、2024年26亿美元，并非因业绩下滑裁员。",
+      "tags": [
+        "裁员",
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "Playrix",
+        "梦幻花园",
+        "AppLovin"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 19,
+      "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+      "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-08 09:09",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "前暴雪CCO Rob Pardo宣布关闭其创办的Bonfire Studios，首作团队PvP游戏《Arkheron》将于2026年12月31日停服。该作上月刚开启抢先体验，玩家规模与收入远不足以支撑团队；Pardo称资金已尽量拉长，被迫在游戏未达预期时上线且曝光不足，将全额退款，12月9日发布最后更新。",
+      "tags": [
+        "关服停运",
+        "裁员"
+      ],
+      "keywords": [
+        "Bonfire Studios",
+        "Arkheron",
+        "Rob Pardo"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 14,
+      "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+      "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-08 11:26",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Square Enix重启面向A到AA级游戏的发行与投资品牌Square Enix Collective，定位为与日本以外内容合作。该品牌2014年由前记者Phil Elliott在伦敦创立，今年10月以发行BetaDwarf动作RPG《Vaultbreakers》回归。",
+      "tags": [
+        "并购",
+        "出海"
+      ],
+      "keywords": [
+        "Square Enix",
+        "Square Enix Collecti",
+        "Vaultbreakers"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "官宣定档12月：广州科韵路也开始卷女性向了？",
+      "url": "https://news.qq.com/rain/a/20261208A0ENTU00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-08 12:53",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "诗悦网络首款自研自发女性向模拟经营《花开时见你》定档12月22日公测。",
+      "tags": [
+        "新品定档"
+      ],
+      "keywords": [
+        "花开时见你",
+        "诗悦网络"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 16,
+      "title": "在重庆，用48倍速逐梦“世界杯”",
+      "url": "https://news.qq.com/rain/a/20261208A0DJHL00",
+      "source": "触乐",
+      "pub_date": "2026-12-08 11:14",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "FC系列首款轻量化足球策略手游在重庆举办卡卡出席的线下活动。",
+      "tags": [
+        "展会活动",
+        "IP联动"
+      ],
+      "keywords": [
+        "FC足球",
+        "卡卡"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 17,
+      "title": "在《原神》里读信的第6年，把一封信寄往现实世界",
+      "url": "https://news.qq.com/rain/a/20261208A0DHO200",
+      "source": "触乐",
+      "pub_date": "2026-12-08 11:09",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《原神》六周年联合中国儿童少年基金会发起「拾音邮局」公益，捐100万元并收到超15万封玩家回信。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "原神",
+        "米哈游",
+        "拾音邮局"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 5,
+      "selected": 5,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 2,
+      "selected": 1,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 4,
+      "selected": 2,
+      "ad": 2,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
