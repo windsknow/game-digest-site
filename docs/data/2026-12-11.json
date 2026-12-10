@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T17:21:49+00:00",
+  "model": "deepseek-flash",
+  "total": 17,
+  "modules": {
+    "rival": 0,
+    "industry": 7,
+    "product": 1,
+    "newgame": 1,
+    "company": 4,
+    "deep": 0,
+    "ad": 4,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 17,
+      "reason": "腾讯再投育碧4.48亿欧元，八年来累计165亿元，Vantage持股升至32.53%，关系全球头部IP格局。"
+    },
+    {
+      "id": 10,
+      "reason": "沙特PIF据报接近将EA与Savvy合并，EA CEO或掌舵，550亿美元收购后再动全球游戏版图。"
+    },
+    {
+      "id": 11,
+      "reason": "11月中国手游发行商全球吸金19亿美元占Top100的39.5%，《三角洲行动》累计收入达12亿美元。"
+    },
+    {
+      "id": 9,
+      "reason": "GTA 6首发12天拉动35万PS4用户升级PS5，升级量同比高70%，单款游戏重塑主机硬件需求。"
+    }
+  ],
+  "items": [
+    {
+      "id": 7,
+      "title": "短剧惨剧在前，微信祭出“AI小游戏开发助手”！对游戏圈是福是祸？",
+      "url": "https://news.qq.com/rain/a/20261210A0FP6000",
+      "source": "GameLook",
+      "pub_date": "2026-12-10 14:58",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "微信小游戏12月9日上线「微信小游戏开发者助手」Skill，接入WorkBuddy或主流AI编程工具后，开发者可用自然语言跑通从创意、预览、提审到长线运营的全链路。文章分析：IAA轻度小游戏将迎供给大爆炸，买量价格若被推高可能拖垮流量生产端；IAP游戏受版号稀缺保护，冲击较小。对比短剧赛道AI产能过剩导致分账暴跌的教训，指出平台方仍是确定性赢家，并讨论微信小游戏向UGC平台演进的信号与风险。",
+      "tags": [
+        "技术AI",
+        "小游戏",
+        "市场分析"
+      ],
+      "keywords": [
+        "微信小游戏",
+        "AI开发",
+        "腾讯"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 9,
+      "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+      "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-10 14:03",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Ampere Analysis数据显示，《GTA 6》12天首发窗口内超35万PS4用户升级至PS5，升级量较2024、2025年同期高70%，尽管主机价格处于高位。过去一年超210万GTA 6玩家从PS4升级。",
+      "tags": [
+        "榜单数据",
+        "市场分析"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Ampere Analysis",
+        "PS5"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "11月中国手游收入榜：《三角洲行动》累计收入已达12亿美元",
+      "url": "https://news.qq.com/rain/a/20261210A0DZXP00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-10 11:59",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Sensor Tower发布2026年11月中国手游发行商全球收入榜：35家中国厂商入围Top 100，合计吸金19亿美元，占全球Top 100收入的39.5%。腾讯、点点互动、柠檬微趣、网易稳居前四。腾讯环比增5%，《胜利女神：妮姬》四周年收入环比增约180%，《三角洲行动》11月5日登顶全球手游畅销总榜、上线以来移动端累计收入达12亿美元。米哈游环比增78%，《崩坏：星穹铁道》4.7版本带动收入环比增230%。鹰角网络环比增81%。",
+      "tags": [
+        "榜单数据",
+        "出海"
+      ],
+      "keywords": [
+        "Sensor Tower",
+        "腾讯",
+        "三角洲行动",
+        "米哈游"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-10 15:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "PlayStation CTO Luis Villegas表示，PS在开发流程中使用AI工具提升效率而非替代人力，称行业过去30年追求视觉保真、未来十年将追求效率。他举例机器学习在《命运》反作弊上节省数百小时人工。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "PlayStation",
+        "索尼",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 3,
+      "title": "RTS游戏还没死？数据分析：《战争黎明4》上线首周收入破1.6亿元",
+      "url": "https://news.qq.com/rain/a/20261210A0FP6Y00",
+      "source": "GameLook",
+      "pub_date": "2026-12-10 14:58",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "据aliena analytics分析，《战锤40K：战争黎明4》12月3日正式上线，首周售出51.9万份、收入2500万美元（约1.67亿元），超过前作《战争黎明3》累计的2060万美元，占今年Steam RTS品类收入的16.2%。其玩家中65%玩过《星际战士2》、一半玩过《全面战争：战锤3》，说明战锤IP而非RTS核心用户是主要驱动力。Steam好评率79%，但优化、多人崩溃和输入延迟遭批评，韩国玩家好评率仅57%。文章还复盘Steam RTS品类收入高度集中于《帝国时代》等老IP。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "战争黎明4",
+        "战锤40K",
+        "RTS"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "AI作弊摧毁游戏生态？二游《影之诗》玩家用AI三天4职业夺冠，所有游戏面临危险",
+      "url": "https://news.qq.com/rain/a/20261210A0FP6F00",
+      "source": "GameLook",
+      "pub_date": "2026-12-10 14:58",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "台湾玩家「茄子」自曝用自研AI系统在《影之诗：超凡世界》三天内四职业登顶天梯，系统基于强化学习、参考AlphaGo架构，仅用RTX 5060 Ti和3090等消费级显卡，采用人机混合决策。事件暴露TCG类不完全信息游戏在低成本AI面前的脆弱性，且方法可复制到《炉石传说》等。文章对比腾讯《三角洲行动》封禁16.3万作弊账号的检测方案与Supercell招安《皇室战争》AI开发者的做法，讨论AI外挂对游戏生态的威胁。",
+      "tags": [
+        "技术AI",
+        "电竞"
+      ],
+      "keywords": [
+        "影之诗",
+        "AI外挂",
+        "Cygames"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "当一位四十多岁的电竞选手选择退役",
+      "url": "https://news.qq.com/rain/a/20261210A0DTIK00",
+      "source": "触乐",
+      "pub_date": "2026-12-10 11:39",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐特写：四十多岁的《坦克世界》职业选手「老刀」在2026年10月宣布退役，结束近十五年职业生涯。他曾带队两次打进世界赛决赛获亚军，今年ONEONE在预选赛失利无缘重庆世界赛，但他称退役与比赛仅1%关系，主因是年龄、精力与生活重心。文章通过队友、对手和家人的讲述，呈现老一代电竞选手的坚持、人员流失与告别，以及退役后转向直播和《魔兽世界》的新生活。",
+      "tags": [
+        "电竞",
+        "人物访谈"
+      ],
+      "keywords": [
+        "坦克世界",
+        "老刀",
+        "电竞"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "SLG大佬P社玩砸了！认错承认“AI撰写游戏文案”，玩家不满机器味",
+      "url": "https://news.qq.com/rain/a/20261210A0FP6Q00",
+      "source": "GameLook",
+      "pub_date": "2026-12-10 14:58",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "Paradox《十字军之王3》DLC《丝绸与白银》被玩家发现文本有明显AI生成痕迹，游戏总监Alexander Oltner在官方论坛承认自己在修改文本时使用了AI辅助且未经二次审核，承担全部责任。补救方案为指派设计师重写被指出的部分并在圣诞节前部署、走完整审核流程。玩家不满焦点在于Paradox作为SLG头部厂商有资源却未保证质量与透明性，社区出现信任危机与替代品讨论。",
+      "tags": [
+        "技术AI",
+        "版本更新"
+      ],
+      "keywords": [
+        "Paradox",
+        "十字军之王3",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 1,
+      "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
+      "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-10 15:12",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "温哥华工作室Non-Euclidean Technologies的《War Fantasy》在Steam获超16万愿望单，游戏被描述为《使命召唤》遇上《斯坦利寓言》的心理恐怖作品，探讨军事射击游戏与现实战争的界限。",
+      "tags": [
+        "新品曝光"
+      ],
+      "keywords": [
+        "War Fantasy",
+        "Non-Euclidean"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 10,
+      "title": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
+      "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-10 12:10",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "据金融时报，沙特公共投资基金（PIF）接近达成将EA与Savvy Games Group合并的交易，可能在未来几周内敲定，EA CEO Andrew Wilson预计领导合并后公司。消息称EA治理及股东（含Silver Lake、Affinity Partners）不受影响，三方均拒绝置评。",
+      "tags": [
+        "并购"
+      ],
+      "keywords": [
+        "PIF",
+        "EA",
+        "Savvy Games"
+      ],
+      "importance": 5
+    },
+    {
+      "id": 17,
+      "title": "育碧再获腾讯32.5亿元投资，将支持多个头部IP新游研发",
+      "url": "https://news.qq.com/rain/a/20261210A0CYET00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-10 10:04",
+      "also_seen_in": [
+        "GameLook",
+        "GamesIndustry.biz",
+        "游戏葡萄"
+      ],
+      "module": "company",
+      "summary": "育碧与腾讯签署协议，获4.48亿欧元（约32.5亿元）投资，分三批：1.75亿欧元认购Vantage Studios新股、1.75亿欧元三年期可转债、0.98亿欧元育碧十年期可转债（年息3.6%，转股价7.2欧元溢价98.9%）。腾讯在Vantage持股将升至32.53%，在育碧母公司持股仍不超9.99%。资金用于偿债、增强流动性并支持未来几年研发，目标2027-28财年自由现金流回正。这是腾讯八年来第四次投资育碧，累计公开投资达22.77亿欧元（约165亿元）。",
+      "tags": [
+        "融资",
+        "并购"
+      ],
+      "keywords": [
+        "腾讯",
+        "育碧",
+        "Vantage Studios"
+      ],
+      "importance": 5
+    },
+    {
+      "id": 18,
+      "title": "70人团队深耕十年，这家上海公司把街球手游带向全球",
+      "url": "https://news.qq.com/rain/a/20261210A0CYEM00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-10 10:04",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "上海瑞酷游戏约70人团队深耕篮球赛道近十年，旗下3V3实时竞技手游《街球艺术》2016年立项、2019年上线，经历多轮迭代和出海后于2023年回归国内，全球累计下载破1亿、覆盖120多国、支持15种语言。近期推出道具赛新玩法、系统升级及与《篮球火》的IP联动。团队同时曝光篮球经理人新作《篮球掌门人》，规划160个Q版球星、32章关卡和7种玩法模式，向更广泛的篮球用户延伸。",
+      "tags": [
+        "出海",
+        "IP联动"
+      ],
+      "keywords": [
+        "瑞酷游戏",
+        "街球艺术",
+        "篮球掌门人"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 20,
+      "title": "拿下女性向第一后，厦门公司的新游想让男生也来种花？",
+      "url": "https://news.qq.com/rain/a/20261210A0CYE400",
+      "source": "游戏新知",
+      "pub_date": "2026-12-10 10:04",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "厦门摩多旗下《我的花园世界》登顶多平台畅销榜并曾拿下中国大陆iOS女性向收入第一，带火花园like赛道。公司近期曝光新作《财富农场》（或更名《我的心愿农场》），转向农场经营题材，种植品类扩至水果、农作物和鲜花，加入养殖、性别选择与捏脸，并可能延续实物激励与助农公益打法。文章同时梳理高图、三七互娱、诗悦等厂商在该赛道的跟进布局，以及《我的花园世界》通过电商、快闪和品牌化构建的壁垒。",
+      "tags": [
+        "市场分析",
+        "小游戏"
+      ],
+      "keywords": [
+        "厦门摩多",
+        "我的花园世界",
+        "财富农场"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "新游戏上线，为何越来越多中国厂商把Twitch 写进出海发行清单？",
+      "url": "https://news.qq.com/rain/a/20261210A0FP5T00",
+      "source": "GameLook",
+      "pub_date": "2026-12-10 14:58",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "亚马逊广告推广Twitch作为中国游戏出海新游上线发行渠道，含Drops等玩法与案例。",
+      "tags": [
+        "出海"
+      ],
+      "keywords": [
+        "Twitch",
+        "亚马逊广告",
+        "出海"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 12,
+      "title": "天美第一爽游已经做得够好了，不需要再……我靠！",
+      "url": "https://news.qq.com/rain/a/20261210A0DZXI00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-10 11:59",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《王者万象棋》S2新赛季上线，新增建木阵营与幻形法器机制，当日冲上iOS畅销榜Top 3。",
+      "tags": [
+        "版本更新"
+      ],
+      "keywords": [
+        "王者万象棋",
+        "天美"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 14,
+      "title": "从玩家记忆到社区文化，《三国杀》如何持续经营玩家关系？",
+      "url": "https://news.qq.com/rain/a/20261210A0DQW700",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-10 11:29",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《三国杀》18周年多产品运营：OL杀龄福利、移动版联动《大话西游》、一将成名黄豆主题。",
+      "tags": [
+        "IP联动",
+        "版本更新"
+      ],
+      "keywords": [
+        "三国杀",
+        "游卡"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 19,
+      "title": "西部大世界+机甲载具+水下区域，《鸣潮：永明的烬焰》到底要玩多大？",
+      "url": "https://news.qq.com/rain/a/20261210A0CYEE00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-10 10:04",
+      "also_seen_in": [
+        "触乐"
+      ],
+      "module": "ad",
+      "summary": "《鸣潮》4.0年度篇章试玩：新地图布法罗山脉、机甲载具隧铠、水下区域与新角色安娜、露希尔。",
+      "tags": [
+        "版本更新"
+      ],
+      "keywords": [
+        "鸣潮",
+        "库洛游戏"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 5,
+      "selected": 4,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 6,
+      "selected": 4,
+      "ad": 1,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 3,
+      "selected": 1,
+      "ad": 1,
+      "merged": 1,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 2,
+      "selected": 1,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 4,
+      "selected": 3,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
