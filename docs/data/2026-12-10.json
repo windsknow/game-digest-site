@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T00:51:17+00:00",
+  "model": "deepseek-flash",
+  "total": 19,
+  "modules": {
+    "rival": 1,
+    "industry": 7,
+    "product": 3,
+    "newgame": 2,
+    "company": 6,
+    "deep": 0,
+    "ad": 0,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 1,
+      "reason": "前暴雪CCO工作室烧光8000万美元，新游上线10天即停服，折射明星团队与买量市场的残酷现实。"
+    },
+    {
+      "id": 6,
+      "reason": "腾讯领投的Circle Games新作两周登顶80国免费榜，腾讯借休闲游戏搭建自有广告平台AdSurge。"
+    },
+    {
+      "id": 2,
+      "reason": "Roblox AI创作工具Build全球铺开，测试期生成30万款游戏、成本降90%，UGC门槛再降。"
+    },
+    {
+      "id": 15,
+      "reason": "《王者荣耀》未公开皮肤内容遭客服员工泄露，官方锁定源头追责，竞品内容安全引关注。"
+    }
+  ],
+  "items": [
+    {
+      "id": 15,
+      "title": "《王者荣耀》未公开内容被泄露，涉事者已公开道歉",
+      "url": "https://news.qq.com/rain/a/20261209A0DQI700",
+      "source": "游戏新知",
+      "pub_date": "2026-12-09 09:46",
+      "also_seen_in": [],
+      "module": "rival",
+      "summary": "《王者荣耀》12月8日发布声明，称部分未公开游戏内容被提前泄露并混杂不实信息，经调查已锁定泄露源头，将追究法律责任。公开信息显示泄露者为参与皮肤测试的客服员工，涉事者已公开道歉。",
+      "tags": [
+        "法律诉讼"
+      ],
+      "keywords": [
+        "王者荣耀",
+        "腾讯"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 2,
+      "title": "Roblox AI创作工具Build全球发布！成本骤降90%，已制作30万款游戏",
+      "url": "https://news.qq.com/rain/a/20261209A0HBJ000",
+      "source": "GameLook",
+      "pub_date": "2026-12-09 15:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Roblox宣布AI游戏创作工具Build向美国玩家分批开放，计划2027年推向全球。测试期超130万玩家使用，累计发布超30万款游戏。Build通过多智能体架构实现自然语言生成游戏，过去三个月单次请求成本下降约90%。Roblox日活超1.38亿，Build有望成为规模最大的AI游戏创作工具。",
+      "tags": [
+        "技术AI",
+        "出海"
+      ],
+      "keywords": [
+        "Roblox",
+        "Build",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 5,
+      "title": "京粤携手！游戏安全区域协作分享交流会·北京站成功举办",
+      "url": "https://news.qq.com/rain/a/20261209A0HBIK00",
+      "source": "GameLook",
+      "pub_date": "2026-12-09 15:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "11月25日，北京市出版版权协会与广东省游戏产业协会在京签署《游戏安全跨区域协作备忘录》，标志两地游戏安全协作进入常态化机制。会议由腾讯游戏安全ACE联合主办，20余家游戏企业参会，围绕AI时代外挂黑产对抗展开研讨。腾讯ACE分享端侧反作弊、AI风险感知等技术实践，迷你玩等厂商分享合作案例。",
+      "tags": [
+        "政策监管",
+        "技术AI"
+      ],
+      "keywords": [
+        "腾讯游戏安全ACE",
+        "游戏安全",
+        "京粤协作"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
+      "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-09 14:20",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "索尼通知合作伙伴，新PlayStation实体光盘订单截止日期为2027年12月1日，实体生产将于2028年1月结束。已下单游戏可在2028年后发售，现有光盘可继续补单。索尼称此举系顺应数字化趋势，但多家游戏公司表示失望，认为实体游戏对保存、所有权和消费者选择至关重要。",
+      "tags": [
+        "硬件平台",
+        "政策监管"
+      ],
+      "keywords": [
+        "索尼",
+        "PlayStation",
+        "实体光盘"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "低调多年的九游，想重新谈谈渠道的价值：游戏团队缺的，不只是流量",
+      "url": "https://news.qq.com/rain/a/20261209A0G3XZ00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-09 12:55",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "九游今年在广州、北京、上海、深圳举办四场开发者沙龙，12月8日深圳收官。九游负责人叶力明表示平台定位为开发者与玩家之间的桥梁，合作从首发推广延伸至早期测试和版本运营，并利用AI辅助素材制作、攻略输出和点评分析。文章分析渠道在获客难背景下的价值转型。",
+      "tags": [
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "九游",
+        "灵犀互娱",
+        "叶力明"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 18,
+      "title": "AI时代，创业者们涌入孵化器",
+      "url": "https://news.qq.com/rain/a/20261209A0DPE600",
+      "source": "触乐",
+      "pub_date": "2026-12-09 09:44",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐报道国内游戏孵化器近两年快速增长，北京、上海等地涌现十余家专注游戏的孵化器，多与政府产业园区和版号资源结合。文章访谈独立之光、暴造、铼三实验室等机构，探讨AI降低开发门槛后创业者涌入、一人公司增多、同质化Demo泛滥等现象，以及孵化器如何筛选和扶持团队。",
+      "tags": [
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "孵化器",
+        "独立游戏",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 11,
+      "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
+      "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-09 12:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Paradox Interactive多位游戏总监就《十字军之王3》DLC使用AI引发的争议作出说明，称AI仅作为开发辅助工具，用于编程、bug排查、原型设计、分析及设计文档等，不直接生成游戏内容。工作室负责人承认应提高透明度，将在Steam上扩大AI使用披露范围。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "Paradox",
+        "十字军之王3",
+        "AI"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 12,
+      "title": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
+      "url": "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-09 10:57",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Amiqus资深人士Stig Strand创立新招聘公司Strand Talent Partners，专注高级和领导岗位。他表示市场并未消失而是更具选择性，最抢手的是引擎图形、在线后端、性能等资深工程师，以及live ops、货币化和数据人才，AI/机器学习岗位竞争最激烈。",
+      "tags": [
+        "人事变动",
+        "市场分析"
+      ],
+      "keywords": [
+        "Strand Talent Partne",
+        "游戏招聘"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 4,
+      "title": "微信小游戏新爆款！《我要去修行》杀入畅销榜Top 10，文字RPG的“文艺复兴”？",
+      "url": "https://news.qq.com/rain/a/20261209A0HBIN00",
+      "source": "GameLook",
+      "pub_date": "2026-12-09 15:09",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "厦门泡游网络开发的文字RPG《我要去修行》12月9日杀入微信小游戏畅销榜Top 10。游戏采用类《寻道大千》放置框架，以卡牌点击和文字叙事降低操作门槛，采用内购+广告混合变现。文章分析其突围原因，也指出中后期资源卡点导致节奏断层、叙事重复度上升等长线隐患。",
+      "tags": [
+        "小游戏",
+        "市场分析"
+      ],
+      "keywords": [
+        "我要去修行",
+        "厦门泡游",
+        "微信小游戏"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "首日11万人同时在线，这款美少女拼酒游戏登顶Steam全球热销榜",
+      "url": "https://news.qq.com/rain/a/20261209A0G3YB00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-09 12:55",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《酒鬼女神的酒诡》12月8日Steam发售，国区售价15元，首日同时在线峰值达109,934人，登顶Steam全球热销榜，好评率约96%。游戏由Alliance Arts与WHO YOU开发，玩法借鉴《恶魔轮盘》并加入二次元美少女互动。文章指出其热度高但玩法重复、可玩性受质疑，并讨论AI降低门槛后中小团队如何建立持久优势。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "酒鬼女神的酒诡",
+        "Alliance Arts",
+        "Steam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 17,
+      "title": "迪士尼公主性转出道？这家上市女性向游戏公司又跑出一款新游",
+      "url": "https://news.qq.com/rain/a/20261209A0DQHS00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-09 09:46",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "日本女性向游戏公司coly自研自发的迪士尼IP手游《Disney Sparklink Stars》11月初上线日本市场，最高达iOS畅销榜第18名，首月流水约2483万元，下载量破200万。游戏将迪士尼公主等角色性转成帅哥偶像组合，采用音乐企划式运营。文章复盘coly从乙女游戏到IP运营的发展历程及该作对其业绩翻身的重要性。",
+      "tags": [
+        "出海",
+        "IP联动",
+        "产品复盘"
+      ],
+      "keywords": [
+        "coly",
+        "Disney Sparklink Sta",
+        "迪士尼"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "自研5年，「抽象」新游空降Top 1：来自一家从没做过游戏的IP公司",
+      "url": "https://news.qq.com/rain/a/20261209A0EB7H00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-09 10:25",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "国漫《伍六七》IP改编手游《伍六七：暗影交锋》12月9日公测，预下载即登TapTap热门榜Top 1，公测当天登iOS国区游戏免费榜Top 1。IP方啊哈娱乐首次自研自发，研发5年，期间重画近100张原画、暂缓PvP玩法。文章复盘其从多玩法并进到聚焦核心体验的调整过程。",
+      "tags": [
+        "新品定档",
+        "IP联动"
+      ],
+      "keywords": [
+        "伍六七：暗影交锋",
+        "啊哈娱乐",
+        "伍六七"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "From games YouTuber to game dev studio: How Fateless built a community first, then made a game for them",
+      "url": "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-09 13:47",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "由游戏YouTuber社区HH Gaming转型成立的Fateless工作室，其英雄收集RPG《Godforge》进入第二轮测试。团队采取社区优先开发模式，依托HH Gaming约60万注册会员和5万Discord用户，首轮测试超7.5万人参与。公司已融资1400万美元，并招募到前Riot、Epic资深开发者。",
+      "tags": [
+        "新品曝光",
+        "融资"
+      ],
+      "keywords": [
+        "Fateless",
+        "Godforge",
+        "HH Gaming"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 1,
+      "title": "游戏发布10天见光死！前暴雪首席创意官工作室Bonfire倒闭：烧光8000万美元",
+      "url": "https://news.qq.com/rain/a/20261209A0HBJ400",
+      "source": "GameLook",
+      "pub_date": "2026-12-09 15:09",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "前暴雪首席创意官Rob Pardo创立的Bonfire Studios因资金耗尽关闭，首款游戏《Arkheron》上线仅10天即宣布12月31日停服。工作室累计融资约8000万美元，但游戏Steam同时在线峰值仅616人，好评率81%未能转化为玩家基数。团队承诺全额退款，停服前免费开放并推送最终更新。",
+      "tags": [
+        "关服停运",
+        "裁员"
+      ],
+      "keywords": [
+        "Bonfire Studios",
+        "Rob Pardo",
+        "Arkheron"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 6,
+      "title": "80国夺冠！腾讯押中新休闲游戏大佬？腾讯休闲战略暗藏广告帝国",
+      "url": "https://news.qq.com/rain/a/20261209A0HBIH00",
+      "source": "GameLook",
+      "pub_date": "2026-12-09 15:09",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "腾讯领投的土耳其工作室Circle Games新作《Tidy Room!》上线两周登顶全球80多个国家App Store游戏免费榜。文章分析腾讯海外休闲投资策略从收购成熟公司转向押注潜力团队，并指出腾讯通过Miniclip推出广告平台AdSurge，意在搭建自有流量池，将休闲游戏流量内部变现。",
+      "tags": [
+        "出海",
+        "市场分析",
+        "并购"
+      ],
+      "keywords": [
+        "腾讯",
+        "Circle Games",
+        "Miniclip",
+        "AdSurge"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "腾讯子公司Key社发讣告：麻枝准因咽癌逝世，享年52岁",
+      "url": "https://news.qq.com/rain/a/20261209A0HBIW00",
+      "source": "GameLook",
+      "pub_date": "2026-12-09 15:09",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "腾讯日本子公司Visual Art's/Key发布讣告，知名剧本作家、作曲家麻枝准因咽癌于11月28日逝世，享年52岁。麻枝准曾主导《Kanon》《AIR》《CLNAD》等Key社经典，近年负责《炽焰天穹》剧本与音乐，直至生命最后阶段仍在推进第六章创作。全球玩家广泛悼念。",
+      "tags": [
+        "人物访谈"
+      ],
+      "keywords": [
+        "麻枝准",
+        "Key社",
+        "腾讯"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 14,
+      "title": "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
+      "url": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-09 09:59",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "CD Projekt Red CFO表示公司正在开发内部AI工具以提升效率，但剧情、图形、动画和音乐仍由人类创作。CDPR计划到2027年底将员工从1500人增至1800人以上，支持《巫师4》《赛博朋克2》等多个项目，并对收购持开放态度但不愿成为收购目标。",
+      "tags": [
+        "技术AI",
+        "财报业绩"
+      ],
+      "keywords": [
+        "CDPR",
+        "巫师4",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "巨人网络投资《妹居物语》制作人新公司，占股20%",
+      "url": "https://news.qq.com/rain/a/20261209A0DQI000",
+      "source": "游戏新知",
+      "pub_date": "2026-12-09 09:46",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "巨人网络投资《妹居物语》制作人彩奈创立的上海优记为你公司，占股20%。《妹居物语》是一款AI+文字生活模拟游戏，demo仅花两月、成本七八千元，DAU破万，Steam同时在线峰值5461人，TapTap预约量达61万。巨人网络今年春季已申请相关商标和软著。",
+      "tags": [
+        "融资",
+        "技术AI"
+      ],
+      "keywords": [
+        "巨人网络",
+        "妹居物语",
+        "彩奈"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions",
+      "url": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-09 08:19",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Compulsion Games的《South of Midnight》将被奥巴马夫妇创立的Higher Ground Productions改编为电视剧，Gina Prince-Bythewood担任执行制片。",
+      "tags": [
+        "IP联动",
+        "并购"
+      ],
+      "keywords": [
+        "Compulsion Games",
+        "South of Midnight",
+        "Higher Ground"
+      ],
+      "importance": 2
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GameLook": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 3,
+      "selected": 3,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
