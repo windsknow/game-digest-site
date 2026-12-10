@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-10T00:51:19+00:00",
+  "updated": "2026-12-10T17:21:52+00:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "total": 17,
+      "modules": {
+        "rival": 0,
+        "industry": 7,
+        "product": 1,
+        "newgame": 1,
+        "company": 4,
+        "deep": 0,
+        "ad": 4,
+        "other": 0
+      },
+      "headlines": [
+        "育碧再获腾讯32.5亿元投资，将支持多个头部IP新游研发",
+        "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
+        "11月中国手游收入榜：《三角洲行动》累计收入已达12亿美元",
+        "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch"
+      ]
+    },
     {
       "date": "2026-12-10",
       "total": 19,
