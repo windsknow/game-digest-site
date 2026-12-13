@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-13T16:44:35+00:00",
+  "model": "deepseek-flash",
+  "total": 21,
+  "modules": {
+    "rival": 0,
+    "industry": 6,
+    "product": 5,
+    "newgame": 0,
+    "company": 4,
+    "deep": 2,
+    "ad": 4,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 4,
+      "reason": "TGA 2026《GTA6》8项大奖、《影之刃零》获最佳动作，腾讯拟追加4.48亿欧元投资育碧体系，多条头部公司动态集中。"
+    },
+    {
+      "id": 6,
+      "reason": "《GTA6》9提8中横扫TGA，国产《影之刃零》《燕云十六声》分获最佳动作与最佳移动，中国厂商占移动提名4/5。"
+    },
+    {
+      "id": 17,
+      "reason": "联想11月PC榜：《蓝色星原》公测5天入榜第17、流水破亿PC占65%，《影之刃零》口碑回暖升至第6。"
+    },
+    {
+      "id": 10,
+      "reason": "《Dressmaker》十周Steam销量超50万、99%好评，验证女性向需求，东方厂商持续填补西方退出的市场空白。"
+    }
+  ],
+  "items": [
+    {
+      "id": 4,
+      "title": "触乐本周行业大事：《影之刃零》获TGA最佳动作游戏，腾讯拟向育碧体系追加投资4.48亿欧元，知名游戏人麻枝准去世",
+      "url": "https://news.qq.com/rain/a/20261212A0DNUL00",
+      "source": "触乐",
+      "pub_date": "2026-12-12 10:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐本周行业大事汇总：TGA 2026《GTA 6》获8项大奖，《影之刃零》获最佳动作游戏、《燕云十六声》获最佳移动游戏；腾讯拟向育碧体系追加4.48亿欧元投资，交割后腾讯在Vantage Studios未摊薄持股将达29.56%；Sensor Tower 11月中国手游发行商35家入围全球百强，合计收入约19亿美元；斗鱼Q3直播收入4.57亿元同比降12.5%，净亏损7410万元；《仙剑三：重制》立项、《仙剑四：重制》定档2027年5月28日；巨人网络参股《妹居物语》制作人新公司持股20%；Epic发布虚幻引擎5.9并放宽源码分发限制。",
+      "tags": [
+        "财报业绩",
+        "并购",
+        "榜单数据"
+      ],
+      "keywords": [
+        "腾讯",
+        "育碧",
+        "影之刃零",
+        "斗鱼"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 6,
+      "title": "“有六投六”GTA6横扫TGA颁奖礼，《影之刃零》《燕云》武侠双喜临门",
+      "url": "https://news.qq.com/rain/a/20261211A0G6YS00",
+      "source": "GameLook",
+      "pub_date": "2026-12-12 03:40",
+      "also_seen_in": [
+        "GamesIndustry.biz",
+        "触乐"
+      ],
+      "module": "industry",
+      "summary": "TGA 2026颁奖礼《GTA 6》9提8中横扫年度游戏等大奖，国产《影之刃零》获最佳动作游戏（72小时销量破400万、Steam好评率回升至95%），《燕云十六声》获最佳移动游戏，最佳移动游戏5个提名中中国厂商占4席；播片环节米哈游官宣《崩坏：星穹铁道》与《最终幻想VII》重制版联动（蒂法2027年Q3登场），腾讯代理《穿越火线：潜伏》定档2027年，FromSoftware公布《The Duskbloods》与《装甲核心》新作。",
+      "tags": [
+        "展会活动",
+        "IP联动",
+        "新品曝光"
+      ],
+      "keywords": [
+        "GTA6",
+        "影之刃零",
+        "燕云十六声",
+        "米哈游"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 17,
+      "title": "11月PC榜：《蓝色星原》仅凭5天空降榜单，《影之刃零》低开高走",
+      "url": "https://news.qq.com/rain/a/20261211A0FVQL00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-11 13:19",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "联想天禧生态发布11月PC游戏TOP榜（基于2.8亿月活用户端内启动与下载数据）：《蓝色星原：旅谣》11月26日公测仅5天空降第17名，制作人内部信称累计流水破亿、PC端占比超65%；《影之刃零》口碑回暖再升2位至第6，Steam同时在线峰值突破83万；《明日方舟》PC版升4位至第9首次进TOP10，《魔兽世界》升10位至第16；腾讯《无畏契约》《三角洲行动》《英雄联盟》、V社《CS2》、米哈游《原神》继续居前五。",
+      "tags": [
+        "榜单数据",
+        "市场分析"
+      ],
+      "keywords": [
+        "蓝色星原",
+        "影之刃零",
+        "联想",
+        "明日方舟"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "从文字RPG到1MB“3A大作”，AI能让网页游戏再火一次吗？",
+      "url": "https://news.qq.com/rain/a/20261212A0ES0Q00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-13 03:42",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "游戏陀螺分析AI网页游戏热潮：Claude Fable 5.2发布后涌现大量Vibe Coding网页游戏，Anthropic工程师用约550美元API成本生成1.4MB的3D射击关卡《Saltline》，开源作品《Abyssal Garden》仅97KB；但文件小依赖设备实时渲染，三星A16最低画质仅约20帧，开发者质疑完成度与性能；文章指出AI降低创作门槛但分发入口未平权，Steam收紧AI披露审核并取消明年2月新品节，Game Oracle统计36,228款新作中达千份销量比例从五分之一降至六分之一。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Claude",
+        "Steam",
+        "Vibe Coding"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "数据分析：女性向手游数量骤减，《Dressmaker》给了同行一线希望",
+      "url": "https://news.qq.com/rain/a/20261211A0G6Z800",
+      "source": "GameLook",
+      "pub_date": "2026-12-11 14:28",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameLook编译dof分析：西方女性向手游市场在《Design Home》后基本停滞，5人团队《Dressmaker》上线十周Steam销量超50万份、约3.3万条评测99%好评，验证了女性向需求仍存；《恋与深空》2024年上线手游收入约8.16亿美元、2025年美国收入6980万美元，超过三款西方设计游戏在美收入之和；文章认为东方厂商持续填补空白，Steam验证成功的品类有望被搬回手游。",
+      "tags": [
+        "市场分析",
+        "出海"
+      ],
+      "keywords": [
+        "Dressmaker",
+        "恋与深空",
+        "叠纸游戏"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 20,
+      "title": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
+      "url": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-11 10:42",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "ESA呼吁美国政府在《电影、电视与娱乐振兴法案》中把拟议的20%联邦制作税收抵免扩展至游戏业；ESA CEO Stanley Pierre-Louis向众议院筹款委员会提交声明，指加拿大、英国、法国、爱尔兰、澳大利亚等均提供游戏业税收优惠，美国缺乏联邦层面激励构成竞争劣势。",
+      "tags": [
+        "政策监管"
+      ],
+      "keywords": [
+        "ESA",
+        "税收抵免",
+        "美国"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 1,
+      "title": "被无情吐槽后，天美再战不可能",
+      "url": "https://news.qq.com/rain/a/20261213A0C1VT00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-13 12:50",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "游戏葡萄深度复盘《三角洲行动》搜打撤电竞化：产品达成5800万DAU后，11月27-29日在斯德哥尔摩DreamHack举办烽火世界杯；团队一年迭代8个赛事大版本，从双砖制改为积分赛点制（40分开启赛点、夺砖终结），并重做OB系统与第一人称视角呈现；文章还谈及职业生态建设，包括周赛奖金分成、鼓励选手个人IP，以及成成大王、前PUBG选手hang2y、美洲卡车司机转职业的Kilzal等选手故事。",
+      "tags": [
+        "电竞",
+        "出海"
+      ],
+      "keywords": [
+        "三角洲行动",
+        "腾讯天美",
+        "烽火世界杯"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 21,
+      "title": "《穿越火线：潜伏》如何重新诠释“生化模式”？",
+      "url": "https://news.qq.com/rain/a/20261211A0B1LL00",
+      "source": "触乐",
+      "pub_date": "2026-12-11 10:34",
+      "also_seen_in": [
+        "GameLook"
+      ],
+      "module": "product",
+      "summary": "触乐参加《穿越火线：潜伏》闭门展示会：游戏敌人“Xeno”灵感源自CF生化模式，设定为被Xenobots侵染、保留战术本能却失去记忆的军事人员，具备动态包抄、自适应掩体、医疗复活与光学迷彩等能力；自适应掩体系统让安全区随敌人移动动态变化，队友Cross不可直接指挥但会自主配合。文章对“让玩家共情普通敌人”能否在反复战斗中成立持保留态度。",
+      "tags": [
+        "新品曝光"
+      ],
+      "keywords": [
+        "穿越火线潜伏",
+        "That's No Moon",
+        "Xeno"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 22,
+      "title": "发售2天销量破百万，它绝非什么「五毒俱全」的擦边游戏",
+      "url": "https://news.qq.com/rain/a/20261211A0EB6S00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-11 10:13",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "游戏新知复盘独立游戏《酒鬼女神的酒诡》：12月8日Steam发售当日登顶畅销榜，15小时销量破50万、两天破100万，SteamDB统计首日同时在线超10万，好评率95%；文章分析其成功在于制作人林風肖将“物哀”内核融入日系二次元画风，并把卡牌游戏的构筑与风险机制引入类《恶魔轮盘》的拼酒玩法，而非部分媒体所称的擦边营销。",
+      "tags": [
+        "产品复盘"
+      ],
+      "keywords": [
+        "酒鬼女神的酒诡",
+        "林風肖",
+        "Steam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 26,
+      "title": "梁其伟TGA获奖发言全文：或为梁杰财发声",
+      "url": "https://news.qq.com/rain/a/20261211A07LUL00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-11 02:37",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《影之刃零》获TGA 2026最佳动作游戏后，制作人梁其伟上台发言称游戏“不仅真实而且更胜一筹”，表示中国功夫的目的是保护所爱之人，希望现实世界好人团结、邪恶受罚，并用中文感谢中国玩家十余年支持；结合近期华裔厨师梁杰财在纽约地铁遇害事件，外界解读其发言或为此事发声。",
+      "tags": [
+        "展会活动",
+        "人物访谈"
+      ],
+      "keywords": [
+        "影之刃零",
+        "梁其伟",
+        "TGA"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
+      "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-11 13:51",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "IO Interactive宣布《杀手：暗杀世界》玩家数达8800万、累计销量超2800万份，并计划通过新限时暗杀契约冲击1亿玩家目标；首个新契约《The Standoff》由《绝命毒师》演员Giancarlo Esposito出演，2027年上线，2027年共规划四个新Elusive Target。",
+      "tags": [
+        "榜单数据"
+      ],
+      "keywords": [
+        "IO Interactive",
+        "杀手"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 11,
+      "title": "《蔚蓝档案》制作人金用河回应Dynamis One争议：“深感失望和被背叛”",
+      "url": "https://news.qq.com/rain/a/20261211A0G6Z600",
+      "source": "GameLook",
+      "pub_date": "2026-12-11 14:28",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Nexon与Dynamis One（前《蔚蓝档案》主创创立）纠纷升级：《蔚蓝档案》制作人金用河公开回应称看到会议记录后“深感失望和被背叛”，指对方优先考虑自身新业务与利润而非BA长期价值；他反驳《MX Blade》是私人创意的说法，称其为工作室头脑风暴确定的公司项目，并透露2024年4-9月工作室约25%员工离职、过半为领导层，导致组织重建与更新受影响；韩国司法机关仍在调查。",
+      "tags": [
+        "法律诉讼",
+        "人事变动"
+      ],
+      "keywords": [
+        "Nexon",
+        "蔚蓝档案",
+        "Dynamis One"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "米哈游广州开启招聘，UE5预研新项目，广州将成为米家第二中心？",
+      "url": "https://news.qq.com/rain/a/20261211A0G6Z100",
+      "source": "GameLook",
+      "pub_date": "2026-12-11 14:28",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "米哈游官网更新13个广州新岗位，其中11个标注“广州UE5预研”，含引擎负责人、3D主美等高级别岗位，推测正从零搭建新的UE5项目核心团队；岗位要求PBR写实渲染、奇幻架空与日系赛璐璐角色设计、PC与移动端跨端优化，项目或为角色卡通化、场景写实化。米哈游今年6月已在广州成立子公司苍刚，此举被视为在上海之外建立第二中心、向综合型大厂扩张的信号。",
+      "tags": [
+        "人事变动",
+        "技术AI"
+      ],
+      "keywords": [
+        "米哈游",
+        "UE5",
+        "广州"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "《英雄联盟》《云顶之弈》定制版进驻Roblox：拳头自降身价、还是大机会？",
+      "url": "https://news.qq.com/rain/a/20261211A0G6YY00",
+      "source": "GameLook",
+      "pub_date": "2026-12-11 14:28",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "拳头游戏12月9日在Roblox免费上线《英雄联盟：主堡大乱斗》和《云顶之弈：锅铲大对决》两款轻量定制游戏，由Roblox头部工作室Twin Atlas主导开发、拳头提供创意反馈；前者首发12名英雄、取消补刀装备、水晶会向地图中央移动强制团战，后者移除装备系统只保留强化符文并加入锅铲互抡。拳头称意在触达Roblox大量未玩过其游戏的青少年玩家、不设转化漏斗，被视为大IP以轻形态进驻UGC平台的重要尝试。",
+      "tags": [
+        "IP联动",
+        "硬件平台"
+      ],
+      "keywords": [
+        "拳头游戏",
+        "Roblox",
+        "英雄联盟"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 15,
+      "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
+      "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-11 14:14",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "英国媒体公司Network N（PCGamesN、Pocket Tactics运营商）正进行大范围裁员，涉及大部分编辑人员，公司称流量与广告收入下滑后网站现有形态不可持续；Pocket Tactics主编、副主编及PCGamesN新闻编辑等已宣布离职，两站将以大幅缩减的团队继续运营。",
+      "tags": [
+        "裁员"
+      ],
+      "keywords": [
+        "Network N",
+        "PCGamesN"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 5,
+      "title": "专访生软老兵James Ohlen：成为大公司的螺丝钉，就很难把项目当作自己的东西",
+      "url": "https://news.qq.com/rain/a/20261212A0B1P200",
+      "source": "触乐",
+      "pub_date": "2026-12-12 06:59",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "触乐专访生软元老James Ohlen：他回顾参与《博德之门》《龙腾世纪》等RPG经典的经验，认为架空世界应基于现实历史、让玩家在有代价的选择中产生共情；谈大公司病——工作室被收购后成员沦为螺丝钉、决策者不再真正在乎产品，生软关闭的教训是大公司收购后应彻底不干涉；建议创业者认清小团队自由伴随全身心投入，并以拉瑞安从《神界》到《博德之门3》的长期积累说明无法与《GTA6》正面竞争、只能走自己的路。",
+      "tags": [
+        "人物访谈",
+        "市场分析"
+      ],
+      "keywords": [
+        "生软",
+        "James Ohlen",
+        "博德之门"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "架空世界靠现实历史打底",
+            "text": "Ohlen 认为让奇幻世界可信的最佳方式是取材现实历史，因为凭空编造社会形态与冲突很难成立，且玩家需要与自身有联系的世界。他举例“龙腾世纪”中费罗登像英国、奥莱像法国、德凡特像走向衰落的罗马帝国、库纳利脱胎于早期穆斯林征服时期，但强调不能与现实过于相似，世界必须有自己的逻辑。这一方法论解释了生软黄金期 RPG 世界观的密度来源，也说明世界观设计是可复用的工程能力，而非纯灵感。"
+          },
+          {
+            "title": "选择要有代价且后果延迟显现",
+            "text": "在玩家影响力设计上，Ohlen 主张让玩家有意识地做选择，选项必须有利有弊而非非黑即白；除对话分支外，环境选择同样能改变世界，且后果不必立刻呈现，玩家很久后才意识到自己做了什么会带来满足感。对当下叙事“过于安全”的批评，他回应说关键不是避免坏结局，而是让坏后果显得有趣，从而不像惩罚玩家。这为叙事设计提供了可操作的判据：坏结局的体验价值而非存在与否才是问题。"
+          },
+          {
+            "title": "大公司把创作者变成螺丝钉",
+            "text": "Ohlen 把生软的困境归因于大公司通病：小团队时所有人都在乎产品，被大公司收购后员工成为万人机器上的一颗螺丝，决策者并不真正在乎公司。他以 EA 为例，称即便 EA 被烧成灰烬，只要 Andrew Wilson 拿到同样多的钱也不会伤心，并称开发 FIFA 的人只是拿工资、下班回家。他还批评为 Z 世代做游戏的做法，认为人类被同样的事情驱动，做自己不喜欢的东西不会与任何人共鸣。"
+          },
+          {
+            "title": "创业换自由但失去生活边界",
+            "text": "针对大厂开发者创业，Ohlen 给出利弊权衡：自建工作室团队小、责任更多，工作室是自己的就必须全身心投入，生活与工作几乎没有边界；留在大厂当螺丝钉反而可能保有工作之外的个人生活，但创造性受限。在小团队负责人位置上确实更自由，可更投入项目而非周旋于大公司政治。他对自我实现的理解随年龄变化：年轻时只想赢，年长后更在意投入程度和帮助他人发挥能力，并坦言做桌游团队小、问题解决容易得多。"
+          },
+          {
+            "title": "3A 无法追赶，只能走自己的路",
+            "text": "面对 3A 悲观论，Ohlen 认为不可能与《GTA6》竞争，因为 Rockstar 建立在三四五部基础上，有自己积累几十年的管线、工具、技术和人才，给数千万美元也追不上。他举拉瑞安从《神界：原罪》逐步做到《博德之门3》为例，指出必须走自己的路并缓慢积累，前提是自问是否愿意花 20 年生命去积累条件。他还用美国载人登月能力随核心人员退休而衰退作比喻，说明行业能力会随人员流失而退化。"
+          },
+          {
+            "title": "收购后应彻底不干涉工作室",
+            "text": "Ohlen 认为生软留下的最大教训是：大公司收购工作室的原因就是他们知道怎么做对，因此必须停止干涉，连一点意见都不能有，因为一个管理者的小意见会引发 100 个管理者的 100 个小意见砸向工作室；不挣钱就让他们脱离。他以微软收购 Bungie 开发“光环”后工作室重新独立为例。他还指出小工作室领头人个性强、看似什么都能承受，大公司便猛烈打击，最终导致创始人离职，公司本应保护这些人才；他提到 Mike Laidlaw 离职前反问自己为何还想留下，并称自己最终也只是留在那里挣钱、感觉毫无价值。"
+          }
+        ],
+        "takeaway": "对国内厂商的启示有三：其一，收购或投资工作室后应克制干预，多头意见叠加会摧毁被投团队的创作意愿，这比资金更重要；其二，叙事与世界观设计可工程化——历史原型打底、选择有代价且后果延迟，是低成本提升沉浸感的可复用方法；其三，面对 3A 军备竞赛不要正面追赶，应像拉瑞安一样用长周期积累管线与人才，并警惕核心人员流失导致的能力断层。"
+      }
+    },
+    {
+      "id": 9,
+      "title": "The Game Awards showcased an industry taking no risks | Opinion",
+      "url": "https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-11 14:44",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "GamesIndustry.biz评论文章认为TGA 2026折射出行业不敢冒险：在商业压力、制作成本飙升和live service失败背景下，发行商集体回归安全牌与老IP，播片几乎全是《巫师》《生化奇兵》《最终幻想》《王国之心》《生化危机》《古墓丽影》等经典IP及《指环王》《星战》《辛普森》等跨媒体IP，多款为重制或沉寂数十年IP复活；原创作品也多为资深创作者延续旧作血脉（如生软老兵《Exodus》、前《极限竞速》创意总监新作）。文章指出GTA 6发售重塑全年发行日历，行业宣发集中到TGA这一12月窗口，但整体缺乏意外与冒险。",
+      "tags": [
+        "市场分析",
+        "展会活动"
+      ],
+      "keywords": [
+        "TGA",
+        "GTA6",
+        "Rockstar"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "TGA成年度宣发核心",
+            "text": "TGA已与夏季E3空窗期后的活动群并列，成为AAA游戏宣发的两大支柱之一。其吸引力在于紧凑的三小时时长，能保证游戏预告获得大量关注。但黄金时段不保证商业成功，去年闭幕位《Highguard》上线两月即关服。对发行商而言，TGA是集中曝光的稀缺资源，但曝光与成功之间并非等号。"
+          },
+          {
+            "title": "十二月档期的独特价值",
+            "text": "TGA的崛起也因其占据十二月这个传统淡季。此时当年游戏已发售完毕，来年计划逐渐清晰，行业活动稀少。尽管冬季销售仍重要，但游戏业已不再高度季节性。TGA借此成为来年重磅公告的焦点，其商业价值在于预告首发而非颁奖本身。"
+          },
+          {
+            "title": "GTA 6重塑宣发节奏",
+            "text": "今年TGA是《GTA 6》发售后的首个大型活动，此前行业屏息等待，大量游戏为避其锋芒调整档期：部分提前至8、9月，部分推迟至2027年。宣发计划也相应避开《GTA》热度期。TGA因此成为积压公告的释放口，预告阵容异常密集。"
+          },
+          {
+            "title": "预告阵容凸显IP依赖",
+            "text": "本届TGA预告几乎囊括行业最值钱IP：巫师、生化奇兵、最终幻想、王国之心、生化危机、古墓丽影，以及指环王、DC、星战、辛普森等跨媒体IP。原创作品也多依赖创作者过往声誉，如BioWare老兵的新作《Exodus》被视为《质量效应》精神续作，Mike Brown的《Clutch》、Ken Levine的《Judas》、三上真司的《Project Sanguis》。整体策略明显偏向安全。"
+          },
+          {
+            "title": "缺乏惊喜与风险规避",
+            "text": "多数游戏虽品质可期，但无一出乎意料。最大惊喜是Lady Gaga现身《巫师4》预告，饰演吸血鬼贵族，但这仍属明星选角而非玩法创新。唯一被记起的经典IP是《小龙斯派罗》。这反映行业风险偏好低迷：AAA预算膨胀、服务型游戏梦碎，发行商退守遗产IP。硬件价格危机与现世代主机生命周期延长，进一步加剧不确定性。"
+          },
+          {
+            "title": "硬件停滞加剧保守心态",
+            "text": "若在另一时间线，本届TGA应是本世代主机最后一次大型展会，明年春季将公布次世代硬件。但现实是硬件领域停滞，现世代主机与PC预计将超期服役数年。这打乱了许多大作的开发计划，使未来几年商业预期充满变数。行业风险胃口已受重创，TGA展现的正是未来几年AAA的常态：熟悉感至上。"
+          }
+        ],
+        "takeaway": "国内厂商应警惕过度依赖IP复刻与安全牌：TGA显示全球AAA正退守遗产IP，创新让位于风险规避。建议在产品组合中保留一定比例的差异化原创，避免同质化竞争；发行节奏上可借势淡季窗口（如12月）发布重磅信息，但需评估曝光与长线运营的匹配度；同时关注硬件周期延长对开发规格与成本的影响，提前规划跨世代兼容策略。"
+      }
+    },
+    {
+      "id": 3,
+      "title": "游戏行业最爱折腾的工作室，为什么还能「越打越年轻」？",
+      "url": "https://news.qq.com/rain/a/20261212A0GH8500",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-12 14:49",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "光子18周年庆宣传：回顾《和平精英》日活创新高与AI队友数据，展示《归环》《命运扳机》等新品及绿洲启元、LAP、造化工坊等创作生态。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "光子",
+        "和平精英"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 14,
+      "title": "TGA上放出新播片，这款UE5二游踢出了公测前的临门一脚",
+      "url": "https://news.qq.com/rain/a/20261211A0G6YO00",
+      "source": "GameLook",
+      "pub_date": "2026-12-11 14:28",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《白银之城》TGA新PV公布并开启全平台预下载，12月14日全球公测。",
+      "tags": [
+        "新品定档"
+      ],
+      "keywords": [
+        "白银之城",
+        "乐元素"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 18,
+      "title": "买量成本飙升后，这些厂商靠小红书种草悄悄拿到大结果？",
+      "url": "https://news.qq.com/rain/a/20261211A0FVQI00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-11 13:19",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "小红书游戏种草案例宣传：《杖剑传说》《以闪亮之名》通过种草+用增双投协同提升转化与LTV。",
+      "tags": [
+        "市场分析"
+      ],
+      "keywords": [
+        "小红书",
+        "杖剑传说",
+        "以闪亮之名"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 25,
+      "title": "3500万预约、亮相TGA，年末压轴的二游大作把老外看麻了",
+      "url": "https://news.qq.com/rain/a/20261211A08L0S00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-11 03:30",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《白银之城》TGA播片官宣预下载，全网预约超3500万，12月14日全球公测。",
+      "tags": [
+        "新品定档"
+      ],
+      "keywords": [
+        "白银之城",
+        "乐元素"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [
+    {
+      "id": 8,
+      "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
+      "url": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-11 14:59",
+      "reason": "地区性行业资助计划，与中国市场及头部厂商无关。",
+      "by": "model"
+    },
+    {
+      "id": 19,
+      "title": "Acorn Computers co-founder Chris Curry passes away at 80",
+      "url": "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-11 13:08",
+      "reason": "讣告与纪念文章，与游戏产业关联弱。",
+      "by": "model"
+    }
+  ],
+  "source_stats": {
+    "游戏葡萄": {
+      "fetched": 5,
+      "selected": 3,
+      "ad": 2,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 2,
+      "selected": 1,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 4,
+      "selected": 3,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 7,
+      "selected": 5,
+      "ad": 1,
+      "merged": 1,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 7,
+      "selected": 4,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 2
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
