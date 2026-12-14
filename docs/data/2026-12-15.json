@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T18:01:46+00:00",
+  "model": "deepseek-flash",
+  "total": 17,
+  "modules": {
+    "rival": 0,
+    "industry": 9,
+    "product": 1,
+    "newgame": 1,
+    "company": 4,
+    "deep": 1,
+    "ad": 0,
+    "other": 1
+  },
+  "headlines": [
+    {
+      "id": 5,
+      "reason": "Cygames五款核心游戏因托管方NHN遭入侵停服多日，整体迁AWS，暴露出海云安全风险"
+    },
+    {
+      "id": 7,
+      "reason": "Playtika、Playrix、Moon Active等海外休闲大厂营收创纪录仍集体裁员，AI成主因"
+    },
+    {
+      "id": 8,
+      "reason": "《流放之路2》1.0转免费，全平台同时在线95.8万，Steam PCU 68.2万创刷宝ARPG纪录"
+    },
+    {
+      "id": 6,
+      "reason": "中信研报：短剧冲击限于传统休闲手游，游戏收入放缓主因产品周期，行业两端分化"
+    }
+  ],
+  "items": [
+    {
+      "id": 5,
+      "title": "二游大佬Cygames史诗级灾难：遭黑产猛攻，马娘等游戏急换云服务",
+      "url": "https://news.qq.com/rain/a/20261214A0HW0300",
+      "source": "GameLook",
+      "pub_date": "2026-12-14 15:34",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Cygames托管方NHN Techorus服务器12月6日遭未授权访问，导致《碧蓝幻想》《赛马娘》《公主连结》《神击的巴哈姆特》《偶像大师灰姑娘女孩星光舞台》五款核心游戏停服多日，部分使用数据泄露。Cygames于12月10日宣布将五款游戏整体迁往AWS，并公布恢复节点：《碧蓝幻想》12月21日、《赛马娘》12月23日、《公主连结》12月24日。事件暴露日韩本土云服务商在游戏级黑产攻击下的安全短板，也凸显出海厂商多云部署的必要性。",
+      "tags": [
+        "市场分析",
+        "出海"
+      ],
+      "keywords": [
+        "Cygames",
+        "NHN",
+        "AWS",
+        "赛马娘"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 6,
+      "title": "资本如何看短剧冲击游戏？中信：看衰传统休闲、看好大作和极致分发",
+      "url": "https://news.qq.com/rain/a/20261214A0HVZX00",
+      "source": "GameLook",
+      "pub_date": "2026-12-14 15:34",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "中信证券研报指出，短剧冲击主要落在传统休闲手游APP而非整体游戏行业：2026年10月短剧APP月活5.18亿、小程序5.74亿，但同期手游APP月人均时长仍同比增3.5%。国内游戏收入增速从Q1的13.4%放缓至Q3的5.1%，10月同比降4.3%，主因是产品周期而非短剧替代。行业走向「极致游戏体验」与「极致触达效率」两端分化，同质化产品压力最大；男频短剧崛起正蚕食男性用户碎片时间，是新的变量。",
+      "tags": [
+        "市场分析",
+        "小游戏"
+      ],
+      "keywords": [
+        "中信证券",
+        "短剧",
+        "小游戏"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 7,
+      "title": "AI攻破休闲游戏，多家休闲大厂大裁员！收入没崩强行“降本增效”",
+      "url": "https://news.qq.com/rain/a/20261214A0HVZS00",
+      "source": "GameLook",
+      "pub_date": "2026-12-14 15:34",
+      "also_seen_in": [
+        "GamesIndustry.biz"
+      ],
+      "module": "industry",
+      "summary": "2026年海外休闲手游大厂集体裁员：Playtika全年约900人、Playrix四年从4500人砍至目标700-900人、Moon Active全年365人、King此前裁约200人，且多发生在营收创纪录的当口。核心驱动是AI攻破关卡设计、素材迭代、买量投流等标准化环节，以及买量平台效率提升。与之对照，中国厂商仍在扩张：2026上半年微信抖音2680万条投放素材中AI素材占46%，腾讯12月10日新上8个买量岗位并组建15-30人AIGC视频产能中心。",
+      "tags": [
+        "裁员",
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Playtika",
+        "Playrix",
+        "Moon Active",
+        "腾讯"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 8,
+      "title": "95.8万人同时在线，腾讯游戏海外兵团创下“史诗级记录”！",
+      "url": "https://news.qq.com/rain/a/20261214A0HVZN00",
+      "source": "GameLook",
+      "pub_date": "2026-12-14 15:34",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "《流放之路2》12月11日推出1.0正式版并转免费，Steam同时在线峰值达68.2万，全平台同时在线达95.8万，创刷宝ARPG纪录，Steam PCU为中国厂商发行游戏第三（次于《黑神话：悟空》241万、《影之刃零》83.4万）。GGG为腾讯2018年收购的工作室，EA阶段15个月收入5.3亿新西兰元、利润1.92亿新西兰元。制作人目标Steam百万在线，玩家平均时长超200小时。",
+      "tags": [
+        "出海",
+        "市场分析"
+      ],
+      "keywords": [
+        "流放之路2",
+        "腾讯",
+        "GGG"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "游戏引擎GameMaker发公告对AI说不！坚持人类开发方式",
+      "url": "https://news.qq.com/rain/a/20261214A0HW0B00",
+      "source": "GameLook",
+      "pub_date": "2026-12-14 15:34",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "2D游戏引擎GameMaker宣布采纳与Godot相同的四项AI使用原则：禁止人际交流中使用AI生成文本、禁止AI Agent自动提交PR、禁止超过15行的AI生成代码、禁止AI生成的面向用户的图像音频。理由是开放源代码后需保证核心代码库稳定可维护，AI降低贡献门槛会导致代码质量参差。此前Godot因大量低质量AI代码提交导致审查不堪重负而一刀切。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "GameMaker",
+        "Godot"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 14,
+      "title": "国内大厂齐聚东京，折叠屏还能怎么玩？",
+      "url": "https://news.qq.com/rain/a/20261214A0FSFF00",
+      "source": "触乐",
+      "pub_date": "2026-12-14 11:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐参加苹果东京游戏展示，12家中日韩团队带来《Pokémon TCG Pocket》《怪物猎人：旅人》《明日方舟：终末地》《鸣潮》《绝区零》《inZOI》等作品，重点展示iPhone Duo折叠屏适配、触觉反馈、空间音频、光线追踪及跨设备协同。多数游戏仍处适配现有体验阶段，尚无折叠屏专属玩法设计；《鸣潮》透露将推iPhone联动内容。",
+      "tags": [
+        "硬件平台",
+        "展会活动"
+      ],
+      "keywords": [
+        "苹果",
+        "iPhone Duo",
+        "鸣潮",
+        "绝区零"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 15,
+      "title": "愿望单超200万，Steam准爆款未发售，近同名游戏抢先上线",
+      "url": "https://news.qq.com/rain/a/20261214A0FF9D00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-14 11:18",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Steam愿望单超200万的未发售游戏《Dear Passengers》（乌克兰FLEXUS开发）遭近同名游戏《Dear Passengers: Airline Chaos》抢先于12月10日发售，后者在名称、玩法、美术上高度相似，Steam 145篇评测好评率仅63%，美区定价4.99美元。FLEXUS此前曾表示预计会有类似产品出现但不担心被抢玩家。事件折射独立游戏提前公开积累愿望单的商业风险：百万级愿望单产品如何避免玩家误认成为新课题。",
+      "tags": [
+        "市场分析"
+      ],
+      "keywords": [
+        "Dear Passengers",
+        "Steam",
+        "FLEXUS"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 1,
+      "title": "New games showcase Discovery Games Week to take place in February 2027",
+      "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-14 17:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "因Valve取消2027年2月Steam Next Fest，Looking For Game的Lucy James、发现平台players.gg与The MIX联合发起Discovery Days Games Week，定于2027年2月22日举行，与Twitch、Discord、TikTok Live等合作，提供展示、试玩、愿望单与社区活动，3月1日在旧金山收官。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "Steam Next Fest",
+        "Discovery Days"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 17,
+      "title": "成为传奇过程中最难的部分",
+      "url": "https://news.qq.com/rain/a/20261214A0EOYI00",
+      "source": "触乐",
+      "pub_date": "2026-12-14 10:24",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐报道《三角洲行动》烽火世界杯11月27日在斯德哥尔摩国际会展中心开赛，赛事作为瑞典DreamHack游戏节的一部分举办。",
+      "tags": [
+        "电竞"
+      ],
+      "keywords": [
+        "三角洲行动",
+        "DreamHack"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 4,
+      "title": "《酒鬼女神的酒诡》一周Steam爆卖200万套！主题曲播放量3000万次",
+      "url": "https://news.qq.com/rain/a/20261214A0HW0800",
+      "source": "GameLook",
+      "pub_date": "2026-12-14 15:34",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "日本团队Alliance Arts与WHO YOU开发的《酒鬼女神的酒诡》上线不到一周Steam销量破200万套，四万条评论好评率95%，峰值在线12万，BGM播放量近3000万，售价15元。游戏将俄罗斯轮盘与酒精主题结合，开发阶段为防AI抄袭取消公开试玩改为封闭试玩，反而制造好奇。玩家反馈后期难度曲线偏软，但低价高质策略获认可。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "酒鬼女神的酒诡",
+        "Steam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "自己提前剧透8大主线？二次元赛道迎来了最会讲故事的选手",
+      "url": "https://news.qq.com/rain/a/20261214A0GAXX00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-14 12:42",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "乐元素二次元游戏《白银之城》12月14日全球同步上线，首日登免费榜榜首，宣布全球累计下载突破1100万。游戏去年首测曝光，从首测到公测不到一年且跳过大规模计费三测，体现乐元素二次元工业化能力。产品以19世纪复古幻想+侦探题材差异化切入，用童话原型（灰姑娘、小红帽等）解构叙事，公测前主动剧透8大主线方向；玩法含思维空间推演、洞察能力、4人队伍战斗及多结局推理支线，并规划多人模式「代号：贪渎之屋」。",
+      "tags": [
+        "新品定档",
+        "出海"
+      ],
+      "keywords": [
+        "白银之城",
+        "乐元素"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 11,
+      "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-14 14:59",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "AI驱动的3D游戏引擎Immens公布首支预告并宣布获得「游戏与科技合作伙伴」的初始投资，计划2027年开启抢先体验。团队由前Epic虚幻引擎首席布道师Sjoerd De Jong、Guerrilla联合创始人Arjan Brussee等组成，已具备核心引擎、渲染器与工具集，正招聘引擎开发者。",
+      "tags": [
+        "融资",
+        "技术AI"
+      ],
+      "keywords": [
+        "Immens",
+        "Epic Games"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
+      "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-14 13:01",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "英国电竞组织Fnatic通过pre-pack deal被前投资人Bootstrap Europe领衔的财团收购出管理程序，创始人Sam Mathews参与，原2020年Crowdcube众筹投资者权益受损。Anna Baumann接任CEO，Astralis联合创始人Jakob Lund Kristensen任CCO。",
+      "tags": [
+        "并购",
+        "人事变动",
+        "财报业绩"
+      ],
+      "keywords": [
+        "Fnatic",
+        "Bootstrap Europe"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 18,
+      "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+      "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-14 09:13",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Fenris Creations披露《EVE Online》与《EVE Vanguard》数据泄露：12月5日第三方访问登录服务，暴露邮箱、用户名、角色名，部分2019年6月前账号的全名与出生日期亦受影响，密码与支付信息未泄露。公司12月9日发现后已修复漏洞并通知冰岛数据保护机构。此前公司已宣布雷克雅未克裁员。",
+      "tags": [
+        "法律诉讼"
+      ],
+      "keywords": [
+        "EVE Online",
+        "Fenris Creations"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "死过一次，和巴菲特吃过饭，年收入过亿，他说「我们的游戏不需要好玩」",
+      "url": "https://news.qq.com/rain/a/20261214A07OYA00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-14 03:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "游戏葡萄专访美国独立游戏开发发行商Serenity Forge创始人杨正华。公司年营收800万-1500万美元，代表作《心跳文学部Plus！》销量超100万套、IP玩家规模3000万。杨正华强调「游戏不需要好玩但要有情绪冲击」，拒绝过预计2000万美元收入的项目；正推进自研新作《绯花绽放》并去年底在上海设中国分部，与Mecrew Games合作发行《节奏汪星》。",
+      "tags": [
+        "人物访谈",
+        "出海"
+      ],
+      "keywords": [
+        "Serenity Forge",
+        "心跳文学部",
+        "杨正华"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "What lessons should the games industry take from GTA 6? | Year in Review",
+      "url": "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-14 15:27",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "GamesIndustry.biz邀请多位行业领袖复盘《GTA6》的行业启示。核心观点：Arrowhead CEO认为最大启示是「迭代的力量」，核心循环必须足够有趣；Ampere分析师警告行业可能学错教训——成功不代表其他游戏要更大更贵，GTA6反而凸显消费注意力向少数成熟IP集中，其分析30款头部服务型游戏发现玩家月均时长三年降约15%；腾讯全球业务运营VP朱永怡强调IP的力量，认为这是AI难以轻易打破的壁垒，未来会更锚定IP投资；多位受访者强调耐心、游戏系统优先于画面、以及「为成年人写作」的价值。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "GTA6",
+        "Rockstar",
+        "腾讯"
+      ],
+      "importance": 4,
+      "detail": {
+        "points": [
+          {
+            "title": "GTA 6成功不可复制",
+            "text": "多位受访者指出，GTA 6的规模与资源投入使其对多数公司缺乏直接参考价值。Callum Underwood（Uwu Biz CEO）直言，能从中学习的公司“实际上不到三家”，除非你也拥有十亿美元预算、7年以上开发周期和多年磨合的团队，否则你已经是Rockstar了。Rhys Elliott（Alinea Analytics市场分析主管）也警告，不应从中得出“我们也要做十亿美元级GTA”的结论，GTA 6更像是AAA开放世界游戏的“天鹅之歌”而非未来模板。"
+          },
+          {
+            "title": "迭代与核心玩法至上",
+            "text": "Shams Jorjani（Arrowhead Game Studios CEO）认为最大启示是迭代的力量：从初代GTA到最新作，核心DNA始终保留，层层叠加。Chris van der Kuyl（4J Studios主席）强调，GTA 6的过人之处在于游戏系统与可重玩性——载具动态、战斗系统、NPC交互都具备可理解性和成长性，行业应“优先投资游戏系统而非其他一切”。Joel Bylos（Funcom首席创意官）则特别赞赏NPC对玩家的反应性，认为其沙盒元素协同达到了沉浸式模拟游戏的水平。"
+          },
+          {
+            "title": "营销聚焦主流破圈",
+            "text": "MJ Widomska（Yrs Truly创始人）分析，Rockstar清楚每个游戏创作者都会报道GTA，因此把资源集中在尚未证明的主流受众上：将迈阿密变成罪恶都市、在公交和建筑上投放主视觉、优先给记者提前体验并确保评测及时发布，制造大量FOMO。Joost van Dreunen（Aldora CEO）指出，Netflix扩展展示、整支足球队装扮、世界级音乐人原声带等动作，显示Take-Two正从服务相对小众转向触达主流。Bibbi Wikman补充，游戏让玩家在扮演罪犯时仍在意选择后果，这种张力制造了连非玩家也参与的讨论。"
+          },
+          {
+            "title": "IP与玩家关系长期价值",
+            "text": "Yong-yi Zhu（腾讯游戏全球副总裁）认为最大启示是IP的力量：在 gameplay 公布前数百万人已兴奋，这来自数十年品牌投资，且“AI不易打破”，未来会更多锚定IP。Fiona Sperry（When Tides Turn工作室负责人）分享一位55岁朋友通宵玩GTA 6的案例，指出Rockstar与玩家建立的关系能把流失玩家拉回，行业在获客成本高企时应重视这种持久关系。Louise Wooldridge（Ampere Analysis）补充，GTA 5近一年近三分之二主机玩家只玩了1-3个月，说明忠诚不等于高频，不应低估间歇性玩家。"
+          },
+          {
+            "title": "耐心与成人化写作",
+            "text": "Valerie Norton（Sandbox Strategies总裁）引用Rockstar获奖感言“耐心是一切”，指出GTA 6开发超8年，但独立游戏如《Mouthwashing》《Blue Prince》同样靠耐心打磨出持久影响。Rhys Elliott强调，GTA 6证明大预算AAA厂商“能延期就延期”，与《赛博朋克2077》首发形成对照；同时应“为成年人写作”，Jason与Lucia的关系是Rockstar最成熟、最人性化的写作，而好写作不需要十亿美元预算（参见《Expedition 33》）。Audrey Leprince（The Game Bakers联合创始人）则提醒，行业仍需为走不同路径的独立团队保留空间。"
+          },
+          {
+            "title": "警惕错误解读与行业集中",
+            "text": "Louise Wooldridge警告行业可能吸取错误教训：GTA 6成功不意味着其他游戏需要更大、更贵或定价更高，也不代表玩家对价格普遍不敏感。她指出，GTA 6的空前成功未必反映行业健康，反而凸显注意力和支出向少数成熟IP集中；Ampere分析30款头部实时服务游戏发现，过去三年玩家月均游玩时长下降约15%，竞争加剧下参与度在减弱。Alexandre Amancio（Studio Ellipsis负责人）则感叹GTA 6可能是当前开放世界制作方式的巅峰与绝唱，行业应重新审视曾被斥为“制作上疯狂”的想法。"
+          }
+        ],
+        "takeaway": "对国内公司而言，GTA 6不可作为预算或规模标杆，但可借鉴三点：一是把核心循环与系统可重玩性置于美术堆料之前；二是营销上明确“谁自然会来、谁需要说服”，把资源投向破圈而非重复触达核心用户；三是重视IP长期经营与间歇性玩家的关系价值，并在能力范围内坚持耐心打磨与成人化叙事。同时警惕将单品成功误读为行业回暖，注意头部集中与时长下滑的结构性压力。"
+      }
+    },
+    {
+      "id": 16,
+      "title": "第十一届金陀螺奖专家评审团重磅亮相，权威阵容护航行业评选",
+      "url": "https://news.qq.com/rain/a/20261214A0FF9900",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-14 11:18",
+      "also_seen_in": [],
+      "module": "other",
+      "summary": "第十一届金陀螺奖公布专家评审团，参评项目超300个，12月14日至21日进入专家评审阶段。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "金陀螺奖",
+        "游戏陀螺"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 6,
+      "selected": 5,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 7,
+      "selected": 6,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
