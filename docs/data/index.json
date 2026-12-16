@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-14T18:01:54+00:00",
+  "updated": "2026-12-16T00:51:51+00:00",
   "days": [
+    {
+      "date": "2026-12-16",
+      "total": 19,
+      "modules": {
+        "rival": 0,
+        "industry": 9,
+        "product": 1,
+        "newgame": 1,
+        "company": 6,
+        "deep": 0,
+        "ad": 2,
+        "other": 0
+      },
+      "headlines": [
+        "二游《白银之城》开门红！日韩台畅销榜TOP10，PS主机日韩23国TOP10",
+        "传奇IP易主！中资收购娱美德后改组董事会：朱晓旭等中籍人士提名董事",
+        "腾讯互娱发行线调整：多位游戏负责人换岗",
+        "D2C收入占比超50%！第三方支付开放后，海外手游收入结构迎大变化",
+        "Games are worth fighting for. Let's figure out the path forward | Year in Review"
+      ]
+    },
     {
       "date": "2026-12-15",
       "total": 17,
