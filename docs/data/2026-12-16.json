@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:51:49+00:00",
+  "model": "deepseek-flash",
+  "total": 19,
+  "modules": {
+    "rival": 0,
+    "industry": 9,
+    "product": 1,
+    "newgame": 1,
+    "company": 6,
+    "deep": 0,
+    "ad": 2,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 7,
+      "reason": "《白银之城》首日下载1100万，日韩iOS第2/第4、PS日韩第2，PC收入占比超70%，是年末二游最强首发之一。"
+    },
+    {
+      "id": 6,
+      "reason": "中资NeoPulse以约40.5亿元受让娱美德39.33%股份，12月30日股东大会改组董事会，传奇IP控制权将转入中资。"
+    },
+    {
+      "id": 18,
+      "reason": "腾讯IEG国内发行线大调整：V3更名A3聚焦射击主机、撤销V7、K3专攻DNF IP长线运营，多位负责人换岗。"
+    },
+    {
+      "id": 11,
+      "reason": "海外手游D2C收入占比普遍升至40%-58%，Playtika达40.8%但环比连降，谷歌苹果开始对外链收费反制。"
+    },
+    {
+      "id": 13,
+      "reason": "2026年游戏业裁员约1.37万人为历史第二高，五年累计近5.8万，北美就业降15%、半数以上岗位转向亚洲。"
+    }
+  ],
+  "items": [
+    {
+      "id": 11,
+      "title": "D2C收入占比超50%！第三方支付开放后，海外手游收入结构迎大变化",
+      "url": "https://news.qq.com/rain/a/20261215A0F34L00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-15 13:31",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "基于海外上市手游公司2025年Q2至2026年Q3六个季度公开数据，D2C（官网/网页商店直充）占比普遍上升：Playtika从25.3%升至40.8%，提前完成40%目标，但2026年Q2、Q3连续环比下降，显示先行者触及阶段性天花板；MTG旗下中核部门Playamp达55%，Stillfront 47%反超应用商店42%，DoubleDown 58%，Huuuge 45.4%，SciPlay从18%升至31%。Appcharge估算全球手游D2C市场规模已达170亿美元，Sensor Tower称《Monopoly Go!》约三分之一收入来自网页商店。做法上，厂商从第三方D2C服务商（抽成5%-15%）转向自研支付基建（Playtika称综合费率仅3%-4%），以5%-10%返利导流，并集中资源于高复购中重",
+      "tags": [
+        "市场分析",
+        "出海"
+      ],
+      "keywords": [
+        "Playtika",
+        "D2C",
+        "Stillfront",
+        "Google Play"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 13,
+      "title": "Games are worth fighting for. Let's figure out the path forward | Year in Review",
+      "url": "https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-15 12:02",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "ASGC创始人Amir Satvat年度回顾：截至2026年12月7日，其裁员追踪器记录215起事件、12809人裁员，全年预计约13709人，为游戏业历史第二高；2022-2026年累计近5.8万人失业。2022年以来追踪到209家工作室关闭（2017-2021年仅54家），平均每家58人、存续11年。",
+      "tags": [
+        "裁员",
+        "市场分析"
+      ],
+      "keywords": [
+        "ASGC",
+        "Newzoo",
+        "Steam"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "韩国认真帮扶游戏公司：中小公司可享开发费10%税收抵免",
+      "url": "https://news.qq.com/rain/a/20261216A0012I00",
+      "source": "GameLook",
+      "pub_date": "2026-12-15 16:02",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "韩国国会12月2日通过《税收特例限制法》修订案，允许中小游戏企业将制作成本的10%用于抵免企业所得税或经营所得税，2027年1月1日生效，游戏正式与影像内容、网络漫画同列为可享制作费抵扣的文化内容品类，但比例低于后两者的15%。抵扣限于游戏首次面向用户的纳税年度，长线运营的版本更新与维护成本不在范围内，2026年及之前费用不可抵扣；企业超出中小企业标准后仍可享5年优惠，已上市则延长至7年。韩国游戏产业协会称人力成本约占制作成本62%，并指出英法加等国抵扣比例普遍在25%-30%以上，计划2027年游说将运营成本纳入抵扣并扩大覆盖对象。文章同时对比中国：无游戏制作成本专项抵免，但高新技术企业15%税率、重点软件企业两免三减半、研发费用100%加计扣除，以及上海「游戏沪十条」、广州「游戏电竞十八条」（单企业每年最高",
+      "tags": [
+        "政策监管"
+      ],
+      "keywords": [
+        "韩国游戏产业协会",
+        "税收抵免"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 3,
+      "title": "Google高管：手游45岁以上玩家占收入贡献过半，但营销预算却不足10%",
+      "url": "https://news.qq.com/rain/a/20261216A0012E00",
+      "source": "GameLook",
+      "pub_date": "2026-12-15 16:02",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Google EMEA应用与游戏合作负责人Tobias Knoke援引Google与GWI在美国、德国、日本的研究称，45岁以上玩家占成年手游玩家的57%、贡献57%的玩家消费支出，掌握美国家庭财富的77%，但面向该群体的营销预算不足10%、为其设计的游戏仅7%。该群体37%一次只玩一款游戏（年轻玩家21%），80%不会因商业化设计弃游，但21%会因浪费时间离开（年轻玩家三倍）；购买超值礼包、加速道具的概率是外观道具的2.5倍；仅6%通过创作者发现游戏，66%安装前会查游戏、46%读评论、30%读营销邮件；62%表示有激励广告时更享受游戏。文章同时提出质疑：财富多沉淀在房产与养老金而非可支配收入，且调查无法区分年龄效应与世代效应，建议按行为而非世代细分用户。",
+      "tags": [
+        "市场分析",
+        "榜单数据"
+      ],
+      "keywords": [
+        "Google",
+        "手游",
+        "用户研究"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "腾讯又多一个AI神器，《吐司》想让普通玩家“一句话造游戏”！",
+      "url": "https://news.qq.com/rain/a/20261216A0012200",
+      "source": "GameLook",
+      "pub_date": "2026-12-15 16:02",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "腾讯应用宝孵化的AI创作工具《吐司》12月初上架微软应用商店Windows客户端，此前11月底已上线网页版，应用宝同步开设「吐司创意应用」专区。产品5月15日安卓首发、7月补齐iOS，主打自然语言生成原生安卓APK，官方称平台已积累30000+用户作品，11月起重心明显向小游戏倾斜并举办小游戏挑战赛。商业化上C端几乎免费，收入主要来自向创作者收取的吐司券与开发者权益包（899元/180天、7999元/365天）。文章指出其困境：国内App备案、版号、小游戏备案等合规门槛高，作品多留在站内「灵感广场」运行；对比《蛋仔派对》蛋仔工坊5000万创作者、绿洲启元3300万日活及创作者分成案例，认为独立2C工具难成「AI造游戏」终局，最终或回到头部UGC平台闭环。",
+      "tags": [
+        "技术AI",
+        "小游戏"
+      ],
+      "keywords": [
+        "腾讯",
+        "吐司",
+        "应用宝"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
+      "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-15 14:07",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Roblox原生工作室Gamefam年度报告称，2026年Roblox日活达1.38亿，三年增长102%；亚太占DAU 30.4%、其他地区29%、欧洲23.2%、美加17.4%；13-17岁玩家超三分之一，34%低于13岁，29%超18岁，男女比60:40；用户日均游玩超2.7小时。",
+      "tags": [
+        "榜单数据",
+        "市场分析"
+      ],
+      "keywords": [
+        "Roblox",
+        "Gamefam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "米哈游鹰角库洛齐聚东京，为了让手游更像「手游」？",
+      "url": "https://news.qq.com/rain/a/20261215A0F5YU00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-15 13:37",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "12月10日Apple Gaming Showcase在东京举行，米哈游《绝区零》、库洛《鸣潮》4.0、鹰角《明日方舟：终末地》及腾讯《怪物猎人：旅人》《粒粒的小人国》、爪印《伊莫》等参展，12款作品中一半来自中国团队。报道聚焦移动设备本身带来的体验增量：《终末地》借Metal在帝江号、Boss战等场景实现移动端实时光追；《鸣潮》4.0在iPhone 18 Pro系列可开120帧；《绝区零》用Core Haptics做战斗、剧情、抽卡差异化震动；《怪物猎人：旅人》10月29日海外上线，不到一周登顶日本iOS畅销榜、半月后仍居Top5，提供启程/经典两套操作与部位锁定；折叠屏iPhone Duo上《绝区零》可竖屏游玩、《伊莫》可分屏对照攻略。",
+      "tags": [
+        "硬件平台",
+        "展会活动"
+      ],
+      "keywords": [
+        "苹果",
+        "绝区零",
+        "鸣潮",
+        "怪物猎人：旅人"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "Roblox implements pre-roll ads in free-to-play games for small number of mobile users",
+      "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-15 08:46",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Roblox开始在免费游戏中向少量移动端用户投放前贴片广告，广告在游戏加载时出现、5秒后可跳过，需通过Roblox的审核、社区标准、广告标准与年龄适配规范。Roblox Plus订阅用户与付费访问游戏不展示；开发者仍按Robux获得70%分成。开发者无法退出免费游戏中的前贴片广告；",
+      "tags": [
+        "市场分析",
+        "硬件平台"
+      ],
+      "keywords": [
+        "Roblox",
+        "广告"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+      "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-14 18:13",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "任天堂为eShop新增内容准则，自2027年1月6日起适用于平台全部内容，针对低质量、误导性与山寨游戏。禁止因缺乏品控导致「大量素材重复」、功能过少无法提供有意义玩法体验的作品；",
+      "tags": [
+        "政策监管",
+        "硬件平台"
+      ],
+      "keywords": [
+        "任天堂",
+        "eShop"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "二游《白银之城》开门红！日韩台畅销榜TOP10，PS主机日韩23国TOP10",
+      "url": "https://news.qq.com/rain/a/20261216A0011N00",
+      "source": "GameLook",
+      "pub_date": "2026-12-15 16:02",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "乐元素《白银之城》12月14日全球公测，首日全球下载破1100万，国区iOS畅销榜TOP20，日本iOS第4、韩国第2、台湾第4、香港第10；PS日韩畅销榜第2（仅次于《GTA6》），进入23个国家和地区PS畅销榜前十，PC端收入占比超70%。公测前全球预约超3500万。玩家好评集中在UE5画面、美术与剧情演出，槽点为频繁加载、类魂战斗手感争议、福利与移动端优化。项目组正编约600人、含外包近千人，是乐元素投资最大的项目。",
+      "tags": [
+        "出海",
+        "市场分析"
+      ],
+      "keywords": [
+        "白银之城",
+        "乐元素"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 14,
+      "title": "预下载登顶免费榜，四年之后，异人之下游戏“卷土重来”",
+      "url": "https://news.qq.com/rain/a/20261215A0E5IR00",
+      "source": "触乐",
+      "pub_date": "2026-12-15 11:59",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "《异人之下》游戏12月12日预下载一度登顶iOS免费榜，预约量达6000万，距12月17日正式上线还有5天。主策划FOX称当前阶段「像是已经交卷，在等待玩家打分」，只剩角色平衡性等收尾调整。游戏2022年12月9日首曝，从立项到上线约四年，玩家讨论从首曝PV的李小龙「水的哲学」、PVP玩法兴奋转向对打磨时间过长的担忧。",
+      "tags": [
+        "新品定档"
+      ],
+      "keywords": [
+        "异人之下",
+        "腾讯"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "传奇IP易主！中资收购娱美德后改组董事会：朱晓旭等中籍人士提名董事",
+      "url": "https://news.qq.com/rain/a/20261216A0011V00",
+      "source": "GameLook",
+      "pub_date": "2026-12-15 16:02",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "娱美德12月15日公告，将于12月30日召开临时股东大会，审议选举4名内部董事、2名独立董事及修改章程（取消董事不超过7人的上限）。6名候选人均为新面孔，包括收购实体NeoPulse实控人Mok Pui Ming、前恺英CBO朱晓旭、前龙图韩国商务总监Jin Dingjun等，选任以股份交割为生效条件。中资NeoPulse拟以9200亿韩元（约40.5亿元人民币）受让朴宽浩39.33%股份，交割后合计持股40.25%，整体估值约2.34万亿韩元（约103亿元），尾款8280亿韩元须于12月30日支付。恺英网络此前通过增资间接持有娱美德约19.72%权益。中国ODI审查已通过，韩国公平交易委员会反垄断审查结果未披露，为交割关键变量。",
+      "tags": [
+        "并购",
+        "人事变动"
+      ],
+      "keywords": [
+        "娱美德",
+        "NeoPulse",
+        "恺英网络",
+        "传奇IP"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 18,
+      "title": "腾讯互娱发行线调整：多位游戏负责人换岗",
+      "url": "https://news.qq.com/rain/a/20261215A09MX400",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-15 06:05",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "腾讯互动娱乐12月15日内部发文，公布国内发行线组织架构优化与干部任免，相关干部继续向高级副总裁马晓轶汇报。原发行线负责人杨明兼任K3合作部总经理、修仙产品中心总经理，不再兼音舞产品部总经理；李洁露出任音舞产品部负责人；丰盛调任A3产品部助理总经理；裘雪颖兼任J合作中心助理总经理；徐玉辉不再兼任V7产品部、J合作中心助理总经理。部门层面：V3产品部更名A3产品部，聚焦射击、主机等高潜赛道；撤销V7产品部，修仙产品中心划归发行线直管，其余并入V6产品部；K3合作部重新定位为DNF IP系列战略合作与长线运营；V6产品部布局国潮、沙盒、MMO、融合类赛道并探索AI创新发行模式。",
+      "tags": [
+        "人事变动"
+      ],
+      "keywords": [
+        "腾讯",
+        "腾讯互娱",
+        "DNF"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 1,
+      "title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
+      "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-15 17:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "育碧任命Roger Collum为Creative House 4总经理，完成今年1月宣布的Creative House重组领导层搭建。Collum此前任Creative Assembly《全面战争》副总裁，曾在DICE与Epic任职；",
+      "tags": [
+        "人事变动",
+        "并购"
+      ],
+      "keywords": [
+        "育碧",
+        "腾讯",
+        "Vantage Studios"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "拳头参投工作室Stratosphere破产！四款游戏连续失败、无力回天",
+      "url": "https://news.qq.com/rain/a/20261216A0012800",
+      "source": "GameLook",
+      "pub_date": "2026-12-15 16:02",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "曾获拳头参投的柏林工作室Stratosphere Games申请破产，夏洛滕堡地方法院12月9日任命临时破产管理人，公告12月10日登记。公司2015年成立，核心成员来自Splash Damage、Wargaming、育碧、Nexon等，巅峰约70人；2022年8月获Riot Games、1Up Ventures、Skycatcher等逾300万欧元融资及德国游戏基金支持。四款产品均未跑通：《家园：移动版》2024年7月停服；《时代黎明》Steam好评率约54%、在线峰值约100人；《The Desolation》至今未正式上线；《The Kingdom》为区域性小众项目。",
+      "tags": [
+        "裁员",
+        "关服停运"
+      ],
+      "keywords": [
+        "Stratosphere Games",
+        "拳头",
+        "家园：移动版"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 15,
+      "title": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
+      "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-15 10:52",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《Power Rangers: Battle for the Grid》《ChronoBlade》开发商nWay宣布关闭，结束15年运营，CEO Steve Kuroki在LinkedIn公布，同时将停止两款Power Rangers游戏的在线服务。",
+      "tags": [
+        "裁员",
+        "关服停运"
+      ],
+      "keywords": [
+        "nWay",
+        "Animoca Brands",
+        "Power Rangers"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 17,
+      "title": "腾讯投了前《梦幻西游》主策，要做一款2D卡牌对战游戏？",
+      "url": "https://news.qq.com/rain/a/20261215A0B3PU00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-15 08:09",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "前《梦幻西游》端游主策戴彦祺创办的肥啾科技获腾讯、莉莉丝投资，分别持股6%和4%；游戏新知9月已报道莉莉丝与另一资方入股，腾讯为工商信息更新后浮出。股东夏雨晗（前沐瞳&字节游戏战略负责人）间接持股0.07%，据游戏新知所知属个人投资，与Pilot Ventures无关。公司介绍称要「创造一个能自行演化的虚拟世界」，招聘JD显示或在研一款Unity开发的奇幻题材2D卡牌策略对战游戏，并提及探索AI在游戏开发中的应用。",
+      "tags": [
+        "融资"
+      ],
+      "keywords": [
+        "肥啾科技",
+        "腾讯",
+        "莉莉丝",
+        "戴彦祺"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "开服被说爆死，次年3天破亿，第三年搬进新大楼，CEO：很难想象",
+      "url": "https://news.qq.com/rain/a/20261215A0F5YL00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-15 13:37",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "散爆CEO羽中三周年专访：复盘《追放》起死回生、21天版本节奏与三模块玩法规划。",
+      "tags": [
+        "人物访谈"
+      ],
+      "keywords": [
+        "少女前线2：追放",
+        "散爆",
+        "羽中"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 12,
+      "title": "杀疯了！首日位列日韩畅销榜头部，乐元素出海再爆一款",
+      "url": "https://news.qq.com/rain/a/20261215A0F34D00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-15 13:31",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《白银之城》公测首日韩iOS第2、日第4，全球线下宣发覆盖多国地标。",
+      "tags": [
+        "出海"
+      ],
+      "keywords": [
+        "白银之城",
+        "乐元素"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 2,
+      "selected": 1,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 3,
+      "selected": 2,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
