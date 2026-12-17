@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T00:51:23+00:00",
+  "model": "deepseek-flash",
+  "total": 19,
+  "modules": {
+    "rival": 0,
+    "industry": 8,
+    "product": 6,
+    "newgame": 0,
+    "company": 4,
+    "deep": 0,
+    "ad": 1,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 5,
+      "reason": "PIF将EA并入Savvy Entertainment，Wilson兼任集团CEO，550亿美元收购后整合落地。"
+    },
+    {
+      "id": 11,
+      "reason": "腾讯IEG发行线再调整：撤销V7、A3聚焦射击主机、V6新增AI发行职责。"
+    },
+    {
+      "id": 7,
+      "reason": "比特币暴跌，gumi半年亏138亿日元、博雅互动账面净亏近10亿元，均被迫回归游戏主业。"
+    },
+    {
+      "id": 1,
+      "reason": "欧盟首次将游戏纳入国家援助豁免，但2500万美元上限远低于影视的9400万。"
+    },
+    {
+      "id": 9,
+      "reason": "二合手游前11月收入27亿美元同比增81%，柠檬微趣占51.7%、点点互动升至12.9%。"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
+      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 20:48",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "欧盟委员会通过新国家援助规则，首次将游戏明确纳入《通用集体豁免条例》（GBER），自2027年1月1日起成员国可资助游戏的前期制作、制作与发行而无需事先通报。但EGDF表示“深感失望”：游戏文化支持计划上限为每年每计划2500万美元（2200万欧元），远低于影视的9400万美元（8250万欧元），制作补贴仍限50%。",
+      "tags": [
+        "政策监管"
+      ],
+      "keywords": [
+        "欧盟",
+        "EGDF",
+        "GBER",
+        "国家援助"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 9,
+      "title": "资深分析师：二合休闲大盘同比暴增81%，200亿元大盘靠什么赢？",
+      "url": "https://news.qq.com/rain/a/20261216A0GAWG00",
+      "source": "GameLook",
+      "pub_date": "2026-12-16 14:43",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Gradient Universe创始人Oxana Fomina分析：2026年前11个月二合休闲手游收入27亿美元（约181亿元人民币），同比增长81%，较2024年同期增长3.5倍。柠檬微趣占二合收入51.7%，点点互动份额两年从0.4%升至12.9%，Moon Active与Metacore合计从44%降至12%；柠檬微趣、点点互动、Happibits三家合计份额从40%升至71%。《Gossip Harbor》11个月收入10.9亿美元，份额从22%升至41%。前20门槛从2024年200-300万美元升至约900万美元。增长型游戏DAU翻倍以上、ARPU增26%，下滑型DAU降27%、ARPU降14%。",
+      "tags": [
+        "榜单数据",
+        "市场分析",
+        "出海"
+      ],
+      "keywords": [
+        "二合",
+        "柠檬微趣",
+        "点点互动",
+        "Gossip Harbor"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 17,
+      "title": "Loot Box State of Play 2026: From mere disclosures to far stricter restrictions | Year in Review",
+      "url": "https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 10:57",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "研究者Leon Y. Xiao年度开箱（loot box）监管综述：全球正从概率披露转向更严格限制。奥地利最高法院裁定FIFA开箱不构成非法赌博；比利时玩家诉苹果案和解，CJEU未作澄清；纽约总检察长起诉Valve涉非法赌博，玩家在华盛顿发起集体诉讼；",
+      "tags": [
+        "政策监管",
+        "法律诉讼"
+      ],
+      "keywords": [
+        "开箱",
+        "Valve",
+        "欧盟",
+        "PEGI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+      "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 19:28",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Epic Games首席创意官Daniel Vogel称《GTA 6》的功能“没有一项是AI够不到的”，认为按当前指数曲线，世界规模、内容、交互与系统等机械性构建将变得“直接且快速”，只需留出时间打磨乐趣。Epic CEO Tim Sweeney附和称争论不是“会不会”而是“几周还是几个月”。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "Epic Games",
+        "GTA 6",
+        "AI",
+        "Tim Sweeney"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards",
+      "url": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 14:40",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GameDiscoverCo数据显示，2026年TGA对既有IP的带动最强：《巫师4》故事预告（含Lady Gaga惊喜亮相）使Steam愿望单增加145万，BioShock重制版增81.6万、星球大战KOTOR增68.1万。YouTube独立预告播放量《巫师4》以999万居首，《指环王：莱戈拉斯》546万。",
+      "tags": [
+        "榜单数据",
+        "展会活动"
+      ],
+      "keywords": [
+        "TGA",
+        "巫师4",
+        "GameDiscoverCo",
+        "Steam愿望单"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 14,
+      "title": "What would you get rid of in 2027 to make the games industry a better place? | Year in Review",
+      "url": "https://www.gamesindustry.biz/what-would-you-get-rid-of-in-2027-to-make-the-games-industry-a-better-place-year-in-review",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 12:58",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GamesIndustry.biz年度回顾邀请多位从业者谈2027年最想从行业里扔掉什么：多位受访者指向“不可持续的增长执念”与股东压力（Adam Orth、Donna Orlowski、Rami Ismail），认为每款游戏都要爆款、每个工作室都要扩张的预期催生了臃肿预算与裁员；",
+      "tags": [
+        "市场分析",
+        "人物访谈"
+      ],
+      "keywords": [
+        "游戏行业",
+        "增长",
+        "AI",
+        "裁员"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "Saros star Rahul Kohli says harassment of minorities and women may stop him taking more game roles",
+      "url": "https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 17:17",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "《Saros》主演Rahul Kohli表示，游戏社区对少数族裔和女性创作者的敌意可能让他不再接游戏角色。他称游戏社区“太多战场”，新作一公布玩家就“刀已出鞘”，少数族裔或女性则“电锯都拿出来了”，被迫为自己的存在辩护。",
+      "tags": [
+        "人物访谈"
+      ],
+      "keywords": [
+        "Rahul Kohli",
+        "Saros",
+        "Housemarque"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 20,
+      "title": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
+      "url": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 09:17",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "纽约游戏大奖2027提名公布：《GTA 6》获6个类别共8项提名，包括年度游戏、最佳编剧、最佳世界、最佳音乐及男女主角、配角。任天堂以7个类别12项提名成为提名最多的发行商，覆盖11款游戏。Control Resonant、Resident Evil Requiem、Big Walk、Mewgenics各获3项提名。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "纽约游戏大奖",
+        "GTA 6",
+        "任天堂"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 6,
+      "title": "Roblox“疯狂三板斧”！游戏加片头广告，引进拳头大作、AI做游戏大乱斗",
+      "url": "https://news.qq.com/rain/a/20261216A0GAX100",
+      "source": "GameLook",
+      "pub_date": "2026-12-16 14:43",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "Roblox 2026年回顾显示日活超1.3亿、累计使用时长超900亿小时，但盈利能力承压，近期推出“三板斧”：12月15日起面向少量移动端用户测试5秒可跳过的片头广告，付费游戏与Roblox Plus会员免广告，开发者获70% Robux分成；12月9日引入拳头定制的《英雄联盟：主堡大乱斗》与《云顶之弈：锅铲大对决》；AI创作工具Build 12月8日在美国分批开放，测试期超130万玩家、发布超30万款游戏，计划2027年推向全球。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Roblox",
+        "拳头",
+        "Build",
+        "广告变现"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 8,
+      "title": "蔡浩宇首款AI游戏《星之低语》停服，但米哈游的AI探索并未停下",
+      "url": "https://news.qq.com/rain/a/20261216A0GAWL00",
+      "source": "GameLook",
+      "pub_date": "2026-12-16 14:43",
+      "also_seen_in": [
+        "游戏葡萄"
+      ],
+      "module": "product",
+      "summary": "蔡浩宇创立的Anuttacon宣布AI互动叙事游戏《Whispers from the Star》（《星之低语》）因“公司政策调整”于12月24日零点永久停服，并开放全额退款（需邮件提交购买凭证）。该作2025年8月14日上线Steam，运营约16个月，Steam近1700条评测好评率80%。此前AnuNeko（运营8个月）与米哈游《BSide: Olivia Lin》（不足30天）均已停运，LPM 1.0模型据称5月被叫停。米哈游本体则宣布未来三年最多投入1000亿元深耕AI。",
+      "tags": [
+        "关服停运",
+        "技术AI"
+      ],
+      "keywords": [
+        "Anuttacon",
+        "蔡浩宇",
+        "星之低语",
+        "米哈游"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "二麻这么猛的么？“虚拟主播”打麻将新游，闯入日本畅销榜TOP20",
+      "url": "https://news.qq.com/rain/a/20261216A0GAWC00",
+      "source": "GameLook",
+      "pub_date": "2026-12-16 14:43",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "Hololive母公司COVER与Aiming合作的《Hololive 麻将》11月25日上线后冲进日本iOS畅销榜前20，收录37位Vtuber，采用卡池付费与好感度、个人剧情等二游化设计。此前COVER与QualiArts合作的《Hololive Dreams》上线首日登日本iOS畅销榜第2、流水稳定破亿。GameLook认为这验证了虚拟主播与二游在情感链接上的共通性，对腾讯《虚环》构成利好，但《虚环》依赖外部及个人势主播，角色不可控性与国内V圈社区风险更高。",
+      "tags": [
+        "市场分析"
+      ],
+      "keywords": [
+        "Hololive",
+        "虚环",
+        "腾讯",
+        "Vtuber"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "大作井喷的年末都在等新神，但C位怎么还是《原神》？",
+      "url": "https://news.qq.com/rain/a/20261216A0GAW300",
+      "source": "GameLook",
+      "pub_date": "2026-12-16 14:43",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《原神》7.3版本上线，至冬女皇入池、提瓦特篇章迎来终章，天理登场，游戏登顶国区iOS畅销总榜、日本畅销榜第2、香港第1，“原神女皇牺牲”冲上微博热搜。GameLook认为其六年长线运营的壁垒在于持续迭代的产品力（十二三个版本并行开发）、统一设定带来的叙事连续性（7.3伏笔可回溯至2020年开服PV），以及老角色资产持续被调用；下一步重心将从产品长青转向IP生态化运营。",
+      "tags": [
+        "版本更新",
+        "产品复盘"
+      ],
+      "keywords": [
+        "原神",
+        "米哈游",
+        "7.3版本"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 18,
+      "title": "上线当日同时在线暴增23万，一个免费DLC把玩家带回《丝之歌》",
+      "url": "https://news.qq.com/rain/a/20261216A0DSUD00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-16 10:46",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《空洞骑士：丝之歌》首个免费DLC「悲恸之海」12月11日上线，SteamDB数据显示当日同时在线峰值从2万飙升至25万，上线3天新增4710条好评、188条差评，好评率约96%。DLC体量约6小时（本体约75小时），采用统一的阴郁海洋美术主题与偏线性的坐船关卡结构，并加入钓鱼小游戏（36种鱼解锁新钓饵触发隐藏Boss、60种鱼解锁成就）。游戏本体2025年底销量已超700万，Team Cherry团队11月新增技术总监Huy Le至4人。",
+      "tags": [
+        "版本更新",
+        "榜单数据"
+      ],
+      "keywords": [
+        "丝之歌",
+        "Team Cherry",
+        "悲恸之海"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 19,
+      "title": "“少女前线”的下半场攻势，羽中谈危机、玩家与心中的追放",
+      "url": "https://news.qq.com/rain/a/20261216A0DEC200",
+      "source": "触乐",
+      "pub_date": "2026-12-16 10:14",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "触乐三访散爆，与CEO兼制作人羽中谈《少女前线2：追放》开服信任危机后的修复与下半场。羽中坦承当年“像是被击溃了”，2024年8月“远日点”版本与一周年版本分别将iOS畅销榜推至第41、37名；如今以每月一期的《北兰岛避难所广播》（已37期）与幕后访谈建立沟通机制，10月上线搜打撤模式“危区探遗”。散爆今年5月公布《少女前线：蓝蝶契约》与《逆向坍塌F》（暂定2028年）两款TPS新作，明确向射击赛道倾斜。",
+      "tags": [
+        "人物访谈",
+        "产品复盘"
+      ],
+      "keywords": [
+        "散爆",
+        "少女前线2",
+        "羽中",
+        "逆向坍塌F"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "Electronic Arts to become part of Savvy Entertainment",
+      "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 16:05",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "沙特PIF宣布将EA并入新更名的Savvy Entertainment（原Savvy Games Group），与Scopely、ESL FaceIt同属一个组合。EA CEO Andrew Wilson兼任Savvy Entertainment CEO，EA CFO Stuart Canfield兼任集团CFO。",
+      "tags": [
+        "并购",
+        "人事变动"
+      ],
+      "keywords": [
+        "EA",
+        "Savvy",
+        "PIF",
+        "Scopely"
+      ],
+      "importance": 5
+    },
+    {
+      "id": 7,
+      "title": "中日游戏公司陷“比特币暴跌泥潭”！博雅巨亏近10亿，Gumi亏5亿哭着回来做游戏",
+      "url": "https://news.qq.com/rain/a/20261216A0GAWW00",
+      "source": "GameLook",
+      "pub_date": "2026-12-16 14:43",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "比特币本月暴跌超22%、一度跌至43769美元，重仓加密资产的中日游戏公司遭重创。日本gumi 2027财年上半年净亏损138.25亿日元（约5.7亿元人民币），宣布大幅缩减NeoCrypto业务、不再收购新币，并将资源集中回游戏与娱乐主业，同时与SBI集团合作。港股博雅互动9月以约75899美元/枚均价增持至4468枚比特币，按现价账面亏损约42%、净亏近10亿元人民币，此前已多次发布盈利警告。",
+      "tags": [
+        "财报业绩",
+        "市场分析"
+      ],
+      "keywords": [
+        "gumi",
+        "博雅互动",
+        "比特币",
+        "Web3"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "腾讯游戏变阵！IEG发行线再调整，背后是什么逻辑？",
+      "url": "https://news.qq.com/rain/a/20261216A0GAW700",
+      "source": "GameLook",
+      "pub_date": "2026-12-16 14:43",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "12月15日腾讯IEG国内发行线再调整：原V7产品部撤销，修仙产品中心单独划出由杨明兼任总经理；V6产品部吸纳原V7部分业务并新增探索AI创新发行模式职责；原V3产品部更名A3产品部，聚焦射击及主机产品的战略合作、研发与发行运营。这是继2025年2月、7月后发行线第三次重要调整，反映腾讯从一年发行数十款转向聚焦DNF、射击等核心IP与战略级产品，同时为AI买量、AIGC视频产能等新方向提前布局。",
+      "tags": [
+        "人事变动",
+        "市场分析"
+      ],
+      "keywords": [
+        "腾讯",
+        "IEG",
+        "A3产品部",
+        "AI发行"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 16,
+      "title": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
+      "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 11:30",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《Splitgate》开发商1047 Games在Empulse上线后一度考虑关停，最终说服原Splitgate投资人追加投资，得以保留公司并回归小团队做独立游戏。公司从近200人裁至约25人（裁员约90人），Empulse与Arena Reloaded已于8月底停止活跃开发并转为P2P托管；",
+      "tags": [
+        "裁员",
+        "融资"
+      ],
+      "keywords": [
+        "1047 Games",
+        "Splitgate",
+        "Empulse"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 15,
+      "title": "独家对话制作人｜2026最后一款大作，腾讯用磨了5年的孤品压轴",
+      "url": "https://news.qq.com/rain/a/20261216A0EP9300",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-16 11:55",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "腾讯魔方《异人之下》12月17日上线，制作人Roy谈5年研发与“当代中国武侠”调性。",
+      "tags": [
+        "新品定档"
+      ],
+      "keywords": [
+        "异人之下",
+        "腾讯",
+        "魔方"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [
+    {
+      "id": 3,
+      "title": "More than 160 Blackbird Interactive workers unionize with CWA Canada",
+      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-16 17:37",
+      "reason": "劳资/工会",
+      "by": "rule"
+    }
+  ],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 10,
+      "selected": 9,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 1
+    },
+    "GameLook": {
+      "fetched": 7,
+      "selected": 7,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 2,
+      "selected": 0,
+      "ad": 1,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
