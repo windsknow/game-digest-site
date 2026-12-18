@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:51:31+00:00",
+  "model": "deepseek-flash",
+  "total": 14,
+  "modules": {
+    "rival": 0,
+    "industry": 7,
+    "product": 3,
+    "newgame": 0,
+    "company": 2,
+    "deep": 1,
+    "ad": 1,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 9,
+      "reason": "GTA 6 推动11月美国游戏支出同比增31%至71.4亿美元创纪录，Switch 2 硬件销售增82%。"
+    },
+    {
+      "id": 1,
+      "reason": "Ampere 研究：GTA 6 发售月从 Minecraft 吸走230万完全流失玩家，Fortnite 仅200万。"
+    },
+    {
+      "id": 7,
+      "reason": "《Deadlock》从1.6万低谷逆袭至30.3万在线，GameLook 剖析射击+MOBA 为何无人跟进。"
+    },
+    {
+      "id": 10,
+      "reason": "年度回顾：EA 550亿美元易主并关 BioWare、Xbox 裁员3200人、Godot 崛起。"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "GTA 6 stole the most players from Minecraft",
+      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-17 17:51",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Ampere Analysis 研究显示，GTA 6 于11月19日发售后，10月玩过 Minecraft 的440万人中有53%（230万）在11月完全未再回到 Minecraft，为各游戏中最高的完全流失率；Fortnite 有1030万玩家转玩 GTA 6，但仅200万完全离开，830万同时玩两款。",
+      "tags": [
+        "市场分析",
+        "榜单数据"
+      ],
+      "keywords": [
+        "GTA 6",
+        "Ampere Analysis",
+        "Minecraft",
+        "Fortnite"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 8,
+      "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+      "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-17 15:02",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Newzoo 数据显示，GTA 6 发售仅12天即登顶11月主机收入与 MAU 榜，并位居1至11月新游收入榜首位。PC 端 Fortnite 凭借与《海贼王》联动拿下 MAU 与收入双第一，Newzoo 称这是其三年内最强的11月迷你赛季开局。",
+      "tags": [
+        "榜单数据",
+        "市场分析"
+      ],
+      "keywords": [
+        "Newzoo",
+        "GTA 6",
+        "Fortnite"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 9,
+      "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+      "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-17 14:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Circana 数据显示，受 GTA 6 与《塞尔达传说：时之笛》重制版推动，2026年11月美国游戏支出同比增长31%至创纪录的71.4亿美元。GTA 6 成为美国史上最大游戏首发，PS5 与 Xbox Series 平台销量第一；",
+      "tags": [
+        "榜单数据",
+        "市场分析"
+      ],
+      "keywords": [
+        "Circana",
+        "GTA 6",
+        "Switch 2"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 10,
+      "title": "The 11 biggest games industry stories of 2026 | Year in Review",
+      "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-17 11:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "GamesIndustry.biz 年度回顾梳理2026年11大行业事件：AI 全年主导讨论，Valve 放宽 Steam AI 披露后因提交量激增导致审核积压并取消2027年2月 Steam Next Fest；GTA 6 首日收入37.9亿美元并横扫 TGA；",
+      "tags": [
+        "市场分析",
+        "并购",
+        "裁员"
+      ],
+      "keywords": [
+        "GTA 6",
+        "EA",
+        "Xbox",
+        "Godot"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 4,
+      "title": "吴玮杰：智谱AI大模型如何玩转游戏开发，让生产力飞升？",
+      "url": "https://news.qq.com/rain/a/20261217A0FXST00",
+      "source": "GameLook",
+      "pub_date": "2026-12-17 15:28",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "智谱高级副总裁吴玮杰在2026 Unity中国AI游戏开发论坛演讲，梳理大模型从「回答问题」到「交付结果」的演进：OpenRouter 平台79% Token 来自 Agent（一年前仅19%），今年2月6日 Agent 调用量首次超越人类；企业 AI 支出中 Coding 占340亿美元居首，Stack Overflow 调查显示73%开发者每天使用编程助手。智谱上月发布 GLM-5.4，采用 Loop Transformer 架构并加入视觉理解，以700多亿参数对标2~3T模型编程体感，在视觉 Coding、视觉复刻与长程任务表现突出。其游戏行业实践分三层：落地研发工具与游戏行业 Agent、拆解真实研发管线与验收标准、将能力训进基座模型，并称已打通游戏研发全链路，主力环节可直通正式生产。",
+      "tags": [
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "智谱",
+        "GLM-5.4",
+        "Agent"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "“每天一个版本狂奔”！Unity顾申华：游戏引擎与AI共同演进，Codely如何成为神器",
+      "url": "https://news.qq.com/rain/a/20261217A0FXSR00",
+      "source": "GameLook",
+      "pub_date": "2026-12-17 15:28",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Unity 中国 AI 产研负责人顾申华在产业年会介绍 Coding Agent 产品 Codely 的最新进展：今年8月发布，目前基本每天发一个版本，已接入7款主流国产大模型。核心改进是同步改造团结引擎，让 Codely 通过 Unity Insight 读取资产引用关系、通过 Codely Bridge 执行编辑与运行时脚本，并支持 Agent Team 与 Storm 两种多 Agent 协作模式、Fast Worktree 多任务隔离、Cloud Agent 云端编辑器，以及 Codely Generators 接入二十多款模型（含 Rodin Lowpoly，60个静态实例优化后从11帧提升至稳定60帧）。Codely 还打通 UOS 云服务、微信与抖音小游戏研发发行，并计划开放 Generators",
+      "tags": [
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "Unity中国",
+        "Codely",
+        "团结引擎"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "游戏美术的革命！VAST李颖丽：Tripo AI重塑3D创作和生产",
+      "url": "https://news.qq.com/rain/a/20261217A0FXSN00",
+      "source": "GameLook",
+      "pub_date": "2026-12-17 15:28",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "VAST 生态与合作负责人李颖丽在 Unity 中国 AI 游戏开发论坛介绍 Tripo AI 的3D生成进展：高模系列 Tripo H3.5 可达500万面，P2.0 系列主打干净拓扑与可拆布线；Canvas 无限画布支持自然语言交互的项目制3D创作工作台；10月20日开源实时世界模型 EdenLive，实现「逻辑先行、画面随行」，一句话生成带规则与记忆的可玩白模世界。Tripo 已与网易《燕云十六声》《蛋仔派对》合作，并为索尼裸眼3D硬件提供应用，同时发起「Chapter Zero」Game Jam（1月底截止，2~5人组队）。",
+      "tags": [
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "VAST",
+        "Tripo AI",
+        "EdenLive"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "G胖再无敌手？V社《Deadlock》从1万逆袭到30万在线，铜牌真能熬成金牌",
+      "url": "https://news.qq.com/rain/a/20261217A0FXSJ00",
+      "source": "GameLook",
+      "pub_date": "2026-12-17 15:28",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "Valve 旗下第三人称射击 MOBA《Deadlock》2026年10月创下30.3万同时在线峰值，截至12月中旬日常在线稳定在18万上下、每日峰值突破21万，稳居 Steam 最热门游戏第七。该作2024年9月峰值约17.1万，2025年年中一度跌至1.6万，经地图重做、商店改版、新增英雄等持续迭代后于2026年逐月刷新纪录。GameLook 分析认为，射击+MOBA 的交叉玩法全球仅此一款跑通，但成长曲线不符合厂商习惯的「一炮而红」判断标准，导致同行难以跟进；Valve 将其定位为「能玩十年、二十年」的作品，耐心是竞技游戏成功的关键门槛。文中还对比 Bungie《Marathon》12月8日「共生」更新新增常驻 PvE 模式后，Steam 峰值从两三千人一度突破5万。",
+      "tags": [
+        "市场分析",
+        "产品复盘"
+      ],
+      "keywords": [
+        "Valve",
+        "Deadlock",
+        "Marathon"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "玩家震惊！《河洛群侠传2》宣布暂停开发，制作组坦言：“品质未达预期”",
+      "url": "https://news.qq.com/rain/a/20261217A0FXT300",
+      "source": "GameLook",
+      "pub_date": "2026-12-17 15:28",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "河洛工作室12月16日发布说明，宣布暂停《河洛群侠传2》开发，坦言项目当前品质短期内无法达到预期，将调整开发策略待成熟后再与玩家见面。该作今年4月才公开首支预告与实机截图，玩法延续回合制战斗与六维经脉、武学重数等养成框架，并加入装备套装、罡气值等新数值维度。GameLook 指出，河洛成立于1993年，近年《侠之道》后期内容风波、《古龙风云录》口碑不及预期并停售，老牌团队在3D开放世界研发管线与完成度上存在瓶颈，AI 降低内容生产门槛也加剧了差异化压力。玩家社区反应复杂，部分老玩家建议河洛回归叙事与世界观优势、专攻武侠 CRPG 而非硬磕3D沙盒大世界。",
+      "tags": [
+        "产品复盘",
+        "市场分析"
+      ],
+      "keywords": [
+        "河洛工作室",
+        "河洛群侠传2",
+        "古龙风云录"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "对话《黎明杀机》团队：运营10年，单一玩法如何继续吸引玩家",
+      "url": "https://news.qq.com/rain/a/20261217A0E8YB00",
+      "source": "触乐",
+      "pub_date": "2026-12-17 11:14",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "触乐在 WePlay 2026 对话《黎明杀机》开发商 Behaviour Interactive 合作伙伴关系负责人 Mathieu Côté 与产品副总裁 José Ramos。游戏自2016年6月首发已运营10年，角色从3名屠夫、4名逃生者扩张至40多名屠夫、50多名逃生者，并公布2027年地图与角色画面重制、动态天气系统、玩家自制地图工坊等计划。团队认为成功关键在于核心规则简单（1对4捉迷藏）但变化丰富、易上手难精通，且不直接判定输赢以鼓励再开一局；同时强调持续听取社区反馈、问卸载玩家原因。两人还谈到与网易的合作、中国非对称对抗新作的启发，以及尼古拉斯·凯奇角色的制作过程。",
+      "tags": [
+        "人物访谈",
+        "产品复盘"
+      ],
+      "keywords": [
+        "黎明杀机",
+        "Behaviour Interactiv"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 14,
+      "title": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
+      "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-17 09:41",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Halo Studios 负责人 Pierre Hintze 离任，执行制作人 Damon Conn 与运营总监 Angela Hession 被任命为联席负责人。Conn 2013年加入微软，参与《光环5》《光环：无限》等；",
+      "tags": [
+        "人事变动",
+        "并购"
+      ],
+      "keywords": [
+        "微软",
+        "Halo Studios",
+        "Methodical Games",
+        "动视"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
+      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-17 11:21",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "跨平台游戏引擎 GameMaker 宣布调整商业模式并裁员，具体人数未披露。负责人 Russell Kay 称行业面临「严峻挑战」，公司需重组以给 GameMaker 更可持续的未来，后续将以「更小的核心团队」继续产品开发与社区协作。",
+      "tags": [
+        "裁员",
+        "技术AI"
+      ],
+      "keywords": [
+        "GameMaker",
+        "GMRT"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 11,
+      "title": "从副驾驶开始做起",
+      "url": "https://news.qq.com/rain/a/20261217A0ELRF00",
+      "source": "触乐",
+      "pub_date": "2026-12-17 11:49",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "触乐以 TGA 上中国元素的变化为线索，回顾中国游戏从「移动游戏专属提名」到《黑神话：悟空》《影之刃零》角逐年度游戏的历程，并深入分析腾讯海外发行品牌 Level Infinite 的「副驾驶」式合作模式。作者认为，传统发行商如 EA 是从「握着方向盘」逐渐学会坐到副驾驶，而 Level Infinite 从一开始就明确自身定位：提供用户研究、过场动画制作、展会策划、跨设备适配与实时数据分析等支持，同时尊重工作室独立运营。文中举例 Funcom《沙丘：觉醒》上线前18个月玩家测试由 Level Infinite 用户研究团队协助；GGG《流放之路2》正式版全平台同时在线达95.8万；Digital Extremes《星际战甲》运营13年，陶星系资料片上线后 Steam 峰值从8.6万升至16.4万。作者认为，中国游戏行业积累的大规模在线运营经验是 Level Infinite 的独特优势，其价值可能被低估。",
+      "tags": [
+        "市场分析",
+        "出海",
+        "人物访谈"
+      ],
+      "keywords": [
+        "腾讯",
+        "Level Infinite",
+        "TGA"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "TGA已成中国游戏认可度标尺",
+            "text": "作者把TGA视为全球游戏行业影响力最大的奖项，并认为其价值在于再现中国游戏获得世界关注与认可的过程。本届《GTA 6》获9项提名、8个奖项，作者对“最佳配乐与音乐”态度复杂：一方面《GTA 6》请十几位顶级流行音乐人专门选曲录歌、让王羽佳担任Symphony FM主持人并弹奏两首曲子，属“力大砖飞”；另一方面“收录金曲”是否算游戏成就存疑，且他认为选曲水平较《GTA 5》有下降。本届《影之刃零》获最佳动作游戏，延续2024年《黑神话：悟空》的路径。"
+          },
+          {
+            "title": "中国游戏在TGA的十年爬坡",
+            "text": "作者梳理了一条清晰时间线：2016年TGA设“粉丝选择奖”，基本是面向中国市场的特供品，仅存在2年，2018年取消，标志中国产品进入同场竞技阶段。当年腾讯光子《PUBG Mobile》获最佳移动游戏提名；2019年天美研发、动视发行的《使命召唤手游》获奖；2020年《原神》入围最佳移动游戏和最佳角色扮演游戏，2021年获奖；2022年最佳移动游戏5个提名全与中国公司有关，字节跳动旗下Nuverse发行的《漫威终极逆转》获奖，《原神》获玩家之声；2023年《崩坏：星穹铁道》获最佳移动游戏。2023年前“中国游戏”基本与“移动游戏”绑定，2024年《黑神话：悟空》成为首款获年度游戏提名的中国游戏，共4项提名、获最佳动作游戏和玩家之声；2025年《鸣潮》获玩家之声；今年《影之刃零》五项提名、获最佳动作游戏。"
+          },
+          {
+            "title": "腾讯的隐形影响力早于时间线",
+            "text": "作者指出中国公司对TGA的影响力远早于上述时间线。2022年年度游戏《艾尔登法环》的开发商FromSoftware，当年8月获腾讯与索尼入股；2023年TGA的32个奖项中有17个与腾讯有关，年度游戏《博德之门3》出自拉瑞安，腾讯持有其优先股。投资之外，腾讯5年前在TGA前公布海外发行品牌Level Infinite，业务为向开发者服务、全球发行，并为自主发行工作室提供技术、研发、市场推广和运营支持。今年TGA有3款与Level Infinite有关的游戏登台：Digital Extremes的《星际战甲》《Soulframe》，以及Mundfish的《原子之心：The CUBE》，公开报道称Level Infinite是这三款游戏的“全球市场营销伙伴”。"
+          },
+          {
+            "title": "副驾驶定位：不抢方向盘",
+            "text": "作者以EA Partners负责人戴维·德马蒂尼2008年的比喻作对照：EA“直到3年前还认为自己必须牢牢把着方向盘”，如今“坐在副驾驶的位置上自在多了”。作者认为传统大发行商干涉开发者创作天经地义，不干涉才是要慢慢学的；而腾讯在国际业务中从一开始就以“学习”“提供帮助”的姿态合作，每投资或收购一家公司第一件事就是强调“该工作室将会独立运营”。Level Infinite时任品牌负责人安东尼（Anthony Crouts）称其本质是“创造一个容器”，把优秀游戏和开发者放进来，更多充当鼓励者、帮开发者整合资源。作者与多家合作工作室交流后认为Level Infinite的Ego很小，会提建议、反复沟通说服，但没听说过乾坤独断。"
+          },
+          {
+            "title": "数据能力是副驾驶的驾驶经验",
+            "text": "作者认为差异根源在于出身：EA、动视、育碧等老牌发行商从实体游戏零售渠道起家，旧时代对渠道掌控和话语权更极端，决策靠人的观念和经验预测；腾讯作为互联网公司，对用户数据和洞察的重视、分析与运用是与生俱来的。作者也承认这对创作者未必是优点——创作者有时需要足够多的自我甚至非理性冒险，但对合作者而言，一个尊重客观事实、理性、勤奋且有资金支持的伙伴是巨大优点。案例上，Funcom首席产品官、《沙丘：觉醒》执行制作人Scott Junior称上线前18个月做了大量玩家测试，相当部分由Level Infinite用户研究团队协助，大部分剧情过场动画也是双方合作完成，腾讯还会就下一款游戏提供建议；GGG因人手不足，东京电玩展展台和活动策划得到Level Infinite帮助。"
+          },
+          {
+            "title": "新游与长线运营的双重经验",
+            "text": "作者强调Level Infinite同时具备“让新游戏获得尽可能多玩家”和“让寿命超10年的游戏重新吸引玩家”两类经验，执行步骤完全不同。GGG在TGA后宣布《流放之路2》正式版全平台同时在线达95.8万，仅Steam就超68万，马斯克一周内两次公开称其为有史以来最好的游戏之一；Digital Extremes为《星际战甲》推出大型更新，Steam同时在线从上月最高8.6万升至16.4万，而该作已运营13年。作者认为腾讯长期运营规模极大、用户极多、外部环境充满挑战的在线游戏，加上中国移动游戏市场过去10年高速增长，锻炼出跨设备适配、实时数据分析、大规模用户运营和版本迭代能力，这些都被Level Infinite用于合作，开发者经验也在交流中反哺其他开发者。"
+          }
+        ],
+        "takeaway": "对国内公司做产品与竞品分析，启示有三：一是TGA等海外奖项的“中国元素”已从移动游戏特供走向全品类提名，可作为观察出海竞争力的公开指标；二是Level Infinite模式证明，以数据与用户研究能力做“副驾驶”、保留工作室决策权，比传统发行商式干预更易获得开发者信任；三是新游冷启动与十年老产品拉新是两套能力，需分别建立方法论，而非用同一套运营模板。"
+      }
+    },
+    {
+      "id": 3,
+      "title": "鹰角党委书记董骁:《明日方舟:终末地》如何科技赋能国风之美？",
+      "url": "https://news.qq.com/rain/a/20261217A0FXSX00",
+      "source": "GameLook",
+      "pub_date": "2026-12-17 15:28",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "鹰角党委书记在产业年会分享《明日方舟：终末地》国风美学技术实践，称上线次日全球下载破3000万、两周流水破12亿。",
+      "tags": [
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "鹰角",
+        "明日方舟：终末地"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GamesIndustry.biz": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GameLook": {
+      "fetched": 6,
+      "selected": 5,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
