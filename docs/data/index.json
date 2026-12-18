@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-17T00:51:25+00:00",
+  "updated": "2026-12-18T00:51:39+00:00",
   "days": [
+    {
+      "date": "2026-12-18",
+      "total": 14,
+      "modules": {
+        "rival": 0,
+        "industry": 7,
+        "product": 3,
+        "newgame": 0,
+        "company": 2,
+        "deep": 1,
+        "ad": 1,
+        "other": 0
+      },
+      "headlines": [
+        "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+        "GTA 6 stole the most players from Minecraft",
+        "G胖再无敌手？V社《Deadlock》从1万逆袭到30万在线，铜牌真能熬成金牌",
+        "The 11 biggest games industry stories of 2026 | Year in Review"
+      ]
+    },
     {
       "date": "2026-12-17",
       "total": 19,
