@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-18T00:51:39+00:00",
+  "updated": "2026-12-21T00:51:55+00:00",
   "days": [
+    {
+      "date": "2026-12-21",
+      "total": 22,
+      "modules": {
+        "rival": 0,
+        "industry": 9,
+        "product": 8,
+        "newgame": 1,
+        "company": 2,
+        "deep": 1,
+        "ad": 1,
+        "other": 0
+      },
+      "headlines": [
+        "2026年中国游戏产业报告：国内产值3714亿元，小游戏破720亿、出海高增速",
+        "国漫雄起了！《异人之下》勇夺畅销榜第4，魔方工作室今年第二次胡牌",
+        "从科隆到斩获TGA，《燕云十六声》的一亿个江湖",
+        "2026 drew the battle lines for the industry's next decade | Year in Review"
+      ]
+    },
     {
       "date": "2026-12-18",
       "total": 14,
