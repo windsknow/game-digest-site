@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T00:51:29+00:00",
+  "model": "deepseek-flash",
+  "total": 17,
+  "modules": {
+    "rival": 0,
+    "industry": 6,
+    "product": 5,
+    "newgame": 1,
+    "company": 3,
+    "deep": 0,
+    "ad": 2,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 10,
+      "reason": "伽马数据出海报告：中国自研海外收入237.2亿美元增15.96%，合成类占比升至20.2%成第二大品类。"
+    },
+    {
+      "id": 11,
+      "reason": "ASGC统计2026年全球游戏业裁员1.28万人超去年，预测全年破1.37万，44家工作室关闭。"
+    },
+    {
+      "id": 7,
+      "reason": "字节全AI游戏《不问凡尘》付费玩家近50万、好评率超90%，小团队一年周期跑通AI商业化。"
+    },
+    {
+      "id": 1,
+      "reason": "Revelio Labs：十大游戏公司入门级岗位降20%、招聘率降至19.8%，人才青黄不接风险显现。"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "游戏大厂招聘数据：新人岗减20%，程序员仅增4%，美术策划减2%，HR岗减29%",
+      "url": "https://news.qq.com/rain/a/20261222A005JX00",
+      "source": "GameLook",
+      "pub_date": "2026-12-21 16:08",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Revelio Labs 基于十大游戏公司（索尼、腾讯、微软Xbox、网易、任天堂、EA、Valve、Epic、Take-Two、Roblox）的劳动力数据分析显示：2026年11月合计约12.6万人，较2023年8月峰值13.5万下降6.2%，但比2019年初高32%；年化招聘率从2021年7月的34%降至19.8%，离职率22.6%。入门级岗位自峰值下降19.9%（约2.15万降至1.72万），软件开发岗位增长4%，招聘专员减少29%，美术、动画、策划基本持平。美国员工减少12.7%，加拿大增18.2%、印度增21.2%。十大公司美国在招岗位较2022年秋降70%。游戏开发者平均基本工资约15.16万美元、总薪酬18.31万美元。报告提示入门级岗位缩水带来人才青黄不接风险，但数据无法确定AI是否为裁员原因。",
+      "tags": [
+        "市场分析",
+        "人事变动"
+      ],
+      "keywords": [
+        "Revelio Labs",
+        "腾讯",
+        "索尼",
+        "微软"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 10,
+      "title": "2027出海风向将变：合成类抢下20%份额，日韩负增长，德国涨68.4%",
+      "url": "https://news.qq.com/rain/a/20261221A0GJ5J00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-21 12:46",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "游戏工委与伽马数据发布《2026年中国游戏出海研究报告》：全球游戏市场13896.71亿元、同比增6.76%；中国自研游戏海外收入237.20亿美元、同比增15.96%，连续三年双位数增长。美日韩合计占移动出海收入52.87%（美国32.67%、日本13.15%、韩国7.05%），全平台口径美国增17.0%、德国增68.4%，日本降6.9%、韩国降10.9%。厂商榜腾讯、世纪华通、柠檬微趣居前三，网易第四，库洛上升11名至第五；产品榜《Gossip Harbor》《Last War: Survival》《Kingshot》前三。合成类占出海移动收入TOP100比重从2024年1.7%升至20.2%，成第二大品类；跨端产品占出海二次元样本移动端流水68.1%，《鸣潮》6月联动版本海外移动端月收入超3300万美元，",
+      "tags": [
+        "榜单数据",
+        "出海",
+        "市场分析"
+      ],
+      "keywords": [
+        "伽马数据",
+        "腾讯",
+        "柠檬微趣",
+        "库洛游戏"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "裁员1.37万、190家工作室受影响：2026年全球游戏人才大清洗",
+      "url": "https://news.qq.com/rain/a/20261221A0GJ5800",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-21 12:46",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "ASGC统计截至2026年12月7日全球游戏行业已记录裁员1.28万人，超过2025年全年9197人，预测全年突破1.37万人；GamingLayoffs.com记录44家工作室关闭、190家受影响，约三分之二裁员发生在北美。过去五年累计裁员约5.76万人。典型案例包括Bungie裁员约292人（索尼累计计提减值1201亿日元）、Bluepoint解散、Epic裁撤超1000人、Embracer裁Eidos蒙特利尔124人、育碧全球裁员约1200人、微软裁撤4800个岗位（Xbox累计3200人）、Playtika年内第二轮裁员约375人。动因归纳为GaaS转型失败、扩张期并购后减负、AI替代标准化岗位；GDC调查显示55%从业者认为生成式AI对行业负面影响，61%担心工作节奏加快。文章还提到中手游转向“小成本",
+      "tags": [
+        "裁员",
+        "市场分析"
+      ],
+      "keywords": [
+        "Bungie",
+        "Epic",
+        "微软",
+        "育碧"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 5,
+      "title": "育碧上海总经理杨志宏：《刺客信条》20年，从游戏品牌到全球流行文化符号",
+      "url": "https://news.qq.com/rain/a/20261222A005IL00",
+      "source": "GameLook",
+      "pub_date": "2026-12-21 16:08",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "育碧上海工作室总经理杨志宏在2026年度中国产业年会分享《刺客信条》20年IP价值创造：首个十年销量过亿，第二个十年再增30%；《大革命》为还原巴黎圣母院耗时近5000小时、14个月，火灾后育碧捐款50万欧元并免费开放游戏一周，全球下载超300万次；《起源》“发现之旅”教育模式在9所学校300余名学生测试中正确率41%，高于未学习组25%、低于教师授课组55%；IP已延伸至电影、音乐会、舞台剧、小说漫画与衍生品，2023年获格莱美游戏配乐奖。中国市场方面，与腾讯合作的秦朝背景手游代号JADE仍在开发，2025年与《重返未来：1999》联动。明年为IP 20周年，将有一系列庆祝活动。",
+      "tags": [
+        "IP联动",
+        "市场分析"
+      ],
+      "keywords": [
+        "育碧",
+        "刺客信条",
+        "腾讯"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+      "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-21 13:47",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "《战争机器》创作者Cliff Bleszinski在播客中称，他所认识的绝大多数开发者都在以某种方式使用AI，但没人愿意承认；他以《光与影：33号远征队》早期版本用生成式AI做占位素材为例，认为这被过度污名化，并建议用“AI辅助”一词披露使用情况。他还提到Steam上AI垃圾内容泛滥，希望平台方与用户评价能筛出好作品。",
+      "tags": [
+        "技术AI"
+      ],
+      "keywords": [
+        "Cliff Bleszinski",
+        "Paradox",
+        "索尼"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review",
+      "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-21 12:27",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "ADVANT Beiten律师Andreas Lober回顾2026年游戏业法律趋势并展望2027：AI方面，vibe coding催生AI移植与AI克隆，泄露的Xbox版《GTA6》被做成非官方PC移植，平台将大量发出下架通知；",
+      "tags": [
+        "政策监管",
+        "法律诉讼",
+        "技术AI"
+      ],
+      "keywords": [
+        "欧盟",
+        "Roblox",
+        "Steam",
+        "TikTok"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "爆卖近50万套，字节《不问凡尘》制作人昕玠：AI游戏，玩家为什么买单？",
+      "url": "https://news.qq.com/rain/a/20261222A005HX00",
+      "source": "GameLook",
+      "pub_date": "2026-12-21 16:08",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "字节跳动朝夕光年江南工作室《不问凡尘》制作人昕玠在2026中国游戏产业年会AI+游戏论坛分享：这款全AI流程打造的修仙RPG于9月下旬以19元定价登陆Steam抢先体验，发售22天卖出26万份，至年底付费玩家近50万，好评率从88%升至90%以上，团队不到20人、周期一年。技术上依托Seedance等火山引擎模型，以实时影视合成思路绕开百万级视频战斗方案，将单场景产能提升近百倍（10人天降至1人天近10个NPC场景）；游戏含5000余个视频片段、100多个场景、200多个可对话有记忆的NPC，EA期间不到三个月产生近千个玩家Mod。团队已发布VR版本详情页，并展望Seedance Space与SeedWorld世界模型。",
+      "tags": [
+        "技术AI",
+        "产品复盘"
+      ],
+      "keywords": [
+        "字节跳动",
+        "朝夕光年",
+        "不问凡尘"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "《哈利波特：魔法觉醒》停服，这次的善后方案算得上体面吗？",
+      "url": "https://news.qq.com/rain/a/20261222A005JL00",
+      "source": "GameLook",
+      "pub_date": "2026-12-21 16:08",
+      "also_seen_in": [
+        "游戏葡萄"
+      ],
+      "module": "product",
+      "summary": "网易《哈利波特：魔法觉醒》因授权协议到期，12月21日15时停止下载与充值，2027年3月3日15时正式停服。项目组给出三层善后：2026年6月22日至12月21日期间充值且关服时未消耗的收费星石可申请现金退款（官服与渠道服统一政策）；扣除退款部分后其余未消耗收费星石按等额折算为网易点数；同步开放《阴阳师》《蛋仔派对》《逆水寒》手游等网易产品成长福利。GameLook分析认为，现金退款需厂商先行垫付已分给渠道与版权方的收入，且安卓渠道账号体系复杂，统一政策成本高，此次方案在国内手游停服史上较为少见，或为海外IP手游建立“退场标准”。",
+      "tags": [
+        "关服停运",
+        "IP联动"
+      ],
+      "keywords": [
+        "网易",
+        "哈利波特：魔法觉醒"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 3,
+      "title": "《白银之城》首次大改：减负送30抽、承诺优化动作设计，玩家：“态度端正拥护”",
+      "url": "https://news.qq.com/rain/a/20261222A005J900",
+      "source": "GameLook",
+      "pub_date": "2026-12-21 16:08",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "乐元素旗下大世界侦探冒险ARPG《白银之城》12月14日全球公测，首日全球下载量突破1100万，全球预约量超3500万，国内登顶iOS游戏免费榜与TapTap热门榜，PS Store在69个地区中55个上榜、23个进入畅销前十。上线5天后（12月19日）工作室发布数千字信笺回应抽卡、成长节奏、战斗手感、设备适配等争议：全服补偿30抽加五星角色与动机自选礼盒各一，修复限时卡池保底计数异常；公示四类卡池概率与保底规则；承诺每常规版本签到固定送20抽；承认打击感与流畅度不足并给出分阶段优化计划。社区反馈态度明显缓和。",
+      "tags": [
+        "版本更新",
+        "市场分析"
+      ],
+      "keywords": [
+        "乐元素",
+        "白银之城"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "《光与夜之恋》3D脸模被玩家吐槽太丑！制作组紧急致歉、补偿200抽",
+      "url": "https://news.qq.com/rain/a/20261222A005IA00",
+      "source": "GameLook",
+      "pub_date": "2026-12-21 16:08",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "《光与夜之恋》12月18日年末直播首次大规模展示五位男主3D模型及「形影」陪伴系统，玩家集中吐槽3D脸模与2D立绘落差大。12月19日项目组发布补充说明致歉，全服发放【十连券・抓拍】×20（对应限时卡池200抽），并承诺新内容不取代原有2D内容、后续规划更多Live2D版本、12月30日开放体验问卷。GameLook分析认为，3D化方向有价值但乙游对角色颜值精度要求极高，2D与3D并行或为更稳妥选择。",
+      "tags": [
+        "版本更新",
+        "市场分析"
+      ],
+      "keywords": [
+        "光与夜之恋",
+        "腾讯"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "网易命运手游官宣停服：研发7年上线14个月",
+      "url": "https://news.qq.com/rain/a/20261221A0DANE00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-21 08:44",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "网易旗下科幻射击手游《命运：群星》12月21日发布停运公告，因开发运营策略调整将于2027年2月22日15时终止运营，海外服同步停运。游戏已关闭全平台下载、停止充值与新用户注册。该作由Bungie正版授权、网易泰坦工作室研发，是《命运》IP首款手游，研发周期长达7年，全球预约量超1000万，2025年8月28日海外上线首日曾登顶美英加iOS免费榜，同年10月16日国服公测，上线仅14个月。",
+      "tags": [
+        "关服停运"
+      ],
+      "keywords": [
+        "网易",
+        "命运：群星",
+        "Bungie"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 17,
+      "title": "薅上海大厂羊毛，首曝即大火：这家初创团队靠它崛起了？",
+      "url": "https://news.qq.com/rain/a/20261221A0CK3H00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-21 08:03",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "Tail工作室研发的2D恋爱手游《爱的缄默法则》11月28日首曝，以1920年代禁酒令时期芝加哥为背景、油画厚涂画风，PV在小红书获上万点赞，首曝三天站内新增1300多篇讨论帖、两次进入热点榜，600多位创作者发布内容、tag累计阅读超400万。团队核心成员来自影视与游戏行业，已获投资人吴旦投资。该作是首批接入小红书测试招募功能的游戏之一，游戏新知/葡萄君分析认为小红书借此打通从测试招募、预约到下载的发行闭环，对初创团队获客具参考价值。",
+      "tags": [
+        "新品曝光",
+        "市场分析"
+      ],
+      "keywords": [
+        "爱的缄默法则",
+        "Tail工作室",
+        "小红书"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "腾讯投资3D修仙独游《黄天逆途》，玩家许愿成真！曾穷到蜗居城乡结合部",
+      "url": "https://news.qq.com/rain/a/20261222A005IY00",
+      "source": "GameLook",
+      "pub_date": "2026-12-21 16:08",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "单机买断制修仙游戏《黄天逆途》开发商望虚社12月20日公告：取消原定众筹，正式获得腾讯投资，工商信息显示腾讯持股8%。团队此前11人、两年无人投资、靠接外包维持开发。腾讯投资后团队计划招聘并延长打磨周期，发售时间建议按两年预期。GameLook指出，腾讯IEG近期刚调整修仙产品发行线（原V7产品部撤销、修仙产品中心单独划出），投资线不受影响；Steam今年首次加入“武侠”“仙侠”标签，修仙题材出海仍存文化壁垒。",
+      "tags": [
+        "融资",
+        "出海"
+      ],
+      "keywords": [
+        "腾讯",
+        "望虚社",
+        "黄天逆途"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies",
+      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-21 11:19",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《Splitgate》开发商1047 Games宣布放弃实时服务多人游戏，转向一次性买断、定价大概率低于10美元的独立游戏。团队称正在多品类原型开发，均为P2P、无实时服务路线图、不依赖大玩家基数；目前团队约25人，此前因无力支撑90人规模而裁员。",
+      "tags": [
+        "裁员",
+        "市场分析"
+      ],
+      "keywords": [
+        "1047 Games",
+        "Splitgate"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 14,
+      "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-21 10:10",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "《Ready or Not》开发商Void Interactive成立发行品牌Void Publishing，首个项目为FreeRange Games开发的衍生作《Warrants: A Ready or Not Story》，计划明年发售，2027年还将公布更多作品。",
+      "tags": [
+        "并购",
+        "市场分析"
+      ],
+      "keywords": [
+        "Void Interactive",
+        "Ready or Not"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 8,
+      "title": "创造全球销量纪录之后，《盛世天下》总制作人Demi频频 “走错片场”？",
+      "url": "https://news.qq.com/rain/a/20261221A0I5DL00",
+      "source": "触乐",
+      "pub_date": "2026-12-21 15:24",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《盛世天下》总制作人单米获《南风窗》年度游戏制作人，全系列销量突破600万套。",
+      "tags": [
+        "人物访谈"
+      ],
+      "keywords": [
+        "盛世天下",
+        "单米"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 18,
+      "title": "IAA爆款团队不愿公开的诀窍，被这本书完整梳理出来了！",
+      "url": "https://news.qq.com/rain/a/20261221A0CJDW00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-21 08:01",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "腾讯营销发布《IAA微信小游戏商业化指南》，含三项与港大合作的对照实验。",
+      "tags": [
+        "小游戏"
+      ],
+      "keywords": [
+        "腾讯",
+        "微信小游戏"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GameLook": {
+      "fetched": 7,
+      "selected": 7,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 4,
+      "selected": 4,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 3,
+      "selected": 2,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
