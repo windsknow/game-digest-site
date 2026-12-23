@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T00:51:21+00:00",
+  "model": "deepseek-flash",
+  "total": 15,
+  "modules": {
+    "rival": 0,
+    "industry": 7,
+    "product": 0,
+    "newgame": 2,
+    "company": 3,
+    "deep": 0,
+    "ad": 2,
+    "other": 1
+  },
+  "headlines": [
+    {
+      "id": 5,
+      "reason": "网易贪腐案一审11人获刑、最高11年，反映大厂内部治理收紧与新项目审核趋严。"
+    },
+    {
+      "id": 4,
+      "reason": "心动上线全AI创作的TapTap Play，股价单日涨9.16%，AI游戏平台短视频化竞争升温。"
+    },
+    {
+      "id": 1,
+      "reason": "欧洲游戏业30%从业者被裁、eNPS降至-9.8，买量岗年薪中位数升至8万欧元。"
+    },
+    {
+      "id": 11,
+      "reason": "2026政策复盘：网游首入出版业五年规划，地方补贴最高3000万，AI与出海成双主线。"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "欧洲游戏就业报告：30%同行被裁员，做手游工资最高，买量岗收入暴涨",
+      "url": "https://news.qq.com/rain/a/20261222A0FRZC00",
+      "source": "GameLook",
+      "pub_date": "2026-12-22 15:49",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Value与InGameJob第十份《大型游戏行业就业调查》显示，欧洲游戏业30%从业者过去一年被解雇，仅11%获晋升，eNPS降至-9.8（连续三年下滑），行业安全感评分仅2.05/5。37%转职者被迫接受更低职位或薪资（2025年为28%），56%将裁员归咎于管理不善。移动/社交游戏与营销买量岗薪资最高，欧盟高级买量岗中位年薪从5.6万欧元升至8万欧元；62%无年度奖金。78%受访者称AI已改变工作方式，61%担心AI带来更快节奏与更高工作量而非被取代。",
+      "tags": [
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "欧洲游戏业",
+        "就业调查",
+        "买量",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "2026游戏政策年度复盘：监管划线、补贴加码、出海定调",
+      "url": "https://news.qq.com/rain/a/20261222A0DTTT00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-22 11:06",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "游戏陀螺复盘2026年全年游戏电竞政策：国家层面围绕未成年人保护、AI监管与文化出海划底线，网络游戏首次被系统性纳入《出版业发展“十五五”规划》，12月“数字游戏内容服务”与“电子竞技服务”被列入《数字贸易重点领域指导目录》。地方补贴明显加码，上海徐汇最高3000万、杨浦1500万、北京经开区1000万，补贴从单点奖励转向全链条生态支持；AI与出海成为全年双主线，IP衍生与文商旅体融合成新增量。",
+      "tags": [
+        "政策监管",
+        "出海",
+        "技术AI"
+      ],
+      "keywords": [
+        "游戏政策",
+        "版号",
+        "出海",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "道心破碎！耗时5年做的游戏被嘲“AI 20分钟搞定”，开发者退出游戏圈",
+      "url": "https://news.qq.com/rain/a/20261222A0FRZ700",
+      "source": "GameLook",
+      "pub_date": "2026-12-22 15:49",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "独立开发者Rozz Games耗时五年多打造的复古赛车游戏《SPGP Super Polygon Grand Prix》遭AI使用者用ChatGPT约20-30分钟、花费4.62美元Token克隆并公开嘲讽，开发者宣布2027年1月推1.0正式版后退出游戏行业。事件在Reddit与小黑盒引发关于AI版权、优绩主义与独立游戏未来的激烈争论，与国内产业年会上“AI拿走效率、拿不走创作主权”的表态形成对照。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Rozz Games",
+        "SPGP",
+        "AI克隆",
+        "独立游戏"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 3,
+      "title": "腾讯光子付良俊：LAP拉普，AI×3D 场景全链路资产生成实践",
+      "url": "https://news.qq.com/rain/a/20261222A0FRYZ00",
+      "source": "GameLook",
+      "pub_date": "2026-12-22 15:49",
+      "also_seen_in": [
+        "游戏葡萄"
+      ],
+      "module": "industry",
+      "summary": "腾讯光子技术美术专家付良俊在2026中国游戏产业年会分享自研AI资产平台LAP：覆盖2D/3D/音视频全品类，让AI直接操作DCC软件建模而非直接生成网格，强调可控性、可追溯与规模化治理，解决可控、管线、规模化三大断层。平台支持688项能力、15个领域、上万节点多人协作，并推“光链”做创作确权，近期分Web端与本地客户端上线。",
+      "tags": [
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "腾讯光子",
+        "LAP",
+        "AI美术",
+        "DCC"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "《太古绘卷》制作人茄子：如何用制作人思维与AI协作",
+      "url": "https://news.qq.com/rain/a/20261222A0FRYH00",
+      "source": "GameLook",
+      "pub_date": "2026-12-22 15:49",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "《太吾绘卷》制作人茄子在2026中国游戏产业年会分享用制作人思维与AI协作的方法论：指出AI在长周期项目中存在“失控”与“趋同”两大致命问题，提出自建“意图全解析”创作工作台，用9步流程把创意、规则与验收标准结构化，将AI黑盒白盒化，并主张多模型协作与以人为本。",
+      "tags": [
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "太吾绘卷",
+        "茄子",
+        "AI协作",
+        "意图"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "3亿用户龙头公司CEO：AI时代做游戏没价值，我们需要疯子和傻子",
+      "url": "https://news.qq.com/rain/a/20261222A0DXNX00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-22 11:17",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "快看漫画CEO陈安妮在专访中称AI时代做游戏“没价值”，认为游戏依赖预置资产、与AI实时多模态内核不兼容，精品游戏将被AI生成的60分产品冲击。快看已立项AI互动产品《Livo》，定位“主打互动叙事的仿生Agent”，自研MindMem心智记忆框架，二测留存与时长优于漫画业务，计划2027年1月发布并每月迭代，商业模式为按Token付费。",
+      "tags": [
+        "技术AI",
+        "人物访谈",
+        "市场分析"
+      ],
+      "keywords": [
+        "快看",
+        "陈安妮",
+        "Livo",
+        "仿生Agent"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 14,
+      "title": "New satirical comedy based on Bungie's development of Halo in the works",
+      "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-22 09:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "一部讲述Bungie开发《光环》经历的讽刺喜剧电影《Halo'd》宣布立项，改编自Steve Haske 2017年Vice口述史，由David Schneider编剧，Ólafur Darri Ólafsson主演，计划明年开拍。此前Xbox刚宣布与Skydance合作制作《光环》电影与《魔兽》剧集。",
+      "tags": [
+        "IP联动"
+      ],
+      "keywords": [
+        "Bungie",
+        "光环",
+        "Xbox",
+        "Skydance"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 10,
+      "title": "不到40人、3000万成本，当一家AVG团队偏要挑战3D RPG",
+      "url": "https://news.qq.com/rain/a/20261222A0DUKL00",
+      "source": "触乐",
+      "pub_date": "2026-12-22 11:09",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "成都异美科技（原红茶Games，《海沙风云》《梦灯花》团队）曝光历史推演RPG《卫青传》，团队不到40人、已投入约3000万、年开发成本约1000万，定位2A。新作从2D视觉小说转向3D RPG，含战斗、地图探索与AVG网状叙事，文本量控制在35-40万字，已完成十几小时demo，主线目标三四十小时。团队称题材靠投票与抽签决定，3D美术由原2D美术转型制作。",
+      "tags": [
+        "新品曝光"
+      ],
+      "keywords": [
+        "成都异美",
+        "卫青传",
+        "海沙风云",
+        "梦灯花"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 16,
+      "title": "前网易主策带队开发，这款国风仙诡MMO要当2027年首款大作？",
+      "url": "https://news.qq.com/rain/a/20261222A07II400",
+      "source": "游戏新知",
+      "pub_date": "2026-12-22 02:50",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "国风仙诡MMORPG《七界梦谭》（曾用名《代号界》）官宣2027年1月8日全平台公测，由网易《一梦江湖》前主策甜少带队，FunPlus孵化后与紫龙联合发行。游戏以幽冷志怪美术、取消战法牧改用“化形”妖魂分工、加入空战与断招弹刀等机制形成差异，全网预约超2000万，首曝PV在B站播放571万。选择1月上旬相对真空档期避开近期大作混战。",
+      "tags": [
+        "新品定档"
+      ],
+      "keywords": [
+        "七界梦谭",
+        "紫龙",
+        "MMORPG",
+        "甜少"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "黄一孟官宣海外AI游戏平台TapTap Play，心动单日股价暴涨近10%",
+      "url": "https://news.qq.com/rain/a/20261222A0FRYV00",
+      "source": "GameLook",
+      "pub_date": "2026-12-22 15:49",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "心动CEO黄一孟12月18日宣布上线海外AI游戏平台TapTap Play，平台及首批数百款游戏完全由AI创作，采用类TikTok的即点即玩feed流，无广告无内购，并设“许愿广场”。消息带动心动股价单日涨9.16%，12月22日再涨4.58%至47.04港元。文章同时指出AI游戏平台集体短视频化，但长期商业化与分发机制仍是行业未解难题。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "心动",
+        "TapTap Play",
+        "黄一孟",
+        "AI游戏平台"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 5,
+      "title": "网易贪腐案一审宣判：11人获刑，最高被判11年",
+      "url": "https://news.qq.com/rain/a/20261222A0FRYR00",
+      "source": "GameLook",
+      "pub_date": "2026-12-22 15:49",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "网易2024年贪腐案一审宣判：11名被告获刑，其中3人实刑、8人缓刑，最高判11年。原互娱市场中心员工许某受贿1230余万元且未退赃，被判11年；原渠道发行中心负责人金某、原Battle/KK事业部负责人向某各判5年。该案自2024年11月内部反腐风暴起，网易随后合并事业部、改组市场与发行中心，2025-2026年新项目数量明显减少。",
+      "tags": [
+        "法律诉讼",
+        "人事变动"
+      ],
+      "keywords": [
+        "网易",
+        "贪腐案",
+        "许某",
+        "向某"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 12,
+      "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
+      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-22 11:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "网易与Bungie授权的射击手游《命运：群星》将于2027年2月21日停运，已下架全平台并停止充值与注册。据AppMagic估算，上线以来累计内购收入1400万美元、下载490万次。网易2018年向Bungie投资超1亿美元获少数股权，2022年索尼收购Bungie后网易退出。",
+      "tags": [
+        "关服停运"
+      ],
+      "keywords": [
+        "网易",
+        "命运：群星",
+        "Bungie"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 7,
+      "title": "送iPhone Duo 1TB：库洛年会礼品玩这么大？",
+      "url": "https://news.qq.com/rain/a/20261222A0DXO800",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-22 11:17",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "库洛游戏2026年度礼品清单曝光，含iPhone Duo 1TB等年会奖品。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "库洛游戏",
+        "年会礼品"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 15,
+      "title": "双明星+五位行业名人站台，B站的三国SLG打响了2026年收官战",
+      "url": "https://news.qq.com/rain/a/20261222A0BYY200",
+      "source": "游戏新知",
+      "pub_date": "2026-12-22 08:34",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "B站发行、光荣授权的三国SLG《三国志：王道天下》12月24日上线，双明星+五位行业名人站台，首年投入不低于1亿元生态资源。",
+      "tags": [
+        "新品定档"
+      ],
+      "keywords": [
+        "三国志：王道天下",
+        "B站",
+        "光荣特库摩"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 13,
+      "title": "UGA2026游戏大赏线上投票正式开启！投票即抽 PS5 等近千份好礼",
+      "url": "https://news.qq.com/rain/a/20261222A0D73100",
+      "source": "触乐",
+      "pub_date": "2026-12-22 10:04",
+      "also_seen_in": [],
+      "module": "other",
+      "summary": "多家中国游戏媒体联合主办的UGA游戏大赏2026线上投票12月18日-28日开启，设年度游戏、独立游戏、玩家之声三大赛道共21个奖项，投票可抽PS5等近千份好礼。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "UGA游戏大赏",
+        "游戏媒体"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GameLook": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 3,
+      "selected": 1,
+      "ad": 1,
+      "merged": 1,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 2,
+      "selected": 1,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
