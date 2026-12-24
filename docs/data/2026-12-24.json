@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T00:51:24+00:00",
+  "model": "deepseek-flash",
+  "total": 14,
+  "modules": {
+    "rival": 0,
+    "industry": 7,
+    "product": 1,
+    "newgame": 2,
+    "company": 1,
+    "deep": 1,
+    "ad": 1,
+    "other": 1
+  },
+  "headlines": [
+    {
+      "id": 1,
+      "reason": "Steam年度数据显示玩家仅10%时长给新作、两年降超1/3，老游戏占46%，供给暴增与注意力固化矛盾凸显。"
+    },
+    {
+      "id": 6,
+      "reason": "米哈游UE5旗舰正式定名《雨之城》并发新视频，都市开放世界压轴之作面临商业模型与竞争双重压力。"
+    },
+    {
+      "id": 11,
+      "reason": "GPT-6.3 Astra与GPT-Ada连发，业内称传统管线半年到一年或被颠覆，2026年全球游戏业已裁员1.28万人。"
+    },
+    {
+      "id": 3,
+      "reason": "Cygames五款游戏遭入侵停服半月后两款复服，排名快速回升，但同云单点风险未消除。"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "Steam 2026官方报告：玩家仅10%时间玩新游戏，两年下降33%；老游戏上升24%",
+      "url": "https://news.qq.com/rain/a/20261224A000G600",
+      "source": "GameLook",
+      "pub_date": "2026-12-23 16:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Steam 2026年度Replay数据显示，玩家总时长中仅10%给了2026年新作（2024年为15%，两年降超1/3），2018年及以前老游戏占46%（同比增24%），玩家中位数一年只玩4款游戏。同期Steam新游数量从2023年1.4万款增至2026年超3万款，披露使用AI的新游达12276款、占约40.6%。供给暴增与玩家注意力固化形成核心矛盾，长青游戏与IP长线运营成为厂商持久考题。",
+      "tags": [
+        "榜单数据",
+        "市场分析",
+        "技术AI"
+      ],
+      "keywords": [
+        "Steam",
+        "Steam Replay",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 11,
+      "title": "GPT-6.3Astra+Ada双重暴击，游戏公司再不改革就活不下去了？",
+      "url": "https://news.qq.com/rain/a/20261223A0FQV700",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-23 10:32",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "OpenAI接连发布GPT-6.3 Astra与GPT-Ada，后者两周内将动画电影做成虚幻引擎可玩游戏，引发游戏圈震动。冯骥、黄一孟等公开表态，业内称传统生产管线半年到一年内或被颠覆，项目团队规模可从30-100人压缩至6-30人。文中援引摩根士丹利研报（550亿美元研发运营成本可省近半）与ASGC数据（2026年全球游戏业裁员1.28万人、44家工作室关闭），并指出大厂已进入AI抽卡立项、机动小组做Demo等模式，低端美术、技术、策划岗位面临优化。",
+      "tags": [
+        "技术AI",
+        "市场分析",
+        "裁员"
+      ],
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "GPT-Ada",
+        "游戏科学"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 2,
+      "title": "《塞尔达传说》电影首支预告片发布：实景质感获玩家赞誉，加侬多夫选角惹争议",
+      "url": "https://news.qq.com/rain/a/20261224A000G200",
+      "source": "GameLook",
+      "pub_date": "2026-12-23 16:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "任天堂在专场直面会公布《塞尔达传说》真人电影首支预告片，由威斯·柏执导，宫本茂称其为基于系列40年积累的原创故事而非单作复刻，系列全球累计销量已破1.63亿份。预告采用新西兰实景与维塔特效，彩蛋密集；玩家对实景质感与特里选角评价高，但对加侬多夫选角、画面偏灰及元素过多提出争议。影片定于明年4月上映。",
+      "tags": [
+        "IP联动",
+        "展会活动"
+      ],
+      "keywords": [
+        "任天堂",
+        "塞尔达传说",
+        "宫本茂"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 4,
+      "title": "案例太真！巨人CDO朱永明：AI数字员工涌入公司，如何熬过混乱构建新秩序？",
+      "url": "https://news.qq.com/rain/a/20261224A000FR00",
+      "source": "GameLook",
+      "pub_date": "2026-12-23 16:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "巨人网络CDO朱永明在2026中国游戏产业年会分享AI落地实践：要求负责人与AI深度对话4小时转变认知；技术中台用AI做事故复盘情报系统，整改建议采纳率要求超30%；广告优化借AI降低沟通成本；智能客服AI接管率三个月从50-60%提至90%并转向主动VIP服务。核心判断是价值链「两端重要、中间坍缩」，应选低摩擦高价值领域渐进推进，警惕局部效率提升陷阱，坚持人机协同的丰田模式。",
+      "tags": [
+        "技术AI",
+        "人物访谈"
+      ],
+      "keywords": [
+        "巨人网络",
+        "朱永明",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 5,
+      "title": "鹰角开拓芯投资总监：每年看上千项目，AI时代“厉害的人会更厉害”！",
+      "url": "https://news.qq.com/rain/a/20261224A000FO00",
+      "source": "GameLook",
+      "pub_date": "2026-12-23 16:00",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "鹰角开拓芯战略投资总监郭晋炎在游戏产业年会圆桌分享：其每年看1000-1200个项目，认为AI对独立开发者的价值一是大幅降低创意验证门槛，二是「厉害的人会更厉害」——AI解决框架搭建效率，但无法替代审美与「游戏翻译力」。投资判断上不以文化元素本身加分，而看文化表达能否转译为独特游戏体验，举例《文字游戏》《山河旅探》《Papers, Please》及Game Jam作品《火车幻想》。",
+      "tags": [
+        "技术AI",
+        "人物访谈"
+      ],
+      "keywords": [
+        "鹰角",
+        "开拓芯",
+        "郭晋炎"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 13,
+      "title": "在拉斯维加斯，千人公开赛成了一场玩家的嘉年华",
+      "url": "https://news.qq.com/rain/a/20261223A0BNJN00",
+      "source": "触乐",
+      "pub_date": "2026-12-23 06:24",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "拳头在拉斯维加斯举办Convergence Fest，将云顶之弈公开赛（1024席、首日淘汰率75%）与实体卡牌符文战场北美区域冠军赛同馆并列。日本ZETA选手summertimer在第七局棱彩局逆转夺冠，成为首位亚太赛区公开赛冠军；中国选手最好成绩止步64强。现场娱乐赛名额售罄、排队过长，奖券与奖品墙共用促使两游戏玩家交叉参与。设计师Julien Camaraza称同馆意在打通策略游戏玩家群体。",
+      "tags": [
+        "电竞",
+        "展会活动"
+      ],
+      "keywords": [
+        "拳头",
+        "云顶之弈",
+        "符文战场"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "消除不了压力源，游戏从业者：我觉得逃跑比较好",
+      "url": "https://news.qq.com/rain/a/20261223A0G82R00",
+      "source": "触乐",
+      "pub_date": "2026-12-23 11:09",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "触乐采访多位游戏从业者（文案、关卡、服务器、系统策划），呈现项目长期无法上线、反复改需求、单休加班、AI提效后一人管七款游戏等压力来源。文中提到海外调查显示67%从业者过去一年经历过度压力，并指出大团队中人际疏离、福利收缩、苹果商店对AI内容审核加严等现实问题，多数受访者以离职或自我和解应对。",
+      "tags": [
+        "人物访谈",
+        "市场分析"
+      ],
+      "keywords": [
+        "触乐",
+        "游戏从业者",
+        "AI"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 7,
+      "title": "轰动游戏圈！超级主播隐姓埋名4年做游戏，爆卖400万套、还拒绝TGA提名？",
+      "url": "https://news.qq.com/rain/a/20261224A000FG00",
+      "source": "GameLook",
+      "pub_date": "2026-12-23 16:00",
+      "also_seen_in": [],
+      "module": "product",
+      "summary": "YouTube游戏博主Dani（约370万订阅）隐姓埋名四年、以Vedinad身份开发幸存者类肉鸽《Megabonk》，售出400万份，SteamDB历史最高同时在线117336人。游戏将2D幸存者玩法搬入3D立体地形，靠短视频传播与xQc、Shroud等主播扩散走红。Dani还主动要求TGA撤下其最佳独立游戏首作提名，理由是自己此前已做过《Karlson》《Muck》等作品。",
+      "tags": [
+        "产品复盘",
+        "市场分析"
+      ],
+      "keywords": [
+        "Megabonk",
+        "Dani",
+        "SteamDB"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "米哈游UE5旗舰定名《雨之城》，都市开放世界“压轴之作”挑战有多大？",
+      "url": "https://news.qq.com/rain/a/20261224A000FI00",
+      "source": "GameLook",
+      "pub_date": "2026-12-23 16:00",
+      "also_seen_in": [
+        "游戏葡萄"
+      ],
+      "module": "newgame",
+      "summary": "米哈游UE5都市开放世界新作《Varsapura》正式定名《雨之城》，并发布角色纱雪的Vlog视频，展示UE5光影与写实风格化美术。该作2025年11月首曝，题材转向心理学、叙事向美剧风格靠拢，被视为都市开放世界赛道的压轴之作。分析指出其面临商业模型压力：同类产品已纷纷让利（《鸣潮》武器不歪、《无限大》改外观付费），且海外抽卡监管趋严。",
+      "tags": [
+        "新品曝光",
+        "技术AI"
+      ],
+      "keywords": [
+        "米哈游",
+        "雨之城",
+        "Varsapura"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 15,
+      "title": "曾被嘲外行，结果几十亿，B站这又来，你还信不信？",
+      "url": "https://news.qq.com/rain/a/20261223A07TTT00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-23 02:42",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "B站发行、光荣《三国志》40周年授权的SLG《三国志：王道天下》12月24日公测。文中援引Sensor Tower估算《三谋》两年全球流水超3亿美元（含安卓推算超60亿元），并采访多位SLG创作者讨论《三王》的棋盘站位玩法、不重复卡池降价策略及三国SLG存量市场竞争格局。",
+      "tags": [
+        "新品定档",
+        "市场分析"
+      ],
+      "keywords": [
+        "B站",
+        "三国志：王道天下",
+        "三国：谋定天下"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 3,
+      "title": "Cygames欲哭无泪：《赛马娘》《碧蓝幻想》停服半个月后恢复服务器",
+      "url": "https://news.qq.com/rain/a/20261224A000FX00",
+      "source": "GameLook",
+      "pub_date": "2026-12-23 16:00",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "Cygames托管商NHN管理服务器12月6日遭未授权访问，五款游戏集体紧急维护并整体迁移AWS。《碧蓝幻想》12月21日、《赛马娘》12月23日先后复服，各停服约14-16天，《公主连结》定12月24日恢复，《神击的巴哈姆特》《星光舞台》仍无明确日期。复服后两款旗舰在七麦、Gamebiz榜单快速回升至迁移前水平，补偿分别约14700石与7340萝卜。文章指出五款产品仍集中于同一云环境，单点故障风险未消除，今年Cygames已发生3次大规模停服。",
+      "tags": [
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "Cygames",
+        "碧蓝幻想",
+        "赛马娘",
+        "AWS"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 12,
+      "title": "Do game subscription platforms owe developers more? | Opinion",
+      "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-23 09:00",
+      "also_seen_in": [],
+      "module": "deep",
+      "summary": "GamesIndustry.biz评论文章讨论游戏订阅制（Game Pass、PSN、Apple Arcade、EA Play）对开发者的分配是否公平。文章梳理订阅模式的基本盘：Game Pass约3000万订阅、微软每年约10亿美元采购第三方内容、Xbox称Game Pass年销售额达50亿美元；前Bethesda营销负责人Pete Hines与Arkane创始人Colantonio分别质疑内容方分成不足与模式不可持续。作者认为按参与度付费可能低于直接销售，且订阅会稀释游戏价值感，建议采用「窗口期」发行、预付+绩效分成等更可持续条款，并指出开发者如今拥有更多分发渠道，应更有底气谈判。",
+      "tags": [
+        "市场分析",
+        "硬件平台"
+      ],
+      "keywords": [
+        "Game Pass",
+        "微软",
+        "Xbox",
+        "订阅制"
+      ],
+      "importance": 3,
+      "detail": {
+        "points": [
+          {
+            "title": "订阅模式的基本盘与平台逻辑",
+            "text": "订阅服务以固定月费提供庞大且动态的游戏库，对玩家是低成本获取数百款游戏，对开发者是收入保障与曝光提升，对平台则是锁定单一生态的用户留存。Xbox Game Pass据报拥有约3000万订阅者，微软在公布下一代硬件Project Helix时重申对Game Pass和Xbox Play Anywhere的承诺，表明订阅是其多端战略核心。在分发生态开放、替代商店激增的背景下，订阅成为微软、索尼等老牌平台防止玩家流失的关键工具。"
+          },
+          {
+            "title": "开发者分成条款不透明且分化",
+            "text": "平台与开发者的具体交易条款是严格保密的，不同规模团队获得定制化报价。小团队可能基于预期销量获得预付款，甚至由平台全额资助项目；大团队和游戏则可能按参与度和兴趣获得定期付款。这种模式在现金流紧张、全球裁员关停频发的时代颇具吸引力，但按参与度分成的开发者收入可能低于直接销售，且游戏登陆订阅库本身会稀释其价值感知，降低订阅内外玩家单独购买意愿。"
+          },
+          {
+            "title": "内容成本高企与可持续性质疑",
+            "text": "前Bethesda营销主管Pete Hines警告，订阅服务若不能平衡服务运营方与内容提供方的需求，将面临真正的问题，当前张力正限制开发团队，迫使他们适应一个未能“重视和回报”其创作的分发模式。2024年彭博社报道微软每年为Game Pass采购第三方游戏花费10亿美元，约3000万订阅者或不足以长期支撑该支出，微软今年已开始测试广告支持的云游戏串流。Arkane Studios创始人Raphael Colantonio在X上称Game Pass是“不可持续的模型”，十年来日益损害行业，靠微软的“无限资金”补贴。"
+          },
+          {
+            "title": "窗口期与混合分成或成解方",
+            "text": "文章提出可借鉴电影上映的“窗口期”模式：游戏先以盒装或数字形式独家直销一段时间，再进入订阅平台，以兼顾传统销售与订阅分发。更理想的方案是为开发者提供更优条款，逐案谈判仍是有效策略，而“预付款+基于表现的定期付款”组合可能提升工作室可持续性。Rock Paper Shotgun指出有限证据显示订阅有时能激励玩家购买其玩过的游戏，反驳了销售流失的绝对判断。"
+          },
+          {
+            "title": "平台盈利表态与开发者议价权",
+            "text": "前Xbox总裁Sarah Bond对Game Watch表示，上一财年Xbox Game Pass销售额达创纪录的50亿美元，是盈利业务，且随着更多创作者加入，支付给创作者的费用也在增加。若创作者支付能随平台盈利同步上升，订阅未来可能健康。但文章强调，当前开发者应将内容交给订阅平台时更大胆地坚持可持续条款，因为平台需要内容才能运转；同时开发者拥有比以往更多的分发选择，新一代替代商店正在建立，订阅提供商可能因此更重视开发者声音并调整条款以保持竞争力。"
+          }
+        ],
+        "takeaway": "国内厂商若考虑接入或自建订阅，应把条款设计视为核心议价点：优先争取预付款+表现分成的混合结构，并评估窗口期以保护首发直销收入；同时警惕内容成本与订阅规模不匹配的可持续性风险，避免以低价买量逻辑透支产品价值。"
+      }
+    },
+    {
+      "id": 8,
+      "title": "《恋与深空》三周年，把玩家期待的浪漫变成了一场沉浸式的大婚",
+      "url": "https://news.qq.com/rain/a/20261223A0I1JH00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-23 13:54",
+      "also_seen_in": [],
+      "module": "ad",
+      "summary": "《恋与深空》三周年版本以沉浸式中式婚礼直播揭晓，峰值观看超850万，送100抽、19000+钻石等福利。",
+      "tags": [
+        "版本更新",
+        "IP联动"
+      ],
+      "keywords": [
+        "恋与深空",
+        "三周年"
+      ],
+      "importance": 1
+    },
+    {
+      "id": 9,
+      "title": "Happy holidays from GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-23 13:06",
+      "also_seen_in": [],
+      "module": "other",
+      "summary": "GamesIndustry.biz年终站务公告：站内受众同比增51%，社交触达增11%，全年参加26场活动，2027年1月4日恢复更新。",
+      "tags": [
+        "展会活动"
+      ],
+      "keywords": [
+        "GamesIndustry.biz"
+      ],
+      "importance": 1
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GameLook": {
+      "fetched": 7,
+      "selected": 7,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 0,
+      "ad": 1,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 2,
+      "selected": 2,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 2,
+      "selected": 1,
+      "ad": 0,
+      "merged": 1,
+      "dropped": 0
+    }
+  }
+}
