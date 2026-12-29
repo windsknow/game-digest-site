@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T00:51:13+00:00",
+  "model": "deepseek-flash",
+  "total": 11,
+  "modules": {
+    "rival": 0,
+    "industry": 8,
+    "product": 0,
+    "newgame": 2,
+    "company": 1,
+    "deep": 0,
+    "ad": 0,
+    "other": 0
+  },
+  "headlines": [
+    {
+      "id": 1,
+      "reason": "Newzoo预测2026全球游戏市场2169亿美元增7.6%，中国贡献45%增长，PC十年来首超主机"
+    },
+    {
+      "id": 4,
+      "reason": "2026新手游TOP15合计8.676亿美元同比暴跌45%，中国厂商包揽前五，三七居首"
+    },
+    {
+      "id": 7,
+      "reason": "和平精英绿洲启元DAU超5800万、年发3亿给开发者，头部月流水超2000万，AI工具提效50%"
+    },
+    {
+      "id": 8,
+      "reason": "Valve因AI Demo积压取消Steam新品节，心动同日上线AI游戏平台TapTap Play"
+    },
+    {
+      "id": 11,
+      "reason": "网易《射雕》停运后更名《千里之路》，换字节系制作人、弃IP改卡通画风，1月7日首测"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "Newzoo：2026全球游戏市场2169亿美元，同比增7.6%，中国贡献45%增长量",
+      "url": "https://news.qq.com/rain/a/20261228A0JDBD00",
+      "source": "GameLook",
+      "pub_date": "2026-12-28 15:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Newzoo预测2026年全球游戏市场2169亿美元、同比增7.6%，上调29亿美元，主因中国发行商上半年业绩超预期与人民币走强；中国预计增12.6%至615亿美元，贡献全球增长约45%。PC以474亿美元微弱反超主机473亿美元，为2016年来首次。手游增7.7%至1221亿美元，中国贡献56%增量。付费长线运营游戏上半年PC与主机时长增13%至133亿小时，而总时长降4%；73%付费玩家更倾向等打折。《GTA 6》首周预购六个西方市场约1.8亿美元，Take-Two报首日零售37.9亿美元、发售前售出3250万份。Roblox为2026年1-10月PC与主机时长最长游戏（73.8亿小时）。因元器件涨价，下一代主机预计推迟至2028年末。",
+      "tags": [
+        "市场分析",
+        "榜单数据",
+        "出海"
+      ],
+      "keywords": [
+        "Newzoo",
+        "腾讯",
+        "网易",
+        "GTA 6"
+      ],
+      "importance": 5
+    },
+    {
+      "id": 4,
+      "title": "2026新手游TOP15收入榜：9款来自中国，三七心动鹰角腾讯莉莉丝完美在列！",
+      "url": "https://news.qq.com/rain/a/20261228A0JDAL00",
+      "source": "GameLook",
+      "pub_date": "2026-12-28 15:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "PocketGamer联合AppMagic统计2026年1-12月15日全球新手游TOP15，合计收入8.676亿美元，较2025年同期近16亿美元暴跌45%；前11个月全球双端手游净支出同比降3%至421亿美元。中国厂商包揽前五：三七《Last Asylum: Plague》9490万美元居首、心动《心动小镇》8050万、鹰角《明日方舟：终末地》7830万、腾讯《洛克王国：世界》6810万（仅中国区App Store）、友塔《Hollywood Merge》6040万。前五均于2026年Q1上线。莉莉丝《Clash of Critters》5350万列第八，完美世界《异环》略低于5000万。土耳其厂商崛起，4款亚洲以外产品入围。",
+      "tags": [
+        "榜单数据",
+        "出海",
+        "市场分析"
+      ],
+      "keywords": [
+        "三七互娱",
+        "心动",
+        "鹰角",
+        "腾讯"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 7,
+      "title": "中小团队后AI时代的船票？一年分掉3个亿，头部月流水2000万",
+      "url": "https://news.qq.com/rain/a/20261228A0HUEJ00",
+      "source": "游戏葡萄",
+      "pub_date": "2026-12-28 13:43",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "《和平精英》绿洲启元2026年度生态交流会披露：峰值DAU超5800万，累计创意地图破100万，商业化玩法超200个，玩家总游玩700亿次，2026年累计向开发者发放超3亿元，头部产品月流水超2000万元。30人团队墨染的《修仙打怪模拟器》8个月迭代12版，做到全平台收入榜Top2；虎牙团队《我在洪荒钓神兽》冲至畅销榜第三。工坊编辑器新增AI Coding与MCP，官方称24小时内工程开发效率提升50%，并接入腾讯Lap等AI工具；平台将叠加AI审查门槛治理低质供给，2027年流量激励金翻倍。",
+      "tags": [
+        "小游戏",
+        "技术AI",
+        "市场分析"
+      ],
+      "keywords": [
+        "和平精英",
+        "绿洲启元",
+        "腾讯",
+        "UGC"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 8,
+      "title": "被Steam“退货”的AI游戏，在等一个自己的“红果”？",
+      "url": "https://news.qq.com/rain/a/20261228A0GLQO00",
+      "source": "游戏陀螺",
+      "pub_date": "2026-12-28 12:12",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Valve因大量Demo涌入导致审核积压，取消原定2027年2月的Steam新品节，并于12月18日再次拒绝第三方在Steam举办试玩活动；同日心动CEO黄一孟宣布上线海外AI游戏平台TapTap Play，主打免下载即点即玩，平台与首批几百款游戏由AI在不到一周内生成。文章梳理两类AI游戏分发形态：独立轻互动平台（Astrocade累计融资1.25亿美元、月活1500万；Aippy估值2.5亿美元；TapTap制造11个月催生2.2万款AI新游戏）与社区内嵌（小红书小工具、抖音互动空间、B站Toy累计体验破2亿次）。援引Sensor Tower上半年App Store新上架约56万款但下载仅增2%、Alinea Analytics统计11月Steam上线超1.1万款其中约83%峰值在线不足10人，并指出中小开",
+      "tags": [
+        "技术AI",
+        "市场分析",
+        "硬件平台"
+      ],
+      "keywords": [
+        "Valve",
+        "TapTap",
+        "心动",
+        "Steam"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 5,
+      "title": "网易侯杰：DCC Harness工程实践，如何把 AI 装进千名游戏美术的工作电脑？",
+      "url": "https://news.qq.com/rain/a/20261228A0JD9Y00",
+      "source": "GameLook",
+      "pub_date": "2026-12-28 15:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "网易伏羲实验室AI算法专家侯杰在2026中国游戏产业年会分享DCC Harness工程实践：AI辅助开发使6-10月插件提交量翻三倍以上，运维吃紧，遂在服务上千名美术的Launchpad客户端上搭建AI底座，通过DCC OmniBridge以MCP协议接管Maya、3ds Max、Unity实例。覆盖千余名一线美术后，初期测试问题解决率70%以上，四大核心能力可在9.6分钟内解决日常痛点，等待耗时较传统TA/IT远程协助压缩80%。上线首周解决率从70%掉至50%，因美术对3-5秒响应敏感、习惯生成式交互，调整后回弹至72%以上，结合一线反馈可进一步提升至75%。",
+      "tags": [
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "网易",
+        "网易伏羲",
+        "DCC Harness",
+        "Maya"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 6,
+      "title": "毕业生连出独游爆款！中国传媒大学张兆弓：00后不愿当牛马，AI冲击游戏教育",
+      "url": "https://news.qq.com/rain/a/20261228A0JD9B00",
+      "source": "GameLook",
+      "pub_date": "2026-12-28 15:54",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "中国传媒大学游戏设计系主任张兆弓在2026中国游戏产业年会回顾中传游戏专业二十年建设：2004年设游戏设计方向，2017年补齐策划/艺术/技术三方向，2025年正式申报游戏专业。毕业生连续产出独游爆款——《火山的女儿》销量破150万套、流水超7000万元（2019届两人团队），《浣熊推币机》预估销量约70万套（3人中2人为2024届）。他谈AI对游戏教育的冲击：知识单向输出失效、抬头率困境，但AI让毕业展作品数量增至近100件却未必更好，认为教育不会被替代但现有形式落后，未来应转向塑造判断力、共情与审美。",
+      "tags": [
+        "人物访谈",
+        "技术AI",
+        "展会活动"
+      ],
+      "keywords": [
+        "中国传媒大学",
+        "火山的女儿",
+        "浣熊推币机"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 9,
+      "title": "一片容易被忽视的游戏“蓝海”？他用AI把游戏做去非洲试了试",
+      "url": "https://news.qq.com/rain/a/20261228A0FSVK00",
+      "source": "触乐",
+      "pub_date": "2026-12-28 11:14",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "前游戏策划阿彦借AI工具独立开发并出海非洲：2026年7月动工，10月上架弹幕射击《Ogun Warrior》，第二款挪车解谜《Go-Slow》针对尼日利亚市场做本土化（拉各斯三轮车、Okada摩托、暖色调街景），用Midjourney与Suno生成素材。他花330元买传音手机做真机测试，发现老机型卡顿发烫；Google Play尼日利亚榜前列既有本地棋牌也有EA、《Candy Crush》等大厂产品。投放300元带来约500次安装、327人打开，累计收入仅六七十元、推广花费七八百元，单次安装成本约五六毛而单次广告收入约1美分。他认为非洲是需长期投入的市场，下一款消除游戏将先测菲律宾。",
+      "tags": [
+        "出海",
+        "技术AI",
+        "人物访谈"
+      ],
+      "keywords": [
+        "AI游戏",
+        "传音",
+        "Google Play",
+        "非洲"
+      ],
+      "importance": 3
+    },
+    {
+      "id": 10,
+      "title": "Fuse Games head Matt Webster on how Star Wars: Galactic Racer was made using distributed development | Best of 2026",
+      "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
+      "source": "GamesIndustry.biz",
+      "pub_date": "2026-12-28 11:01",
+      "also_seen_in": [],
+      "module": "industry",
+      "summary": "Fuse Games负责人Matt Webster谈《Star Wars: Galactic Racer》采用分布式开发：核心团队仅75人且开发大部分时间平均更小，远低于传统AAA数百人规模（Rockstar现有超4700名员工）。",
+      "tags": [
+        "市场分析",
+        "人物访谈"
+      ],
+      "keywords": [
+        "Fuse Games",
+        "Star Wars: Galactic ",
+        "Matt Webster"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 11,
+      "title": "前字节制作人操刀，网易《射雕》更名《千里之路》后开启测试招募",
+      "url": "https://news.qq.com/rain/a/20261228A0E4CI00",
+      "source": "游戏新知",
+      "pub_date": "2026-12-28 09:18",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "网易国风探索游戏《千里之路》发布概念先导片并开启首次测试招募，计划2027年1月7日开测。其前身为武侠开放世界MMO《射雕》：2018年立项、团队峰值600人、2024年3月上线，历经换制作人与重做后于2025年9月停运；今年8月版号更名。现制作人曾任字节《JungoJam》制作人。新作不再沿用《射雕三部曲》IP，改为卡通画风，玩家扮演女娲捏的小泥人修复天柱、补全山河图，含社交与收集装扮；未曝光实机画面，玩家猜测玩法类似《光遇》。",
+      "tags": [
+        "新品曝光",
+        "人物访谈"
+      ],
+      "keywords": [
+        "网易",
+        "千里之路",
+        "射雕",
+        "光遇"
+      ],
+      "importance": 4
+    },
+    {
+      "id": 3,
+      "title": "玩懂摄影、拍好美女！“超模摄影模拟器” 来了，这游戏目测要火？",
+      "url": "https://news.qq.com/rain/a/20261228A0JDB000",
+      "source": "GameLook",
+      "pub_date": "2026-12-28 15:54",
+      "also_seen_in": [],
+      "module": "newgame",
+      "summary": "3DIVISION（《工人与资源：苏维埃共和国》开发商）公布摄影模拟新作《PhotoSim: Top Models》，预计2027年Q2发售，最低需RTX2060与20G存储。游戏构建完整商业人像拍摄流程：选机身镜头、调光圈快门ISO、布光、指导模特、后期选片，含沙盒与广告活动两模式，场景覆盖都市、古迹与异国风情并有时段系统。GameLook指出其瑕疵：仅成年女性模特、皮肤与头发质感粗糙、场景贴图简陋；并担忧半年空窗期内可能被AI仿制作品抢先。",
+      "tags": [
+        "新品曝光"
+      ],
+      "keywords": [
+        "PhotoSim: Top Models",
+        "3DIVISION"
+      ],
+      "importance": 2
+    },
+    {
+      "id": 2,
+      "title": "几十块钱的“初始号”暗藏多少雷？米哈游重拳出击、获赔数百万元！",
+      "url": "https://news.qq.com/rain/a/20261228A0JDB900",
+      "source": "GameLook",
+      "pub_date": "2026-12-28 15:54",
+      "also_seen_in": [],
+      "module": "company",
+      "summary": "米哈游法务部通报“打击游戏账号非法租售”专项行动阶段性成果：联合多地警方捣毁黑灰产团伙，向20余家账号交易平台与电商平台发函要求下架相关商品，已判决民事案件赔偿金额达数百万元。首起涉“初始号”刑事案件中，店铺经营者付某非法出售公民个人信息超3万条、获利22.7万元，被判有期徒刑一年五个月并处罚金23万元；安徽另案7人被采取刑事强制措施。上海警方今年1月侦破的类似案件中，团伙非法获取14.5万条身份信息、批量注册4.9万组账号、获利约80万元。",
+      "tags": [
+        "法律诉讼"
+      ],
+      "keywords": [
+        "米哈游",
+        "原神",
+        "崩坏星穹铁道",
+        "绝区零"
+      ],
+      "importance": 3
+    }
+  ],
+  "dropped": [],
+  "source_stats": {
+    "GameLook": {
+      "fetched": 6,
+      "selected": 6,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏葡萄": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏陀螺": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "触乐": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "GamesIndustry.biz": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    },
+    "游戏新知": {
+      "fetched": 1,
+      "selected": 1,
+      "ad": 0,
+      "merged": 0,
+      "dropped": 0
+    }
+  }
+}
